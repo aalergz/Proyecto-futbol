@@ -111,7 +111,7 @@
   "desde": "2025-11-29",
   "hasta": "2026-11-29"
  },
- "generado": "2026-11-30T11:54:17+00:00",
+ "generado": "2026-12-01T02:39:08+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -2545,108 +2545,8 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [
-     {
-      "fecha": "2026-11-30",
-      "local": "Espanyol",
-      "visitante": "Getafe",
-      "inicio": "2026-11-30T20:00:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.7403,
-      "cuota": 1.52,
-      "ve": 0.1253,
-      "prob_mercado": 0.6132
-     }
-    ],
-    "valor": [
-     {
-      "fecha": "2026-11-30",
-      "local": "Espanyol",
-      "visitante": "Getafe",
-      "inicio": "2026-11-30T20:00:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.7403,
-      "cuota": 1.52,
-      "ve": 0.1253,
-      "prob_mercado": 0.6132
-     }
-    ],
-    "partidos": [
-     {
-      "fecha": "2026-11-30",
-      "local": "Espanyol",
-      "visitante": "Getafe",
-      "inicio": "2026-11-30T20:00:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Espanyol",
-        "prob": 0.4124,
-        "cuota": 2.06,
-        "ve": -0.1505,
-        "prob_mercado": 0.4551
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.3346,
-        "cuota": 3.13,
-        "ve": 0.0473,
-        "prob_mercado": 0.2995
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Getafe",
-        "prob": 0.253,
-        "cuota": 3.82,
-        "ve": -0.0335,
-        "prob_mercado": 0.2454
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Espanyol o empate",
-        "prob": 0.747,
-        "cuota": 1.24,
-        "ve": -0.072,
-        "prob_mercado": 0.7546
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Getafe o empate",
-        "prob": 0.5876,
-        "cuota": 1.72,
-        "ve": 0.0109,
-        "prob_mercado": 0.5449
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.6654,
-        "cuota": 1.34,
-        "ve": -0.1095,
-        "prob_mercado": 0.7005
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.2597,
-        "cuota": 2.41,
-        "ve": -0.3741,
-        "prob_mercado": 0.3868
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.7403,
-        "cuota": 1.52,
-        "ve": 0.1253,
-        "prob_mercado": 0.6132
-       }
-      ]
-     }
-    ],
+    "seguras": [],
+    "valor": [],
     "combinadas": [],
     "historial": {
      "seguras": {
@@ -4111,38 +4011,7 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-11-30",
-     "local": "Espanyol",
-     "visitante": "Getafe",
-     "pendiente": false,
-     "córners": [
-      4.83,
-      4.06
-     ],
-     "tarjetas": [
-      2.5,
-      3.0
-     ],
-     "inicio": "2026-11-30T20:00:00Z",
-     "cuotas": {
-      "c1": 2.06,
-      "cx": 3.13,
-      "c2": 3.82,
-      "co25": 2.41,
-      "cu25": 1.52
-     },
-     "lh": 1.0272,
-     "la": 0.7367,
-     "p1": 0.4124,
-     "px": 0.3346,
-     "p2": 0.253,
-     "o25": 0.2597,
-     "btts": 0.3381,
-     "marcador": "0-0",
-     "p_marcador": 0.1748
-    },
-    {
-     "fecha": "2026-11-30",
+     "fecha": "2026-12-01",
      "local": "Rayo Vallecano",
      "visitante": "Athletic Club",
      "pendiente": false,
@@ -4807,6 +4676,29 @@
      "btts": 0.5249,
      "marcador": "1-1",
      "p_marcador": 0.124
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Getafe",
+     "visitante": "Levante",
+     "pendiente": false,
+     "córners": [
+      5.14,
+      3.85
+     ],
+     "tarjetas": [
+      2.65,
+      2.44
+     ],
+     "lh": 1.123,
+     "la": 0.8787,
+     "p1": 0.4077,
+     "px": 0.3122,
+     "p2": 0.2801,
+     "o25": 0.3238,
+     "btts": 0.398,
+     "marcador": "1-0",
+     "p_marcador": 0.1482
     }
    ],
    "validacion": {
@@ -6973,178 +6865,7 @@
    "arbitros": {},
    "selecciones": {
     "seguras": [],
-    "valor": [
-     {
-      "fecha": "2026-11-30",
-      "local": "Lecce",
-      "visitante": "Atalanta",
-      "inicio": "2026-11-30T17:30:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.5326,
-      "cuota": 2.25,
-      "ve": 0.1984,
-      "prob_mercado": 0.4156
-     },
-     {
-      "fecha": "2026-11-30",
-      "local": "Cagliari",
-      "visitante": "Milan",
-      "inicio": "2026-11-30T19:45:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Cagliari",
-      "prob": 0.2264,
-      "cuota": 4.74,
-      "ve": 0.0731,
-      "prob_mercado": 0.1981
-     }
-    ],
-    "partidos": [
-     {
-      "fecha": "2026-11-30",
-      "local": "Lecce",
-      "visitante": "Atalanta",
-      "inicio": "2026-11-30T17:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Lecce",
-        "prob": 0.1926,
-        "cuota": 3.85,
-        "ve": -0.2585,
-        "prob_mercado": 0.2434
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2418,
-        "cuota": 3.79,
-        "ve": -0.0836,
-        "prob_mercado": 0.2473
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Atalanta",
-        "prob": 0.5656,
-        "cuota": 1.84,
-        "ve": 0.0407,
-        "prob_mercado": 0.5093
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Lecce o empate",
-        "prob": 0.4344,
-        "cuota": 1.91,
-        "ve": -0.1703,
-        "prob_mercado": 0.4907
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Atalanta o empate",
-        "prob": 0.8074,
-        "cuota": 1.24,
-        "ve": 0.0001,
-        "prob_mercado": 0.7566
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7582,
-        "cuota": 1.24,
-        "ve": -0.056,
-        "prob_mercado": 0.7527
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.4674,
-        "cuota": 1.6,
-        "ve": -0.2522,
-        "prob_mercado": 0.5844
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.5326,
-        "cuota": 2.25,
-        "ve": 0.1984,
-        "prob_mercado": 0.4156
-       }
-      ]
-     },
-     {
-      "fecha": "2026-11-30",
-      "local": "Cagliari",
-      "visitante": "Milan",
-      "inicio": "2026-11-30T19:45:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Cagliari",
-        "prob": 0.2264,
-        "cuota": 4.74,
-        "ve": 0.0731,
-        "prob_mercado": 0.1981
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2569,
-        "cuota": 3.76,
-        "ve": -0.0341,
-        "prob_mercado": 0.2497
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Milan",
-        "prob": 0.5168,
-        "cuota": 1.7,
-        "ve": -0.1214,
-        "prob_mercado": 0.5522
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Cagliari o empate",
-        "prob": 0.4833,
-        "cuota": 2.1,
-        "ve": 0.0134,
-        "prob_mercado": 0.4478
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Milan o empate",
-        "prob": 0.7737,
-        "cuota": 1.17,
-        "ve": -0.0942,
-        "prob_mercado": 0.8019
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7432,
-        "cuota": 1.25,
-        "ve": -0.0701,
-        "prob_mercado": 0.7503
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.4475,
-        "cuota": 1.82,
-        "ve": -0.1855,
-        "prob_mercado": 0.5134
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.5525,
-        "cuota": 1.92,
-        "ve": 0.0608,
-        "prob_mercado": 0.4866
-       }
-      ]
-     }
-    ],
+    "valor": [],
     "combinadas": [],
     "historial": {
      "seguras": {
@@ -8649,68 +8370,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-11-30",
-     "local": "Lecce",
-     "visitante": "Atalanta",
-     "pendiente": false,
-     "córners": [
-      4.7,
-      4.89
-     ],
-     "tarjetas": [
-      1.58,
-      1.75
-     ],
-     "inicio": "2026-11-30T17:30:00Z",
-     "cuotas": {
-      "c1": 3.85,
-      "cx": 3.79,
-      "c2": 1.84,
-      "co25": 1.6,
-      "cu25": 2.25
-     },
-     "lh": 0.8663,
-     "la": 1.6775,
-     "p1": 0.1926,
-     "px": 0.2418,
-     "p2": 0.5656,
-     "o25": 0.4674,
-     "btts": 0.4714,
-     "marcador": "0-1",
-     "p_marcador": 0.1317
-    },
-    {
-     "fecha": "2026-11-30",
-     "local": "Cagliari",
-     "visitante": "Milan",
-     "pendiente": false,
-     "córners": [
-      4.48,
-      4.29
-     ],
-     "tarjetas": [
-      1.78,
-      1.79
-     ],
-     "inicio": "2026-11-30T19:45:00Z",
-     "cuotas": {
-      "c1": 4.74,
-      "cx": 3.76,
-      "c2": 1.7,
-      "co25": 1.82,
-      "cu25": 1.92
-     },
-     "lh": 0.9251,
-     "la": 1.5411,
-     "p1": 0.2264,
-     "px": 0.2569,
-     "p2": 0.5168,
-     "o25": 0.4475,
-     "btts": 0.4744,
-     "marcador": "0-1",
-     "p_marcador": 0.1307
-    },
-    {
      "fecha": "2026-12-06",
      "local": "Fiorentina",
      "visitante": "Cagliari",
@@ -9353,6 +9012,52 @@
      "btts": 0.503,
      "marcador": "1-1",
      "p_marcador": 0.1289
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Roma",
+     "visitante": "Juventus",
+     "pendiente": false,
+     "córners": [
+      5.13,
+      4.36
+     ],
+     "tarjetas": [
+      1.8,
+      1.89
+     ],
+     "lh": 1.5296,
+     "la": 1.0615,
+     "p1": 0.4807,
+     "px": 0.2561,
+     "p2": 0.2631,
+     "o25": 0.4793,
+     "btts": 0.5125,
+     "marcador": "1-1",
+     "p_marcador": 0.1218
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Sassuolo",
+     "visitante": "Parma",
+     "pendiente": false,
+     "córners": [
+      5.22,
+      4.12
+     ],
+     "tarjetas": [
+      1.78,
+      1.97
+     ],
+     "lh": 1.4387,
+     "la": 1.0732,
+     "p1": 0.4544,
+     "px": 0.2641,
+     "p2": 0.2815,
+     "o25": 0.4593,
+     "btts": 0.5021,
+     "marcador": "1-1",
+     "p_marcador": 0.1254
     }
    ],
    "validacion": {
