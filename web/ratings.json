@@ -111,7 +111,7 @@
   "desde": "2025-11-29",
   "hasta": "2026-11-30"
  },
- "generado": "2026-12-01T22:52:45+00:00",
+ "generado": "2026-12-02T21:44:41+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -250,18 +250,6 @@
       "prob_mercado": 0.6615
      },
      {
-      "fecha": "2026-12-01",
-      "local": "Coventry",
-      "visitante": "Ipswich",
-      "inicio": "2026-12-01T20:00:00Z",
-      "mercado": "1X",
-      "etiqueta": "Coventry o empate",
-      "prob": 0.6816,
-      "cuota": 1.42,
-      "ve": -0.0354,
-      "prob_mercado": 0.6658
-     },
-     {
       "fecha": "2026-12-02",
       "local": "Chelsea",
       "visitante": "Crystal Palace",
@@ -372,18 +360,6 @@
       "prob_mercado": 0.1838
      },
      {
-      "fecha": "2026-12-01",
-      "local": "Coventry",
-      "visitante": "Ipswich",
-      "inicio": "2026-12-01T20:00:00Z",
-      "mercado": "o25",
-      "etiqueta": "Más de 2.5 goles",
-      "prob": 0.6771,
-      "cuota": 1.68,
-      "ve": 0.1375,
-      "prob_mercado": 0.5579
-     },
-     {
       "fecha": "2026-12-02",
       "local": "Bournemouth",
       "visitante": "Brighton",
@@ -445,78 +421,6 @@
      }
     ],
     "partidos": [
-     {
-      "fecha": "2026-12-01",
-      "local": "Coventry",
-      "visitante": "Ipswich",
-      "inicio": "2026-12-01T20:00:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Coventry",
-        "prob": 0.4487,
-        "cuota": 2.39,
-        "ve": 0.0724,
-        "prob_mercado": 0.3943
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2329,
-        "cuota": 3.47,
-        "ve": -0.1918,
-        "prob_mercado": 0.2716
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Ipswich",
-        "prob": 0.3183,
-        "cuota": 2.82,
-        "ve": -0.1024,
-        "prob_mercado": 0.3342
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Coventry o empate",
-        "prob": 0.6816,
-        "cuota": 1.42,
-        "ve": -0.0354,
-        "prob_mercado": 0.6658
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Ipswich o empate",
-        "prob": 0.5512,
-        "cuota": 1.56,
-        "ve": -0.1425,
-        "prob_mercado": 0.6057
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.767,
-        "cuota": 1.29,
-        "ve": -0.0078,
-        "prob_mercado": 0.7284
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6771,
-        "cuota": 1.68,
-        "ve": 0.1375,
-        "prob_mercado": 0.5579
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.3229,
-        "cuota": 2.12,
-        "ve": -0.3155,
-        "prob_mercado": 0.4421
-       }
-      ]
-     },
      {
       "fecha": "2026-12-02",
       "local": "Aston Villa",
@@ -1168,9 +1072,9 @@
     ],
     "combinadas": [
      {
-      "prob": 0.4972,
-      "cuota": 2.02,
-      "ve": 0.0026,
+      "prob": 0.4481,
+      "cuota": 2.09,
+      "ve": -0.0647,
       "patas": [
        {
         "fecha": "2026-12-02",
@@ -1183,49 +1087,6 @@
         "cuota": 1.42,
         "ve": 0.0338,
         "prob_mercado": 0.6615
-       },
-       {
-        "fecha": "2026-12-01",
-        "local": "Coventry",
-        "visitante": "Ipswich",
-        "inicio": "2026-12-01T20:00:00Z",
-        "mercado": "1X",
-        "etiqueta": "Coventry o empate",
-        "prob": 0.6816,
-        "cuota": 1.42,
-        "ve": -0.0354,
-        "prob_mercado": 0.6658
-       }
-      ]
-     },
-     {
-      "prob": 0.3054,
-      "cuota": 2.96,
-      "ve": -0.0948,
-      "patas": [
-       {
-        "fecha": "2026-12-02",
-        "local": "Newcastle",
-        "visitante": "Manchester United",
-        "inicio": "2026-12-02T20:15:00Z",
-        "mercado": "1X",
-        "etiqueta": "Newcastle o empate",
-        "prob": 0.7295,
-        "cuota": 1.42,
-        "ve": 0.0338,
-        "prob_mercado": 0.6615
-       },
-       {
-        "fecha": "2026-12-01",
-        "local": "Coventry",
-        "visitante": "Ipswich",
-        "inicio": "2026-12-01T20:00:00Z",
-        "mercado": "1X",
-        "etiqueta": "Coventry o empate",
-        "prob": 0.6816,
-        "cuota": 1.42,
-        "ve": -0.0354,
-        "prob_mercado": 0.6658
        },
        {
         "fecha": "2026-12-02",
@@ -1238,6 +1099,49 @@
         "cuota": 1.47,
         "ve": -0.0971,
         "prob_mercado": 0.637
+       }
+      ]
+     },
+     {
+      "prob": 0.2811,
+      "cuota": 3.47,
+      "ve": -0.0259,
+      "patas": [
+       {
+        "fecha": "2026-12-02",
+        "local": "Newcastle",
+        "visitante": "Manchester United",
+        "inicio": "2026-12-02T20:15:00Z",
+        "mercado": "1X",
+        "etiqueta": "Newcastle o empate",
+        "prob": 0.7295,
+        "cuota": 1.42,
+        "ve": 0.0338,
+        "prob_mercado": 0.6615
+       },
+       {
+        "fecha": "2026-12-02",
+        "local": "Chelsea",
+        "visitante": "Crystal Palace",
+        "inicio": "2026-12-02T19:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6142,
+        "cuota": 1.47,
+        "ve": -0.0971,
+        "prob_mercado": 0.637
+       },
+       {
+        "fecha": "2026-12-02",
+        "local": "Bournemouth",
+        "visitante": "Brighton",
+        "inicio": "2026-12-02T20:15:00Z",
+        "mercado": "X2",
+        "etiqueta": "Brighton o empate",
+        "prob": 0.6274,
+        "cuota": 1.66,
+        "ve": 0.0426,
+        "prob_mercado": 0.5617
        }
       ]
      }
@@ -2777,38 +2681,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-01",
-     "local": "Coventry",
-     "visitante": "Ipswich",
-     "pendiente": false,
-     "córners": [
-      5.26,
-      3.92
-     ],
-     "tarjetas": [
-      1.73,
-      2.13
-     ],
-     "inicio": "2026-12-01T20:00:00Z",
-     "arbitro": "A Kitchen",
-     "cuotas": {
-      "c1": 2.39,
-      "cx": 3.47,
-      "c2": 2.82,
-      "co25": 1.68,
-      "cu25": 2.12
-     },
-     "lh": 1.9036,
-     "la": 1.5851,
-     "p1": 0.4487,
-     "px": 0.2329,
-     "p2": 0.3183,
-     "o25": 0.6771,
-     "btts": 0.6828,
-     "marcador": "1-1",
-     "p_marcador": 0.0984
-    },
-    {
      "fecha": "2026-12-02",
      "local": "Aston Villa",
      "visitante": "Everton",
@@ -3555,6 +3427,29 @@
      "btts": 0.4859,
      "marcador": "1-1",
      "p_marcador": 0.138
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Bournemouth",
+     "visitante": "Coventry",
+     "pendiente": false,
+     "córners": [
+      5.66,
+      4.03
+     ],
+     "tarjetas": [
+      1.95,
+      2.08
+     ],
+     "lh": 2.1833,
+     "la": 0.9351,
+     "p1": 0.652,
+     "px": 0.2047,
+     "p2": 0.1432,
+     "o25": 0.6028,
+     "btts": 0.5451,
+     "marcador": "2-0",
+     "p_marcador": 0.1054
     }
    ],
    "validacion": {
@@ -3563,40 +3458,40 @@
     "hasta": "2026-11-29",
     "mercados": {
      "1X2": {
-      "modelo": 0.628499200472217,
+      "modelo": 0.6284992004722918,
       "base": 0.6680090007005044,
-      "logloss_modelo": 1.0439346549194188,
+      "logloss_modelo": 1.0439346549195458,
       "logloss_base": 1.101618376357288,
-      "mejora": 0.05914561059335377,
+      "mejora": 0.05914561059324175,
       "mercado": 0.6219118532936863
      },
      "Más de 2.5": {
-      "modelo": 0.2532382408942823,
+      "modelo": 0.25323824089422414,
       "base": 0.2503065691558586,
-      "mejora": -0.011712324404072216
+      "mejora": -0.011712324403839736
      },
      "Ambos anotan": {
-      "modelo": 0.24816030705005857,
+      "modelo": 0.24816030705006734,
       "base": 0.246999626372796,
-      "mejora": -0.004699119161867715
+      "mejora": -0.004699119161903242
      },
      "Córners más de 9.5": {
       "partidos": 378,
       "linea": 9.5,
-      "modelo": 0.24944111432632757,
+      "modelo": 0.2494411143263214,
       "base": 0.24970803964162278,
-      "prob_media": 0.535262742324328,
+      "prob_media": 0.5352627423244531,
       "frecuencia_real": 0.5317460317460317,
-      "mejora": 0.001068949624843052
+      "mejora": 0.0010689496248676988
      },
      "Tarjetas más de 4.5": {
       "partidos": 378,
       "linea": 4.5,
-      "modelo": 0.23396474197830058,
+      "modelo": 0.23396474197830053,
       "base": 0.23847045608328482,
       "prob_media": 0.3624623182932566,
       "frecuencia_real": 0.3888888888888889,
-      "mejora": 0.018894223540255384
+      "mejora": 0.018894223540255606
      }
     },
     "acierto_1x2": 0.4613333333333333,
@@ -4318,16 +4213,16 @@
    },
    "restantes": [
     [
-     "Rayo Vallecano",
-     "Athletic Club"
-    ],
-    [
      "Real Sociedad",
      "Real Madrid"
     ],
     [
      "Barcelona",
      "Atlético de Madrid"
+    ],
+    [
+     "Rayo Vallecano",
+     "Athletic Club"
     ],
     [
      "Barcelona",
@@ -5284,29 +5179,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-01",
-     "local": "Rayo Vallecano",
-     "visitante": "Athletic Club",
-     "pendiente": false,
-     "córners": [
-      5.42,
-      5.12
-     ],
-     "tarjetas": [
-      2.3,
-      2.33
-     ],
-     "lh": 1.274,
-     "la": 1.1563,
-     "p1": 0.3875,
-     "px": 0.2817,
-     "p2": 0.3307,
-     "o25": 0.4382,
-     "btts": 0.4975,
-     "marcador": "1-1",
-     "p_marcador": 0.1335
-    },
-    {
      "fecha": "2026-12-02",
      "local": "Real Sociedad",
      "visitante": "Real Madrid",
@@ -5367,6 +5239,29 @@
      "btts": 0.6304,
      "marcador": "2-1",
      "p_marcador": 0.0952
+    },
+    {
+     "fecha": "2026-12-02",
+     "local": "Rayo Vallecano",
+     "visitante": "Athletic Club",
+     "pendiente": false,
+     "córners": [
+      5.42,
+      5.12
+     ],
+     "tarjetas": [
+      2.3,
+      2.33
+     ],
+     "lh": 1.274,
+     "la": 1.1563,
+     "p1": 0.3875,
+     "px": 0.2817,
+     "p2": 0.3307,
+     "o25": 0.4382,
+     "btts": 0.4975,
+     "marcador": "1-1",
+     "p_marcador": 0.1335
     },
     {
      "fecha": "2026-12-06",
@@ -5996,40 +5891,40 @@
     "hasta": "2026-11-30",
     "mercados": {
      "1X2": {
-      "modelo": 0.5843349021709187,
+      "modelo": 0.5843349021706076,
       "base": 0.643064650938328,
-      "logloss_modelo": 0.9840046393472915,
+      "logloss_modelo": 0.9840046393467965,
       "logloss_base": 1.0643727990102259,
-      "mejora": 0.09132790720453032,
+      "mejora": 0.09132790720501416,
       "mercado": 0.5688876779292134
      },
      "Más de 2.5": {
-      "modelo": 0.24143238100203349,
+      "modelo": 0.24143238100190612,
       "base": 0.2499437076053047,
-      "mejora": 0.034052974106920764
+      "mejora": 0.034052974107430356
      },
      "Ambos anotan": {
-      "modelo": 0.2465454295415091,
+      "modelo": 0.24654542954106834,
       "base": 0.24547961381350197,
-      "mejora": -0.0043417687988414055
+      "mejora": -0.004341768797045953
      },
      "Córners más de 9.5": {
       "partidos": 381,
       "linea": 9.5,
-      "modelo": 0.2356078473855291,
+      "modelo": 0.23560784738552895,
       "base": 0.25172354303408884,
-      "prob_media": 0.49558840176727387,
+      "prob_media": 0.49558840176727376,
       "frecuencia_real": 0.5091863517060368,
-      "mejora": 0.0640214079871636
+      "mejora": 0.06402140798716416
      },
      "Tarjetas más de 4.5": {
       "partidos": 381,
       "linea": 4.5,
-      "modelo": 0.24775021057926253,
+      "modelo": 0.24775021057926244,
       "base": 0.2511036710203569,
-      "prob_media": 0.498772613467167,
+      "prob_media": 0.4987726134671671,
       "frecuencia_real": 0.49081364829396323,
-      "mejora": 0.013354884169823666
+      "mejora": 0.013354884169824
      }
     },
     "acierto_1x2": 0.5253333333333333,
@@ -8060,31 +7955,31 @@
     "hasta": "2026-11-29",
     "mercados": {
      "1X2": {
-      "modelo": 0.589164984598218,
+      "modelo": 0.5891649845994151,
       "base": 0.6502172295103945,
-      "logloss_modelo": 0.9910913363764817,
+      "logloss_modelo": 0.991091336378049,
       "logloss_base": 1.0746152048094155,
-      "mejora": 0.09389515094539735,
+      "mejora": 0.09389515094355616,
       "mercado": 0.576309814410605
      },
      "Más de 2.5": {
-      "modelo": 0.22692260828900404,
+      "modelo": 0.2269226082888073,
       "base": 0.22548768711965017,
-      "mejora": -0.0063636342528647916
+      "mejora": -0.006363634251992378
      },
      "Ambos anotan": {
-      "modelo": 0.23939653061113014,
+      "modelo": 0.23939653061084257,
       "base": 0.23558440162958272,
-      "mejora": -0.01618158483829224
+      "mejora": -0.01618158483707166
      },
      "Córners más de 9.5": {
       "partidos": 302,
       "linea": 9.5,
-      "modelo": 0.24471506568310322,
+      "modelo": 0.24471506568310328,
       "base": 0.249897093456855,
       "prob_media": 0.49983653522551047,
       "frecuencia_real": 0.5298013245033113,
-      "mejora": 0.02073664684157872
+      "mejora": 0.0207366468415785
      },
      "Tarjetas más de 4.5": {
       "partidos": 302,
@@ -10347,40 +10242,40 @@
     "hasta": "2026-11-30",
     "mercados": {
      "1X2": {
-      "modelo": 0.5615401390659974,
+      "modelo": 0.5615401390500985,
       "base": 0.6480228598420548,
-      "logloss_modelo": 0.9508801301638025,
+      "logloss_modelo": 0.9508801301417356,
       "logloss_base": 1.0693404962661224,
-      "mejora": 0.13345628084345074,
+      "mejora": 0.13345628086798522,
       "mercado": 0.5518365142992666
      },
      "Más de 2.5": {
-      "modelo": 0.2536411476961931,
+      "modelo": 0.253641147729503,
       "base": 0.2513379920399822,
-      "mejora": -0.009163579439452674
+      "mejora": -0.009163579571983105
      },
      "Ambos anotan": {
-      "modelo": 0.24815060295382854,
+      "modelo": 0.24815060300652658,
       "base": 0.2503859823112754,
-      "mejora": 0.008927733640727076
+      "mejora": 0.008927733430259877
      },
      "Córners más de 9.5": {
       "partidos": 383,
       "linea": 9.5,
       "modelo": 0.2400456493796116,
       "base": 0.24515859489203018,
-      "prob_media": 0.4211128450356983,
+      "prob_media": 0.4211128450356981,
       "frecuencia_real": 0.4255874673629243,
       "mejora": 0.020855664940771734
      },
      "Tarjetas más de 4.5": {
       "partidos": 383,
       "linea": 4.5,
-      "modelo": 0.205081954791651,
+      "modelo": 0.20508195479165622,
       "base": 0.21654543201051674,
-      "prob_media": 0.35716872059007004,
+      "prob_media": 0.35716872059008803,
       "frecuencia_real": 0.3133159268929504,
-      "mejora": 0.052937977552484194
+      "mejora": 0.0529379775524601
      }
     },
     "acierto_1x2": 0.5721784776902887,
@@ -12377,40 +12272,40 @@
     "hasta": "2026-11-29",
     "mercados": {
      "1X2": {
-      "modelo": 0.59576938407358,
+      "modelo": 0.5957693840737497,
       "base": 0.6505493940360005,
-      "logloss_modelo": 0.9971274054311682,
+      "logloss_modelo": 0.9971274054314496,
       "logloss_base": 1.074694010657645,
-      "mejora": 0.08420576587208228,
+      "mejora": 0.0842057658718216,
       "mercado": 0.582233179919348
      },
      "Más de 2.5": {
-      "modelo": 0.24663627457405918,
+      "modelo": 0.24663627457393258,
       "base": 0.24871101034043888,
-      "mejora": 0.008341953834451354
+      "mejora": 0.008341953834960392
      },
      "Ambos anotan": {
-      "modelo": 0.24684055415431694,
+      "modelo": 0.2468405541542788,
       "base": 0.24941995160314645,
-      "mejora": 0.010341584272831605
+      "mejora": 0.010341584272984483
      },
      "Córners más de 9.5": {
       "partidos": 294,
       "linea": 9.5,
-      "modelo": 0.24738782945197255,
+      "modelo": 0.24738782945197285,
       "base": 0.250109707344852,
-      "prob_media": 0.46187647558341177,
+      "prob_media": 0.4618764755834115,
       "frecuencia_real": 0.46598639455782315,
-      "mejora": 0.010882735907273289
+      "mejora": 0.010882735907272179
      },
      "Tarjetas más de 4.5": {
       "partidos": 294,
       "linea": 4.5,
-      "modelo": 0.21768539847477258,
+      "modelo": 0.21768539847477256,
       "base": 0.22225303977978533,
       "prob_media": 0.36235740068055816,
       "frecuencia_real": 0.3299319727891156,
-      "mejora": 0.020551535805937715
+      "mejora": 0.020551535805937826
      }
     },
     "acierto_1x2": 0.5413793103448276,
