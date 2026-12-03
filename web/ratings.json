@@ -3,28 +3,28 @@
   "niveles": {
    "normal": {
     "mejor": {
-     "apuestas": 180,
-     "aciertos": 0.6555555555555556,
-     "cuota_media": 1.4710555555555556,
-     "roi": -0.04022222222222225,
-     "roi_min": -0.1260780399154005,
-     "roi_max": 0.045633595470956
+     "apuestas": 182,
+     "aciertos": 0.6373626373626373,
+     "cuota_media": 1.4715934065934069,
+     "roi": -0.06653846153846156,
+     "roi_min": -0.15293592492783342,
+     "roi_max": 0.019859001850910316
     },
     "doble": {
      "apuestas": 157,
-     "aciertos": 0.3885350318471338,
-     "cuota_media": 2.2055171974522287,
-     "roi": -0.16343885350318477,
-     "roi_min": -0.30234632697313824,
-     "roi_max": -0.02453138003323127
+     "aciertos": 0.42038216560509556,
+     "cuota_media": 2.2007484076433115,
+     "roi": -0.09628152866242043,
+     "roi_min": -0.2367369845280318,
+     "roi_max": 0.04417392720319094
     },
     "triple": {
      "apuestas": 131,
-     "aciertos": 0.25190839694656486,
-     "cuota_media": 3.2969651297709923,
-     "roi": -0.20596506106870235,
-     "roi_min": -0.4046075065001242,
-     "roi_max": -0.007322615637280511
+     "aciertos": 0.26717557251908397,
+     "cuota_media": 3.2851331679389313,
+     "roi": -0.1577685267175573,
+     "roi_min": -0.3602821568746083,
+     "roi_max": 0.04474510343949367
     },
     "regla": {
      "cuota_min": 1.4,
@@ -33,28 +33,28 @@
    },
    "conservador": {
     "mejor": {
-     "apuestas": 180,
-     "aciertos": 0.8,
-     "cuota_media": 1.2382777777777778,
-     "roi": -0.009388888888888898,
-     "roi_min": -0.070453541226636,
-     "roi_max": 0.05167576344885821
+     "apuestas": 182,
+     "aciertos": 0.8076923076923077,
+     "cuota_media": 1.238241758241758,
+     "roi": -0.00016483516483517473,
+     "roi_min": -0.059983034583547645,
+     "roi_max": 0.059653364253877295
     },
     "doble": {
      "apuestas": 164,
-     "aciertos": 0.6341463414634146,
-     "cuota_media": 1.5458530487804878,
-     "roi": -0.02114756097560976,
-     "roi_min": -0.11730150935123031,
-     "roi_max": 0.0750063874000108
+     "aciertos": 0.6158536585365854,
+     "cuota_media": 1.5447670731707317,
+     "roi": -0.05104878048780489,
+     "roi_min": -0.1479483055892232,
+     "roi_max": 0.04585074461361343
     },
     "triple": {
-     "apuestas": 134,
-     "aciertos": 0.5522388059701493,
-     "cuota_media": 1.9316981791044772,
-     "roi": 0.067950223880597,
-     "roi_min": -0.07008847610320122,
-     "roi_max": 0.2059889238643952
+     "apuestas": 135,
+     "aciertos": 0.5259259259259259,
+     "cuota_media": 1.9314356444444445,
+     "roi": 0.01545599999999999,
+     "roi_min": -0.12233598708016749,
+     "roi_max": 0.15324798708016749
     },
     "regla": {
      "cuota_min": 1.2,
@@ -63,28 +63,28 @@
    },
    "muy_conservador": {
     "mejor": {
-     "apuestas": 143,
-     "aciertos": 0.8951048951048951,
-     "cuota_media": 1.0845454545454545,
-     "roi": -0.028601398601398556,
-     "roi_min": -0.07468716472347688,
-     "roi_max": 0.017484367520679764
+     "apuestas": 144,
+     "aciertos": 0.8958333333333334,
+     "cuota_media": 1.0848611111111113,
+     "roi": -0.027638888888888845,
+     "roi_min": -0.07343173804582026,
+     "roi_max": 0.018153960268042564
     },
     "doble": {
-     "apuestas": 100,
-     "aciertos": 0.82,
-     "cuota_media": 1.179267,
-     "roi": -0.037442999999999914,
-     "roi_min": -0.11247123300795286,
-     "roi_max": 0.03758523300795303
+     "apuestas": 102,
+     "aciertos": 0.8235294117647058,
+     "cuota_media": 1.1810245098039218,
+     "roi": -0.0312264705882352,
+     "roi_min": -0.1051101855732336,
+     "roi_max": 0.04265724439676319
     },
     "triple": {
-     "apuestas": 78,
-     "aciertos": 0.7564102564102564,
-     "cuota_media": 1.302589371794872,
-     "roi": -0.023487487179487027,
-     "roi_min": -0.12808416813641163,
-     "roi_max": 0.08110919377743758
+     "apuestas": 79,
+     "aciertos": 0.7468354430379747,
+     "cuota_media": 1.305074936708861,
+     "roi": -0.033560949367088456,
+     "roi_min": -0.1390771467088709,
+     "roi_max": 0.07195524797469396
     },
     "regla": {
      "cuota_min": 1.05,
@@ -93,14 +93,14 @@
    }
   },
   "valor": {
-   "apuestas": 180,
-   "aciertos": 0.2388888888888889,
-   "cuota_media": 4.358888888888889,
-   "roi": -0.12411111111111113,
-   "roi_min": -0.3389209083148796,
-   "roi_max": 0.09069868609265731
+   "apuestas": 181,
+   "aciertos": 0.2265193370165746,
+   "cuota_media": 4.377403314917127,
+   "roi": -0.15662983425414365,
+   "roi_min": -0.36936137543686365,
+   "roi_max": 0.056101706928576384
   },
-  "dias": 183,
+  "dias": 185,
   "ligas": [
    "eng",
    "esp",
@@ -109,9 +109,9 @@
    "ita"
   ],
   "desde": "2025-11-29",
-  "hasta": "2026-11-30"
+  "hasta": "2026-12-02"
  },
- "generado": "2026-12-02T21:44:41+00:00",
+ "generado": "2026-12-03T21:38:06+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -125,216 +125,124 @@
    "nombre": "Premier League (Inglaterra)",
    "temporada": "2026-27",
    "fuente": "footballdata",
-   "home": 1.4698,
-   "away": 1.2459,
-   "rho": -0.0675,
+   "home": 1.4675,
+   "away": 1.2362,
+   "rho": -0.0828,
    "conteos": {
     "córners": {
-     "home": 5.2281,
-     "away": 4.5507
+     "home": 5.244,
+     "away": 4.548
     },
     "tarjetas": {
-     "home": 1.8073,
-     "away": 2.2048
+     "home": 1.7983,
+     "away": 2.1996
     }
    },
    "arbitros": {
     "A Madley": {
      "partidos": 48,
      "tarjetas": 4.0,
-     "esperadas": 4.07
+     "esperadas": 4.06
     },
     "A Taylor": {
      "partidos": 61,
      "tarjetas": 3.57,
-     "esperadas": 4.08
+     "esperadas": 4.06
     },
     "C Kavanagh": {
-     "partidos": 62,
-     "tarjetas": 4.31,
-     "esperadas": 4.08
+     "partidos": 63,
+     "tarjetas": 4.24,
+     "esperadas": 4.07
     },
     "C Pawson": {
-     "partidos": 49,
-     "tarjetas": 3.69,
-     "esperadas": 4.1
+     "partidos": 50,
+     "tarjetas": 3.7,
+     "esperadas": 4.09
     },
     "D Bond": {
      "partidos": 14,
      "tarjetas": 4.0,
-     "esperadas": 4.0
+     "esperadas": 3.99
     },
     "D England": {
-     "partidos": 49,
-     "tarjetas": 4.29,
-     "esperadas": 4.03
+     "partidos": 50,
+     "tarjetas": 4.32,
+     "esperadas": 4.02
     },
     "J Brooks": {
      "partidos": 37,
      "tarjetas": 4.95,
-     "esperadas": 4.1
+     "esperadas": 4.09
     },
     "J Gillett": {
      "partidos": 46,
      "tarjetas": 4.13,
-     "esperadas": 4.14
+     "esperadas": 4.13
+    },
+    "L Smith": {
+     "partidos": 10,
+     "tarjetas": 4.0,
+     "esperadas": 4.02
     },
     "M Oliver": {
      "partidos": 64,
      "tarjetas": 3.77,
-     "esperadas": 4.08
+     "esperadas": 4.06
     },
     "M Salisbury": {
      "partidos": 34,
      "tarjetas": 3.68,
-     "esperadas": 4.0
+     "esperadas": 3.99
     },
     "P Bankes": {
      "partidos": 53,
      "tarjetas": 4.15,
-     "esperadas": 4.13
+     "esperadas": 4.12
     },
     "P Tierney": {
      "partidos": 18,
      "tarjetas": 3.67,
-     "esperadas": 3.99
+     "esperadas": 3.98
     },
     "R Jones": {
      "partidos": 48,
      "tarjetas": 4.15,
-     "esperadas": 4.12
+     "esperadas": 4.11
     },
     "S Attwell": {
      "partidos": 51,
      "tarjetas": 4.53,
-     "esperadas": 4.1
+     "esperadas": 4.09
     },
     "S Barrott": {
-     "partidos": 55,
-     "tarjetas": 4.0,
+     "partidos": 56,
+     "tarjetas": 3.98,
      "esperadas": 4.06
     },
     "S Hooper": {
      "partidos": 41,
      "tarjetas": 4.61,
-     "esperadas": 4.11
+     "esperadas": 4.1
     },
     "T Bramall": {
-     "partidos": 39,
-     "tarjetas": 3.77,
-     "esperadas": 4.03
+     "partidos": 40,
+     "tarjetas": 3.85,
+     "esperadas": 4.02
     },
     "T Harrington": {
-     "partidos": 34,
-     "tarjetas": 3.79,
-     "esperadas": 3.96
+     "partidos": 35,
+     "tarjetas": 3.77,
+     "esperadas": 3.97
     },
     "T Robinson": {
      "partidos": 25,
      "tarjetas": 4.28,
-     "esperadas": 4.02
+     "esperadas": 4.01
     }
    },
    "selecciones": {
-    "seguras": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Newcastle",
-      "visitante": "Manchester United",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "1X",
-      "etiqueta": "Newcastle o empate",
-      "prob": 0.7295,
-      "cuota": 1.42,
-      "ve": 0.0338,
-      "prob_mercado": 0.6615
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Chelsea",
-      "visitante": "Crystal Palace",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "o25",
-      "etiqueta": "Más de 2.5 goles",
-      "prob": 0.6142,
-      "cuota": 1.47,
-      "ve": -0.0971,
-      "prob_mercado": 0.637
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Bournemouth",
-      "visitante": "Brighton",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "X2",
-      "etiqueta": "Brighton o empate",
-      "prob": 0.6274,
-      "cuota": 1.66,
-      "ve": 0.0426,
-      "prob_mercado": 0.5617
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Hull",
-      "visitante": "Nottingham Forest",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "1X",
-      "etiqueta": "Hull o empate",
-      "prob": 0.6496,
-      "cuota": 1.82,
-      "ve": 0.18,
-      "prob_mercado": 0.5151
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Manchester City",
-      "visitante": "Leeds",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Manchester City",
-      "prob": 0.569,
-      "cuota": 1.63,
-      "ve": -0.0725,
-      "prob_mercado": 0.5757
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Liverpool",
-      "visitante": "Sunderland",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "o25",
-      "etiqueta": "Más de 2.5 goles",
-      "prob": 0.5072,
-      "cuota": 1.55,
-      "ve": -0.2138,
-      "prob_mercado": 0.6046
-     }
-    ],
+    "seguras": [],
     "valor": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Liverpool",
-      "visitante": "Sunderland",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "X2",
-      "etiqueta": "Sunderland o empate",
-      "prob": 0.4181,
-      "cuota": 3.45,
-      "ve": 0.4437,
-      "prob_mercado": 0.2735
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Hull",
-      "visitante": "Nottingham Forest",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Hull",
-      "prob": 0.3611,
-      "cuota": 3.8,
-      "ve": 0.3722,
-      "prob_mercado": 0.2463
-     },
      {
       "fecha": "2026-12-03",
       "local": "Tottenham",
@@ -342,661 +250,13 @@
       "inicio": "2026-12-03T20:00:00Z",
       "mercado": "2",
       "etiqueta": "Gana Fulham",
-      "prob": 0.294,
+      "prob": 0.2917,
       "cuota": 4.5,
-      "ve": 0.323,
+      "ve": 0.3127,
       "prob_mercado": 0.2075
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Chelsea",
-      "visitante": "Crystal Palace",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "2",
-      "etiqueta": "Gana Crystal Palace",
-      "prob": 0.2277,
-      "cuota": 5.07,
-      "ve": 0.1544,
-      "prob_mercado": 0.1838
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Bournemouth",
-      "visitante": "Brighton",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "2",
-      "etiqueta": "Gana Brighton",
-      "prob": 0.3585,
-      "cuota": 3.14,
-      "ve": 0.1257,
-      "prob_mercado": 0.2973
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Newcastle",
-      "visitante": "Manchester United",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Newcastle",
-      "prob": 0.4927,
-      "cuota": 2.26,
-      "ve": 0.1135,
-      "prob_mercado": 0.4148
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Aston Villa",
-      "visitante": "Everton",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.5263,
-      "cuota": 2.1,
-      "ve": 0.1052,
-      "prob_mercado": 0.4444
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Manchester City",
-      "visitante": "Leeds",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.4622,
-      "cuota": 2.34,
-      "ve": 0.0815,
-      "prob_mercado": 0.4
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Brentford",
-      "visitante": "Arsenal",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.536,
-      "cuota": 2.0,
-      "ve": 0.072,
-      "prob_mercado": 0.4681
      }
     ],
     "partidos": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Aston Villa",
-      "visitante": "Everton",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Aston Villa",
-        "prob": 0.4621,
-        "cuota": 1.95,
-        "ve": -0.0989,
-        "prob_mercado": 0.481
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2752,
-        "cuota": 3.64,
-        "ve": 0.0017,
-        "prob_mercado": 0.2577
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Everton",
-        "prob": 0.2627,
-        "cuota": 3.59,
-        "ve": -0.0569,
-        "prob_mercado": 0.2613
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Aston Villa o empate",
-        "prob": 0.7373,
-        "cuota": 1.27,
-        "ve": -0.0638,
-        "prob_mercado": 0.7387
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Everton o empate",
-        "prob": 0.5379,
-        "cuota": 1.81,
-        "ve": -0.0278,
-        "prob_mercado": 0.519
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7248,
-        "cuota": 1.26,
-        "ve": -0.0841,
-        "prob_mercado": 0.7423
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.4737,
-        "cuota": 1.68,
-        "ve": -0.2042,
-        "prob_mercado": 0.5556
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.5263,
-        "cuota": 2.1,
-        "ve": 0.1052,
-        "prob_mercado": 0.4444
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Manchester City",
-      "visitante": "Leeds",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Manchester City",
-        "prob": 0.569,
-        "cuota": 1.63,
-        "ve": -0.0725,
-        "prob_mercado": 0.5757
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2403,
-        "cuota": 4.14,
-        "ve": -0.0052,
-        "prob_mercado": 0.2267
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Leeds",
-        "prob": 0.1907,
-        "cuota": 4.75,
-        "ve": -0.0942,
-        "prob_mercado": 0.1976
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Manchester City o empate",
-        "prob": 0.8093,
-        "cuota": 1.17,
-        "ve": -0.0535,
-        "prob_mercado": 0.8024
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Leeds o empate",
-        "prob": 0.431,
-        "cuota": 2.21,
-        "ve": -0.0466,
-        "prob_mercado": 0.4243
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7597,
-        "cuota": 1.21,
-        "ve": -0.0781,
-        "prob_mercado": 0.7733
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.5378,
-        "cuota": 1.56,
-        "ve": -0.161,
-        "prob_mercado": 0.6
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.4622,
-        "cuota": 2.34,
-        "ve": 0.0815,
-        "prob_mercado": 0.4
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Liverpool",
-      "visitante": "Sunderland",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Liverpool",
-        "prob": 0.5818,
-        "cuota": 1.3,
-        "ve": -0.2437,
-        "prob_mercado": 0.7265
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2426,
-        "cuota": 5.51,
-        "ve": 0.3367,
-        "prob_mercado": 0.1714
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Sunderland",
-        "prob": 0.1755,
-        "cuota": 9.25,
-        "ve": 0.6234,
-        "prob_mercado": 0.1021
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Liverpool o empate",
-        "prob": 0.8244,
-        "cuota": 1.05,
-        "ve": -0.1329,
-        "prob_mercado": 0.8979
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Sunderland o empate",
-        "prob": 0.4181,
-        "cuota": 3.45,
-        "ve": 0.4437,
-        "prob_mercado": 0.2735
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7573,
-        "cuota": 1.14,
-        "ve": -0.1368,
-        "prob_mercado": 0.8286
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.5072,
-        "cuota": 1.55,
-        "ve": -0.2138,
-        "prob_mercado": 0.6046
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.4928,
-        "cuota": 2.37,
-        "ve": 0.1679,
-        "prob_mercado": 0.3954
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Brentford",
-      "visitante": "Arsenal",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Brentford",
-        "prob": 0.2808,
-        "cuota": 3.76,
-        "ve": 0.0558,
-        "prob_mercado": 0.249
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2805,
-        "cuota": 3.59,
-        "ve": 0.007,
-        "prob_mercado": 0.2608
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Arsenal",
-        "prob": 0.4387,
-        "cuota": 1.91,
-        "ve": -0.1621,
-        "prob_mercado": 0.4902
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Brentford o empate",
-        "prob": 0.5613,
-        "cuota": 1.84,
-        "ve": 0.0308,
-        "prob_mercado": 0.5098
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Arsenal o empate",
-        "prob": 0.7192,
-        "cuota": 1.25,
-        "ve": -0.1034,
-        "prob_mercado": 0.751
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7195,
-        "cuota": 1.27,
-        "ve": -0.0887,
-        "prob_mercado": 0.7392
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.464,
-        "cuota": 1.76,
-        "ve": -0.1834,
-        "prob_mercado": 0.5319
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.536,
-        "cuota": 2.0,
-        "ve": 0.072,
-        "prob_mercado": 0.4681
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Chelsea",
-      "visitante": "Crystal Palace",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Chelsea",
-        "prob": 0.5399,
-        "cuota": 1.55,
-        "ve": -0.1632,
-        "prob_mercado": 0.6011
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2325,
-        "cuota": 4.33,
-        "ve": 0.0067,
-        "prob_mercado": 0.2152
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Crystal Palace",
-        "prob": 0.2277,
-        "cuota": 5.07,
-        "ve": 0.1544,
-        "prob_mercado": 0.1838
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Chelsea o empate",
-        "prob": 0.7724,
-        "cuota": 1.14,
-        "ve": -0.1184,
-        "prob_mercado": 0.8162
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Crystal Palace o empate",
-        "prob": 0.4602,
-        "cuota": 2.34,
-        "ve": 0.0748,
-        "prob_mercado": 0.3989
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7676,
-        "cuota": 1.19,
-        "ve": -0.0888,
-        "prob_mercado": 0.7848
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6142,
-        "cuota": 1.47,
-        "ve": -0.0971,
-        "prob_mercado": 0.637
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.3858,
-        "cuota": 2.58,
-        "ve": -0.0046,
-        "prob_mercado": 0.363
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Hull",
-      "visitante": "Nottingham Forest",
-      "inicio": "2026-12-02T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Hull",
-        "prob": 0.3611,
-        "cuota": 3.8,
-        "ve": 0.3722,
-        "prob_mercado": 0.2463
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2885,
-        "cuota": 3.48,
-        "ve": 0.004,
-        "prob_mercado": 0.2689
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Nottingham Forest",
-        "prob": 0.3505,
-        "cuota": 1.93,
-        "ve": -0.3235,
-        "prob_mercado": 0.4849
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Hull o empate",
-        "prob": 0.6496,
-        "cuota": 1.82,
-        "ve": 0.18,
-        "prob_mercado": 0.5151
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Nottingham Forest o empate",
-        "prob": 0.639,
-        "cuota": 1.24,
-        "ve": -0.2067,
-        "prob_mercado": 0.7537
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7116,
-        "cuota": 1.28,
-        "ve": -0.0892,
-        "prob_mercado": 0.7311
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.4518,
-        "cuota": 1.88,
-        "ve": -0.1506,
-        "prob_mercado": 0.496
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.5482,
-        "cuota": 1.85,
-        "ve": 0.0142,
-        "prob_mercado": 0.504
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Bournemouth",
-      "visitante": "Brighton",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Bournemouth",
-        "prob": 0.3726,
-        "cuota": 2.13,
-        "ve": -0.2064,
-        "prob_mercado": 0.4383
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2689,
-        "cuota": 3.53,
-        "ve": -0.0508,
-        "prob_mercado": 0.2644
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Brighton",
-        "prob": 0.3585,
-        "cuota": 3.14,
-        "ve": 0.1257,
-        "prob_mercado": 0.2973
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Bournemouth o empate",
-        "prob": 0.6415,
-        "cuota": 1.33,
-        "ve": -0.1478,
-        "prob_mercado": 0.7027
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Brighton o empate",
-        "prob": 0.6274,
-        "cuota": 1.66,
-        "ve": 0.0426,
-        "prob_mercado": 0.5617
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7311,
-        "cuota": 1.27,
-        "ve": -0.0722,
-        "prob_mercado": 0.7356
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.5304,
-        "cuota": 1.67,
-        "ve": -0.1142,
-        "prob_mercado": 0.5605
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.4696,
-        "cuota": 2.13,
-        "ve": 0.0002,
-        "prob_mercado": 0.4395
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Newcastle",
-      "visitante": "Manchester United",
-      "inicio": "2026-12-02T20:15:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Newcastle",
-        "prob": 0.4927,
-        "cuota": 2.26,
-        "ve": 0.1135,
-        "prob_mercado": 0.4148
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2368,
-        "cuota": 3.8,
-        "ve": -0.1002,
-        "prob_mercado": 0.2467
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Manchester United",
-        "prob": 0.2706,
-        "cuota": 2.77,
-        "ve": -0.2504,
-        "prob_mercado": 0.3385
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Newcastle o empate",
-        "prob": 0.7295,
-        "cuota": 1.42,
-        "ve": 0.0338,
-        "prob_mercado": 0.6615
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Manchester United o empate",
-        "prob": 0.5074,
-        "cuota": 1.6,
-        "ve": -0.1871,
-        "prob_mercado": 0.5852
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7633,
-        "cuota": 1.24,
-        "ve": -0.05,
-        "prob_mercado": 0.7533
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6339,
-        "cuota": 1.45,
-        "ve": -0.0808,
-        "prob_mercado": 0.6437
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.3661,
-        "cuota": 2.62,
-        "ve": -0.0408,
-        "prob_mercado": 0.3563
-       }
-      ]
-     },
      {
       "fecha": "2026-12-03",
       "local": "Tottenham",
@@ -1006,181 +266,106 @@
        {
         "mercado": "1",
         "etiqueta": "Gana Tottenham",
-        "prob": 0.4136,
+        "prob": 0.4123,
         "cuota": 1.71,
-        "ve": -0.2927,
+        "ve": -0.295,
         "prob_mercado": 0.5461
        },
        {
         "mercado": "X",
         "etiqueta": "Empate",
-        "prob": 0.2925,
+        "prob": 0.296,
         "cuota": 3.79,
-        "ve": 0.1086,
+        "ve": 0.1218,
         "prob_mercado": 0.2464
        },
        {
         "mercado": "2",
         "etiqueta": "Gana Fulham",
-        "prob": 0.294,
+        "prob": 0.2917,
         "cuota": 4.5,
-        "ve": 0.323,
+        "ve": 0.3127,
         "prob_mercado": 0.2075
        },
        {
         "mercado": "1X",
         "etiqueta": "Tottenham o empate",
-        "prob": 0.7061,
+        "prob": 0.7083,
         "cuota": 1.18,
-        "ve": -0.168,
+        "ve": -0.1654,
         "prob_mercado": 0.7925
        },
        {
         "mercado": "X2",
         "etiqueta": "Fulham o empate",
-        "prob": 0.5865,
+        "prob": 0.5877,
         "cuota": 2.06,
-        "ve": 0.2066,
+        "ve": 0.2091,
         "prob_mercado": 0.4539
        },
        {
         "mercado": "12",
         "etiqueta": "No hay empate",
-        "prob": 0.7076,
+        "prob": 0.704,
         "cuota": 1.24,
-        "ve": -0.1232,
+        "ve": -0.1277,
         "prob_mercado": 0.7536
        },
        {
         "mercado": "o25",
         "etiqueta": "Más de 2.5 goles",
-        "prob": 0.4263,
+        "prob": 0.4281,
         "cuota": 1.73,
-        "ve": -0.2625,
+        "ve": -0.2594,
         "prob_mercado": 0.5399
        },
        {
         "mercado": "u25",
         "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.5737,
+        "prob": 0.5719,
         "cuota": 2.03,
-        "ve": 0.1646,
+        "ve": 0.161,
         "prob_mercado": 0.4601
        }
       ]
      }
     ],
-    "combinadas": [
-     {
-      "prob": 0.4481,
-      "cuota": 2.09,
-      "ve": -0.0647,
-      "patas": [
-       {
-        "fecha": "2026-12-02",
-        "local": "Newcastle",
-        "visitante": "Manchester United",
-        "inicio": "2026-12-02T20:15:00Z",
-        "mercado": "1X",
-        "etiqueta": "Newcastle o empate",
-        "prob": 0.7295,
-        "cuota": 1.42,
-        "ve": 0.0338,
-        "prob_mercado": 0.6615
-       },
-       {
-        "fecha": "2026-12-02",
-        "local": "Chelsea",
-        "visitante": "Crystal Palace",
-        "inicio": "2026-12-02T19:30:00Z",
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6142,
-        "cuota": 1.47,
-        "ve": -0.0971,
-        "prob_mercado": 0.637
-       }
-      ]
-     },
-     {
-      "prob": 0.2811,
-      "cuota": 3.47,
-      "ve": -0.0259,
-      "patas": [
-       {
-        "fecha": "2026-12-02",
-        "local": "Newcastle",
-        "visitante": "Manchester United",
-        "inicio": "2026-12-02T20:15:00Z",
-        "mercado": "1X",
-        "etiqueta": "Newcastle o empate",
-        "prob": 0.7295,
-        "cuota": 1.42,
-        "ve": 0.0338,
-        "prob_mercado": 0.6615
-       },
-       {
-        "fecha": "2026-12-02",
-        "local": "Chelsea",
-        "visitante": "Crystal Palace",
-        "inicio": "2026-12-02T19:30:00Z",
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6142,
-        "cuota": 1.47,
-        "ve": -0.0971,
-        "prob_mercado": 0.637
-       },
-       {
-        "fecha": "2026-12-02",
-        "local": "Bournemouth",
-        "visitante": "Brighton",
-        "inicio": "2026-12-02T20:15:00Z",
-        "mercado": "X2",
-        "etiqueta": "Brighton o empate",
-        "prob": 0.6274,
-        "cuota": 1.66,
-        "ve": 0.0426,
-        "prob_mercado": 0.5617
-       }
-      ]
-     }
-    ],
+    "combinadas": [],
     "historial": {
      "seguras": {
       "apuestas": 297,
-      "aciertos": 0.5892255892255892,
-      "cuota_media": 1.5747474747474748,
-      "roi": -0.07922558922558923,
-      "roi_min": -0.15329492768528835,
-      "roi_max": -0.0051562507658901024
+      "aciertos": 0.6094276094276094,
+      "cuota_media": 1.5795286195286196,
+      "roi": -0.045319865319865316,
+      "roi_min": -0.11904006445723035,
+      "roi_max": 0.02840033381749972
      },
      "valor": {
       "apuestas": 290,
-      "aciertos": 0.3,
-      "cuota_media": 3.507551724137931,
-      "roi": -0.14348275862068965,
-      "roi_min": -0.28228389136325005,
-      "roi_max": -0.004681625878129231
+      "aciertos": 0.2827586206896552,
+      "cuota_media": 3.540758620689655,
+      "roi": -0.18444827586206897,
+      "roi_min": -0.3219801861142124,
+      "roi_max": -0.04691636560992554
      },
      "doble": {
       "apuestas": 36,
-      "aciertos": 0.4444444444444444,
-      "cuota_media": 2.1716666666666664,
-      "roi": -0.03416666666666668,
-      "roi_min": -0.33535335469443944,
-      "roi_max": 0.2670200213611061
+      "aciertos": 0.4722222222222222,
+      "cuota_media": 2.1655555555555557,
+      "roi": 0.0161111111111111,
+      "roi_min": -0.2836782357308644,
+      "roi_max": 0.3159004579530866
      },
      "triple": {
       "apuestas": 36,
-      "aciertos": 0.2222222222222222,
-      "cuota_media": 3.3025,
-      "roi": -0.2963888888888889,
-      "roi_min": -0.6638792735477856,
-      "roi_max": 0.07110149577000774
+      "aciertos": 0.3055555555555556,
+      "cuota_media": 3.3005555555555555,
+      "roi": -0.048888888888888905,
+      "roi_min": -0.4491946366124182,
+      "roi_max": 0.35141685883464036
      },
-     "desde": "2025-11-29",
-     "hasta": "2026-11-29"
+     "desde": "2025-12-02",
+     "hasta": "2026-12-02"
     }
    },
    "top": {
@@ -1191,384 +376,384 @@
     "n": 3,
     "label": "Descenso"
    },
-   "partidos_modelo": 880,
-   "ultimo_resultado": "2026-11-29",
+   "partidos_modelo": 889,
+   "ultimo_resultado": "2026-12-02",
    "equipos": [
     {
      "nombre": "Arsenal",
-     "ataque": 1.2431,
-     "defensa": 0.5881,
-     "local": 1.0488,
-     "partidos": 88,
+     "ataque": 1.2519,
+     "defensa": 0.5908,
+     "local": 1.0444,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.1334,
-      0.8117
+      1.1227,
+      0.8091
      ],
      "tarjetas": [
-      0.9086,
-      1.0791
+      0.9107,
+      1.075
      ]
     },
     {
      "nombre": "Manchester City",
-     "ataque": 1.3727,
-     "defensa": 0.783,
-     "local": 1.065,
-     "partidos": 88,
+     "ataque": 1.3762,
+     "defensa": 0.7739,
+     "local": 1.0615,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.226,
-      0.8417
+      1.2183,
+      0.8467
      ],
      "tarjetas": [
-      0.9263,
-      1.0515
+      0.92,
+      1.0406
      ]
     },
     {
      "nombre": "Liverpool",
-     "ataque": 1.3585,
-     "defensa": 0.8588,
-     "local": 0.9491,
-     "partidos": 88,
+     "ataque": 1.3653,
+     "defensa": 0.8633,
+     "local": 0.9526,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.2197,
-      0.887
+      1.2291,
+      0.8838
      ],
      "tarjetas": [
-      0.9511,
-      1.0386
-     ]
-    },
-    {
-     "nombre": "Brighton",
-     "ataque": 1.2281,
-     "defensa": 0.8542,
-     "local": 1.0239,
-     "partidos": 88,
-     "sin_datos": false,
-     "córners": [
-      1.0073,
-      0.9725
-     ],
-     "tarjetas": [
-      1.0569,
-      1.0017
+      0.9492,
+      1.0319
      ]
     },
     {
      "nombre": "Bournemouth",
-     "ataque": 1.2646,
-     "defensa": 0.9047,
-     "local": 0.8913,
-     "partidos": 88,
+     "ataque": 1.2613,
+     "defensa": 0.8927,
+     "local": 0.8727,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.0809,
-      0.9705
+      1.0647,
+      0.978
      ],
      "tarjetas": [
-      1.1222,
-      1.0153
+      1.1166,
+      1.0147
+     ]
+    },
+    {
+     "nombre": "Brighton",
+     "ataque": 1.2058,
+     "defensa": 0.8419,
+     "local": 1.0369,
+     "partidos": 89,
+     "sin_datos": false,
+     "córners": [
+      1.014,
+      0.9586
+     ],
+     "tarjetas": [
+      1.0559,
+      0.9977
      ]
     },
     {
      "nombre": "Brentford",
-     "ataque": 1.1352,
-     "defensa": 0.925,
-     "local": 1.1188,
-     "partidos": 88,
+     "ataque": 1.1406,
+     "defensa": 0.9305,
+     "local": 1.1129,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      0.9659,
-      1.072
+      0.9616,
+      1.0626
      ],
      "tarjetas": [
-      0.9716,
-      1.001
+      0.9685,
+      1.0023
      ]
     },
     {
      "nombre": "Nottingham Forest",
-     "ataque": 1.1184,
-     "defensa": 0.9194,
-     "local": 0.8047,
-     "partidos": 88,
+     "ataque": 1.1166,
+     "defensa": 0.9236,
+     "local": 0.808,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      0.9813,
-      1.0
+      0.9718,
+      1.0088
      ],
      "tarjetas": [
-      0.9652,
-      0.9879
+      0.9617,
+      0.9955
      ]
     },
     {
      "nombre": "Chelsea",
-     "ataque": 1.1995,
-     "defensa": 1.0107,
-     "local": 0.9893,
-     "partidos": 88,
+     "ataque": 1.2024,
+     "defensa": 1.0124,
+     "local": 0.9873,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.137,
-      0.9012
+      1.1531,
+      0.894
      ],
      "tarjetas": [
-      1.1092,
-      1.134
-     ]
-    },
-    {
-     "nombre": "Leeds",
-     "ataque": 1.0081,
-     "defensa": 0.8596,
-     "local": 1.0451,
-     "partidos": 50,
-     "sin_datos": false,
-     "córners": [
-      0.9556,
-      0.9739
-     ],
-     "tarjetas": [
-      0.9437,
-      0.9697
+      1.1043,
+      1.143
      ]
     },
     {
      "nombre": "Aston Villa",
-     "ataque": 1.1142,
-     "defensa": 0.9742,
-     "local": 1.0078,
-     "partidos": 88,
+     "ataque": 1.1216,
+     "defensa": 0.9824,
+     "local": 1.0113,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.042,
-      0.9729
+      1.0517,
+      0.9791
      ],
      "tarjetas": [
-      0.9631,
-      1.1311
+      0.9724,
+      1.1401
+     ]
+    },
+    {
+     "nombre": "Leeds",
+     "ataque": 0.9852,
+     "defensa": 0.8599,
+     "local": 1.0637,
+     "partidos": 51,
+     "sin_datos": false,
+     "córners": [
+      0.9596,
+      0.9703
+     ],
+     "tarjetas": [
+      0.9329,
+      0.9619
      ]
     },
     {
      "nombre": "Manchester United",
-     "ataque": 1.1051,
-     "defensa": 1.0601,
-     "local": 1.1298,
-     "partidos": 88,
+     "ataque": 1.1027,
+     "defensa": 1.0656,
+     "local": 1.1305,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.0608,
-      0.9782
+      1.0536,
+      0.9722
      ],
      "tarjetas": [
-      1.0028,
-      1.0
-     ]
-    },
-    {
-     "nombre": "Tottenham",
-     "ataque": 1.006,
-     "defensa": 0.9723,
-     "local": 0.9721,
-     "partidos": 88,
-     "sin_datos": false,
-     "córners": [
-      1.1771,
-      0.9587
-     ],
-     "tarjetas": [
-      1.0656,
-      1.0311
+      1.0073,
+      1.0077
      ]
     },
     {
      "nombre": "Newcastle",
-     "ataque": 1.0216,
-     "defensa": 0.9939,
-     "local": 1.1927,
-     "partidos": 88,
+     "ataque": 1.0286,
+     "defensa": 0.9933,
+     "local": 1.1865,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.0999,
-      0.9908
+      1.0923,
+      0.9848
      ],
      "tarjetas": [
-      1.0321,
-      1.0925
+      1.0395,
+      1.0962
      ]
     },
     {
      "nombre": "Hull",
-     "ataque": 0.9071,
-     "defensa": 0.8831,
-     "local": 1.0218,
-     "partidos": 12,
+     "ataque": 0.9134,
+     "defensa": 0.8793,
+     "local": 1.0192,
+     "partidos": 13,
      "sin_datos": false,
      "córners": [
-      0.9468,
-      1.0688
+      0.9654,
+      1.0497
      ],
      "tarjetas": [
-      1.0628,
-      0.9675
+      1.0713,
+      0.9602
+     ]
+    },
+    {
+     "nombre": "Tottenham",
+     "ataque": 1.0091,
+     "defensa": 0.9762,
+     "local": 0.9709,
+     "partidos": 88,
+     "sin_datos": false,
+     "córners": [
+      1.1739,
+      0.9585
+     ],
+     "tarjetas": [
+      1.0661,
+      1.0323
      ]
     },
     {
      "nombre": "Everton",
-     "ataque": 0.8824,
-     "defensa": 0.9074,
-     "local": 1.043,
-     "partidos": 88,
+     "ataque": 0.8941,
+     "defensa": 0.9178,
+     "local": 1.0338,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      0.9281,
-      1.0616
+      0.9341,
+      1.0712
      ],
      "tarjetas": [
-      0.9981,
-      0.9103
+      1.0076,
+      0.9198
      ]
     },
     {
      "nombre": "Fulham",
-     "ataque": 0.8826,
-     "defensa": 0.9154,
-     "local": 1.1024,
+     "ataque": 0.8878,
+     "defensa": 0.9182,
+     "local": 1.097,
      "partidos": 88,
      "sin_datos": false,
      "córners": [
-      1.0596,
-      0.9962
+      1.0578,
+      0.9958
      ],
      "tarjetas": [
-      1.0001,
-      0.9421
+      1.0016,
+      0.9441
      ]
     },
     {
      "nombre": "Sunderland",
-     "ataque": 0.8366,
-     "defensa": 0.9541,
-     "local": 0.9259,
-     "partidos": 50,
+     "ataque": 0.8425,
+     "defensa": 0.966,
+     "local": 0.9225,
+     "partidos": 51,
      "sin_datos": false,
      "córners": [
-      0.8653,
-      0.9916
+      0.8605,
+      1.0048
      ],
      "tarjetas": [
-      1.053,
-      0.9925
+      1.0451,
+      0.9899
      ]
     },
     {
      "nombre": "Crystal Palace",
-     "ataque": 0.9645,
-     "defensa": 1.1223,
-     "local": 0.9472,
-     "partidos": 88,
+     "ataque": 0.9658,
+     "defensa": 1.1266,
+     "local": 0.9463,
+     "partidos": 89,
      "sin_datos": false,
      "córners": [
-      0.9104,
-      1.0894
+      0.9023,
+      1.1055
      ],
      "tarjetas": [
-      0.9776,
-      0.9729
-     ]
-    },
-    {
-     "nombre": "Ipswich",
-     "ataque": 0.9654,
-     "defensa": 1.3689,
-     "local": 0.8762,
-     "partidos": 50,
-     "sin_datos": false,
-     "córners": [
-      0.8593,
-      1.1019
-     ],
-     "tarjetas": [
-      1.0053,
-      1.0308
+      0.9875,
+      0.9699
      ]
     },
     {
      "nombre": "Coventry",
-     "ataque": 0.8296,
-     "defensa": 1.3178,
-     "local": 1.1404,
-     "partidos": 12,
+     "ataque": 0.8368,
+     "defensa": 1.2596,
+     "local": 1.142,
+     "partidos": 13,
      "sin_datos": false,
      "córners": [
-      0.9134,
-      1.0019
+      0.9066,
+      1.0209
      ],
      "tarjetas": [
-      0.9278,
-      0.9622
+      0.9171,
+      0.9623
+     ]
+    },
+    {
+     "nombre": "Ipswich",
+     "ataque": 0.9183,
+     "defensa": 1.3748,
+     "local": 0.9011,
+     "partidos": 51,
+     "sin_datos": false,
+     "córners": [
+      0.873,
+      1.0949
+     ],
+     "tarjetas": [
+      1.0051,
+      1.0192
      ]
     }
    ],
    "tabla": {
     "Arsenal": {
-     "pj": 12,
-     "pts": 29,
-     "gf": 19,
-     "gc": 9
+     "pj": 13,
+     "pts": 30,
+     "gf": 20,
+     "gc": 10
     },
     "Aston Villa": {
-     "pj": 12,
-     "pts": 15,
-     "gf": 16,
-     "gc": 19
+     "pj": 13,
+     "pts": 18,
+     "gf": 18,
+     "gc": 20
     },
     "Bournemouth": {
-     "pj": 12,
-     "pts": 21,
+     "pj": 13,
+     "pts": 22,
      "gf": 20,
      "gc": 15
     },
     "Brentford": {
-     "pj": 12,
-     "pts": 20,
-     "gf": 24,
-     "gc": 11
+     "pj": 13,
+     "pts": 21,
+     "gf": 25,
+     "gc": 12
     },
     "Brighton": {
-     "pj": 12,
-     "pts": 22,
+     "pj": 13,
+     "pts": 23,
      "gf": 26,
      "gc": 10
     },
     "Chelsea": {
-     "pj": 12,
-     "pts": 16,
-     "gf": 22,
-     "gc": 23
+     "pj": 13,
+     "pts": 19,
+     "gf": 24,
+     "gc": 24
     },
     "Coventry": {
-     "pj": 12,
-     "pts": 12,
-     "gf": 13,
+     "pj": 13,
+     "pts": 15,
+     "gf": 15,
      "gc": 24
     },
     "Crystal Palace": {
-     "pj": 12,
+     "pj": 13,
      "pts": 7,
-     "gf": 14,
-     "gc": 30
+     "gf": 15,
+     "gc": 32
     },
     "Everton": {
-     "pj": 12,
+     "pj": 13,
      "pts": 17,
-     "gf": 13,
-     "gc": 15
+     "gf": 14,
+     "gc": 17
     },
     "Fulham": {
      "pj": 12,
@@ -1577,58 +762,58 @@
      "gc": 15
     },
     "Hull": {
-     "pj": 12,
-     "pts": 17,
-     "gf": 16,
-     "gc": 13
+     "pj": 13,
+     "pts": 18,
+     "gf": 17,
+     "gc": 14
     },
     "Ipswich": {
-     "pj": 12,
+     "pj": 13,
      "pts": 12,
      "gf": 17,
-     "gc": 24
+     "gc": 26
     },
     "Leeds": {
-     "pj": 12,
+     "pj": 13,
      "pts": 20,
      "gf": 17,
-     "gc": 9
-    },
-    "Liverpool": {
-     "pj": 12,
-     "pts": 22,
-     "gf": 19,
      "gc": 11
     },
+    "Liverpool": {
+     "pj": 13,
+     "pts": 25,
+     "gf": 21,
+     "gc": 12
+    },
     "Manchester City": {
-     "pj": 12,
-     "pts": 23,
-     "gf": 24,
+     "pj": 13,
+     "pts": 26,
+     "gf": 26,
      "gc": 16
     },
     "Manchester United": {
-     "pj": 12,
+     "pj": 13,
      "pts": 8,
-     "gf": 14,
-     "gc": 27
+     "gf": 15,
+     "gc": 29
     },
     "Newcastle": {
-     "pj": 12,
-     "pts": 16,
-     "gf": 16,
-     "gc": 18
+     "pj": 13,
+     "pts": 19,
+     "gf": 18,
+     "gc": 19
     },
     "Nottingham Forest": {
-     "pj": 12,
-     "pts": 12,
-     "gf": 12,
-     "gc": 17
+     "pj": 13,
+     "pts": 13,
+     "gf": 13,
+     "gc": 18
     },
     "Sunderland": {
-     "pj": 12,
+     "pj": 13,
      "pts": 9,
-     "gf": 8,
-     "gc": 19
+     "gf": 9,
+     "gc": 21
     },
     "Tottenham": {
      "pj": 12,
@@ -1639,84 +824,48 @@
    },
    "restantes": [
     [
-     "Coventry",
-     "Ipswich"
-    ],
-    [
-     "Aston Villa",
-     "Everton"
-    ],
-    [
-     "Manchester City",
-     "Leeds"
-    ],
-    [
-     "Liverpool",
-     "Sunderland"
-    ],
-    [
-     "Brentford",
-     "Arsenal"
-    ],
-    [
-     "Chelsea",
-     "Crystal Palace"
-    ],
-    [
-     "Hull",
-     "Nottingham Forest"
-    ],
-    [
-     "Bournemouth",
-     "Brighton"
-    ],
-    [
-     "Newcastle",
-     "Manchester United"
-    ],
-    [
      "Tottenham",
      "Fulham"
-    ],
-    [
-     "Chelsea",
-     "Liverpool"
-    ],
-    [
-     "Tottenham",
-     "Arsenal"
-    ],
-    [
-     "Newcastle",
-     "Sunderland"
-    ],
-    [
-     "Everton",
-     "Fulham"
-    ],
-    [
-     "Manchester United",
-     "Coventry"
-    ],
-    [
-     "Aston Villa",
-     "Crystal Palace"
-    ],
-    [
-     "Nottingham Forest",
-     "Brighton"
-    ],
-    [
-     "Bournemouth",
-     "Hull"
     ],
     [
      "Leeds",
      "Ipswich"
     ],
     [
+     "Bournemouth",
+     "Hull"
+    ],
+    [
+     "Nottingham Forest",
+     "Brighton"
+    ],
+    [
+     "Aston Villa",
+     "Crystal Palace"
+    ],
+    [
      "Brentford",
      "Manchester City"
+    ],
+    [
+     "Everton",
+     "Fulham"
+    ],
+    [
+     "Newcastle",
+     "Sunderland"
+    ],
+    [
+     "Manchester United",
+     "Coventry"
+    ],
+    [
+     "Tottenham",
+     "Arsenal"
+    ],
+    [
+     "Chelsea",
+     "Liverpool"
     ],
     [
      "Fulham",
@@ -1739,8 +888,8 @@
      "Chelsea"
     ],
     [
-     "Brighton",
-     "Everton"
+     "Sunderland",
+     "Nottingham Forest"
     ],
     [
      "Ipswich",
@@ -1755,36 +904,20 @@
      "Tottenham"
     ],
     [
-     "Sunderland",
-     "Nottingham Forest"
-    ],
-    [
-     "Bournemouth",
-     "Coventry"
-    ],
-    [
-     "Chelsea",
-     "Aston Villa"
-    ],
-    [
-     "Liverpool",
-     "Tottenham"
-    ],
-    [
-     "Arsenal",
-     "Manchester United"
-    ],
-    [
-     "Sunderland",
-     "Crystal Palace"
-    ],
-    [
-     "Leeds",
-     "Fulham"
+     "Brighton",
+     "Everton"
     ],
     [
      "Nottingham Forest",
      "Everton"
+    ],
+    [
+     "Brentford",
+     "Newcastle"
+    ],
+    [
+     "Leeds",
+     "Fulham"
     ],
     [
      "Brighton",
@@ -1795,28 +928,24 @@
      "Hull"
     ],
     [
-     "Brentford",
-     "Newcastle"
+     "Sunderland",
+     "Crystal Palace"
     ],
     [
-     "Aston Villa",
-     "Leeds"
+     "Bournemouth",
+     "Coventry"
     ],
     [
-     "Everton",
-     "Sunderland"
+     "Arsenal",
+     "Manchester United"
     ],
     [
-     "Fulham",
-     "Brighton"
+     "Liverpool",
+     "Tottenham"
     ],
     [
-     "Ipswich",
-     "Brentford"
-    ],
-    [
-     "Hull",
-     "Liverpool"
+     "Chelsea",
+     "Aston Villa"
     ],
     [
      "Newcastle",
@@ -1827,16 +956,36 @@
      "Bournemouth"
     ],
     [
+     "Hull",
+     "Liverpool"
+    ],
+    [
+     "Aston Villa",
+     "Leeds"
+    ],
+    [
+     "Fulham",
+     "Brighton"
+    ],
+    [
+     "Everton",
+     "Sunderland"
+    ],
+    [
+     "Ipswich",
+     "Brentford"
+    ],
+    [
+     "Coventry",
+     "Chelsea"
+    ],
+    [
      "Manchester United",
      "Nottingham Forest"
     ],
     [
      "Crystal Palace",
      "Arsenal"
-    ],
-    [
-     "Coventry",
-     "Chelsea"
     ],
     [
      "Hull",
@@ -1851,16 +1000,12 @@
      "Manchester City"
     ],
     [
-     "Coventry",
-     "Brentford"
+     "Crystal Palace",
+     "Bournemouth"
     ],
     [
-     "Newcastle",
-     "Nottingham Forest"
-    ],
-    [
-     "Fulham",
-     "Arsenal"
+     "Ipswich",
+     "Chelsea"
     ],
     [
      "Manchester United",
@@ -1871,32 +1016,28 @@
      "Liverpool"
     ],
     [
-     "Ipswich",
-     "Chelsea"
+     "Newcastle",
+     "Nottingham Forest"
     ],
     [
-     "Crystal Palace",
-     "Bournemouth"
+     "Coventry",
+     "Brentford"
+    ],
+    [
+     "Fulham",
+     "Arsenal"
     ],
     [
      "Leeds",
      "Everton"
     ],
     [
-     "Liverpool",
-     "Coventry"
-    ],
-    [
-     "Nottingham Forest",
-     "Fulham"
-    ],
-    [
-     "Sunderland",
-     "Hull"
-    ],
-    [
      "Bournemouth",
      "Aston Villa"
+    ],
+    [
+     "Brighton",
+     "Manchester United"
     ],
     [
      "Brentford",
@@ -1907,8 +1048,16 @@
      "Ipswich"
     ],
     [
-     "Brighton",
-     "Manchester United"
+     "Sunderland",
+     "Hull"
+    ],
+    [
+     "Liverpool",
+     "Coventry"
+    ],
+    [
+     "Nottingham Forest",
+     "Fulham"
     ],
     [
      "Manchester City",
@@ -1919,24 +1068,24 @@
      "Newcastle"
     ],
     [
-     "Sunderland",
-     "Liverpool"
-    ],
-    [
-     "Arsenal",
-     "Brentford"
-    ],
-    [
-     "Brighton",
-     "Bournemouth"
+     "Everton",
+     "Aston Villa"
     ],
     [
      "Nottingham Forest",
      "Hull"
     ],
     [
-     "Everton",
-     "Aston Villa"
+     "Arsenal",
+     "Brentford"
+    ],
+    [
+     "Sunderland",
+     "Liverpool"
+    ],
+    [
+     "Brighton",
+     "Bournemouth"
     ],
     [
      "Ipswich",
@@ -1959,28 +1108,24 @@
      "Newcastle"
     ],
     [
-     "Chelsea",
-     "Sunderland"
-    ],
-    [
      "Aston Villa",
      "Manchester United"
-    ],
-    [
-     "Bournemouth",
-     "Ipswich"
     ],
     [
      "Manchester City",
      "Nottingham Forest"
     ],
     [
+     "Bournemouth",
+     "Ipswich"
+    ],
+    [
      "Brentford",
      "Brighton"
     ],
     [
-     "Newcastle",
-     "Fulham"
+     "Chelsea",
+     "Sunderland"
     ],
     [
      "Coventry",
@@ -1995,96 +1140,96 @@
      "Arsenal"
     ],
     [
+     "Newcastle",
+     "Fulham"
+    ],
+    [
      "Tottenham",
      "Leeds"
-    ],
-    [
-     "Manchester United",
-     "Liverpool"
-    ],
-    [
-     "Fulham",
-     "Aston Villa"
-    ],
-    [
-     "Crystal Palace",
-     "Tottenham"
-    ],
-    [
-     "Brighton",
-     "Manchester City"
     ],
     [
      "Leeds",
      "Chelsea"
     ],
     [
-     "Everton",
-     "Brentford"
-    ],
-    [
-     "Sunderland",
-     "Coventry"
+     "Nottingham Forest",
+     "Bournemouth"
     ],
     [
      "Ipswich",
      "Hull"
     ],
     [
-     "Nottingham Forest",
-     "Bournemouth"
+     "Sunderland",
+     "Coventry"
     ],
     [
      "Arsenal",
      "Newcastle"
     ],
     [
-     "Aston Villa",
-     "Ipswich"
+     "Everton",
+     "Brentford"
+    ],
+    [
+     "Manchester United",
+     "Liverpool"
+    ],
+    [
+     "Brighton",
+     "Manchester City"
+    ],
+    [
+     "Crystal Palace",
+     "Tottenham"
+    ],
+    [
+     "Fulham",
+     "Aston Villa"
     ],
     [
      "Manchester City",
      "Arsenal"
     ],
     [
-     "Liverpool",
-     "Everton"
-    ],
-    [
-     "Bournemouth",
-     "Fulham"
+     "Newcastle",
+     "Brighton"
     ],
     [
      "Chelsea",
      "Nottingham Forest"
     ],
     [
-     "Newcastle",
-     "Brighton"
+     "Aston Villa",
+     "Ipswich"
     ],
     [
-     "Brentford",
-     "Manchester United"
+     "Liverpool",
+     "Everton"
     ],
     [
      "Tottenham",
      "Sunderland"
     ],
     [
-     "Hull",
-     "Crystal Palace"
-    ],
-    [
      "Coventry",
      "Leeds"
     ],
     [
-     "Fulham",
-     "Manchester City"
+     "Brentford",
+     "Manchester United"
     ],
     [
-     "Leeds",
-     "Bournemouth"
+     "Hull",
+     "Crystal Palace"
+    ],
+    [
+     "Bournemouth",
+     "Fulham"
+    ],
+    [
+     "Fulham",
+     "Manchester City"
     ],
     [
      "Nottingham Forest",
@@ -2099,8 +1244,12 @@
      "Newcastle"
     ],
     [
-     "Ipswich",
-     "Tottenham"
+     "Leeds",
+     "Bournemouth"
+    ],
+    [
+     "Crystal Palace",
+     "Coventry"
     ],
     [
      "Sunderland",
@@ -2115,52 +1264,48 @@
      "Liverpool"
     ],
     [
-     "Crystal Palace",
-     "Coventry"
-    ],
-    [
-     "Tottenham",
-     "Manchester City"
-    ],
-    [
      "Ipswich",
-     "Arsenal"
-    ],
-    [
-     "Manchester United",
-     "Brighton"
-    ],
-    [
-     "Fulham",
-     "Nottingham Forest"
+     "Tottenham"
     ],
     [
      "Newcastle",
      "Chelsea"
     ],
     [
-     "Crystal Palace",
-     "Brentford"
-    ],
-    [
-     "Aston Villa",
-     "Bournemouth"
+     "Coventry",
+     "Liverpool"
     ],
     [
      "Hull",
      "Sunderland"
     ],
     [
-     "Coventry",
-     "Liverpool"
+     "Aston Villa",
+     "Bournemouth"
+    ],
+    [
+     "Crystal Palace",
+     "Brentford"
     ],
     [
      "Everton",
      "Leeds"
     ],
     [
-     "Sunderland",
-     "Everton"
+     "Fulham",
+     "Nottingham Forest"
+    ],
+    [
+     "Tottenham",
+     "Manchester City"
+    ],
+    [
+     "Manchester United",
+     "Brighton"
+    ],
+    [
+     "Ipswich",
+     "Arsenal"
     ],
     [
      "Brighton",
@@ -2171,12 +1316,20 @@
      "Manchester United"
     ],
     [
+     "Arsenal",
+     "Fulham"
+    ],
+    [
+     "Sunderland",
+     "Everton"
+    ],
+    [
      "Leeds",
      "Aston Villa"
     ],
     [
-     "Arsenal",
-     "Fulham"
+     "Chelsea",
+     "Ipswich"
     ],
     [
      "Brentford",
@@ -2184,91 +1337,83 @@
     ],
     [
      "Bournemouth",
-     "Crystal Palace"
-    ],
-    [
-     "Manchester City",
-     "Newcastle"
-    ],
-    [
-     "Liverpool",
-     "Hull"
-    ],
-    [
-     "Chelsea",
-     "Ipswich"
-    ],
-    [
-     "Tottenham",
-     "Liverpool"
-    ],
-    [
-     "Aston Villa",
-     "Chelsea"
-    ],
-    [
-     "Hull",
-     "Manchester City"
-    ],
-    [
-     "Newcastle",
-     "Brentford"
-    ],
-    [
-     "Fulham",
-     "Leeds"
-    ],
-    [
-     "Everton",
-     "Nottingham Forest"
-    ],
-    [
-     "Manchester United",
-     "Arsenal"
-    ],
-    [
-     "Crystal Palace",
-     "Sunderland"
-    ],
-    [
-     "Ipswich",
-     "Brighton"
-    ],
-    [
-     "Coventry",
-     "Bournemouth"
-    ],
-    [
-     "Brighton",
-     "Fulham"
-    ],
-    [
-     "Chelsea",
-     "Coventry"
-    ],
-    [
-     "Brentford",
-     "Ipswich"
-    ],
-    [
-     "Liverpool",
-     "Aston Villa"
-    ],
-    [
-     "Sunderland",
-     "Manchester United"
-    ],
-    [
-     "Leeds",
-     "Hull"
-    ],
-    [
-     "Arsenal",
      "Crystal Palace"
     ],
     [
      "Manchester City",
-     "Everton"
+     "Newcastle"
+    ],
+    [
+     "Liverpool",
+     "Hull"
+    ],
+    [
+     "Tottenham",
+     "Liverpool"
+    ],
+    [
+     "Aston Villa",
+     "Chelsea"
+    ],
+    [
+     "Hull",
+     "Manchester City"
+    ],
+    [
+     "Newcastle",
+     "Brentford"
+    ],
+    [
+     "Fulham",
+     "Leeds"
+    ],
+    [
+     "Coventry",
+     "Bournemouth"
+    ],
+    [
+     "Manchester United",
+     "Arsenal"
+    ],
+    [
+     "Crystal Palace",
+     "Sunderland"
+    ],
+    [
+     "Ipswich",
+     "Brighton"
+    ],
+    [
+     "Everton",
+     "Nottingham Forest"
+    ],
+    [
+     "Brighton",
+     "Fulham"
+    ],
+    [
+     "Sunderland",
+     "Manchester United"
+    ],
+    [
+     "Chelsea",
+     "Coventry"
+    ],
+    [
+     "Brentford",
+     "Ipswich"
+    ],
+    [
+     "Liverpool",
+     "Aston Villa"
+    ],
+    [
+     "Arsenal",
+     "Crystal Palace"
+    ],
+    [
+     "Leeds",
+     "Hull"
     ],
     [
      "Bournemouth",
@@ -2277,6 +1422,14 @@
     [
      "Nottingham Forest",
      "Newcastle"
+    ],
+    [
+     "Manchester City",
+     "Everton"
+    ],
+    [
+     "Manchester United",
+     "Everton"
     ],
     [
      "Aston Villa",
@@ -2295,8 +1448,8 @@
      "Manchester City"
     ],
     [
-     "Manchester United",
-     "Everton"
+     "Tottenham",
+     "Nottingham Forest"
     ],
     [
      "Liverpool",
@@ -2313,14 +1466,6 @@
     [
      "Leeds",
      "Brighton"
-    ],
-    [
-     "Tottenham",
-     "Nottingham Forest"
-    ],
-    [
-     "Hull",
-     "Chelsea"
     ],
     [
      "Newcastle",
@@ -2339,8 +1484,12 @@
      "Liverpool"
     ],
     [
-     "Ipswich",
-     "Crystal Palace"
+     "Hull",
+     "Chelsea"
+    ],
+    [
+     "Manchester City",
+     "Manchester United"
     ],
     [
      "Brighton",
@@ -2355,8 +1504,8 @@
      "Sunderland"
     ],
     [
-     "Manchester City",
-     "Manchester United"
+     "Ipswich",
+     "Crystal Palace"
     ],
     [
      "Coventry",
@@ -2379,8 +1528,8 @@
      "Everton"
     ],
     [
-     "Liverpool",
-     "Newcastle"
+     "Manchester United",
+     "Hull"
     ],
     [
      "Sunderland",
@@ -2395,36 +1544,40 @@
      "Fulham"
     ],
     [
-     "Manchester United",
-     "Hull"
+     "Liverpool",
+     "Newcastle"
     ],
     [
      "Ipswich",
      "Manchester United"
     ],
     [
-     "Newcastle",
-     "Tottenham"
-    ],
-    [
-     "Manchester City",
-     "Crystal Palace"
-    ],
-    [
      "Everton",
      "Bournemouth"
+    ],
+    [
+     "Newcastle",
+     "Tottenham"
     ],
     [
      "Arsenal",
      "Aston Villa"
     ],
     [
-     "Brentford",
-     "Leeds"
+     "Manchester City",
+     "Crystal Palace"
     ],
     [
      "Nottingham Forest",
      "Liverpool"
+    ],
+    [
+     "Brentford",
+     "Leeds"
+    ],
+    [
+     "Hull",
+     "Coventry"
     ],
     [
      "Fulham",
@@ -2433,10 +1586,6 @@
     [
      "Brighton",
      "Chelsea"
-    ],
-    [
-     "Hull",
-     "Coventry"
     ],
     [
      "Aston Villa",
@@ -2681,269 +1830,13 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-02",
-     "local": "Aston Villa",
-     "visitante": "Everton",
-     "pendiente": false,
-     "córners": [
-      5.78,
-      4.11
-     ],
-     "tarjetas": [
-      1.58,
-      2.49
-     ],
-     "inicio": "2026-12-02T20:15:00Z",
-     "arbitro": "T Bramall",
-     "cuotas": {
-      "c1": 1.95,
-      "cx": 3.64,
-      "c2": 3.59,
-      "co25": 1.68,
-      "cu25": 2.1
-     },
-     "lh": 1.4977,
-     "la": 1.071,
-     "p1": 0.4621,
-     "px": 0.2752,
-     "p2": 0.2627,
-     "o25": 0.4737,
-     "btts": 0.5186,
-     "marcador": "1-1",
-     "p_marcador": 0.1312
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Manchester City",
-     "visitante": "Leeds",
-     "pendiente": false,
-     "córners": [
-      6.24,
-      3.66
-     ],
-     "tarjetas": [
-      1.62,
-      2.19
-     ],
-     "inicio": "2026-12-02T19:30:00Z",
-     "arbitro": "C Kavanagh",
-     "cuotas": {
-      "c1": 1.63,
-      "cx": 4.14,
-      "c2": 4.75,
-      "co25": 1.56,
-      "cu25": 2.34
-     },
-     "lh": 1.8472,
-     "la": 0.9834,
-     "p1": 0.569,
-     "px": 0.2403,
-     "p2": 0.1907,
-     "o25": 0.5378,
-     "btts": 0.5345,
-     "marcador": "1-1",
-     "p_marcador": 0.1144
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Liverpool",
-     "visitante": "Sunderland",
-     "pendiente": false,
-     "córners": [
-      6.32,
-      3.49
-     ],
-     "tarjetas": [
-      1.71,
-      2.41
-     ],
-     "inicio": "2026-12-02T19:30:00Z",
-     "arbitro": "L Smith",
-     "cuotas": {
-      "c1": 1.3,
-      "cx": 5.51,
-      "c2": 9.25,
-      "co25": 1.55,
-      "cu25": 2.37
-     },
-     "lh": 1.8082,
-     "la": 0.8951,
-     "p1": 0.5818,
-     "px": 0.2426,
-     "p2": 0.1755,
-     "o25": 0.5072,
-     "btts": 0.5018,
-     "marcador": "1-1",
-     "p_marcador": 0.1157
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Brentford",
-     "visitante": "Arsenal",
-     "pendiente": false,
-     "córners": [
-      4.1,
-      5.53
-     ],
-     "tarjetas": [
-      1.89,
-      2.01
-     ],
-     "inicio": "2026-12-02T20:15:00Z",
-     "arbitro": "S Barrott",
-     "cuotas": {
-      "c1": 3.76,
-      "cx": 3.59,
-      "c2": 1.91,
-      "co25": 1.76,
-      "cu25": 2.0
-     },
-     "lh": 1.0979,
-     "la": 1.4326,
-     "p1": 0.2808,
-     "px": 0.2805,
-     "p2": 0.4387,
-     "o25": 0.464,
-     "btts": 0.5158,
-     "marcador": "1-1",
-     "p_marcador": 0.1337
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Chelsea",
-     "visitante": "Crystal Palace",
-     "pendiente": false,
-     "córners": [
-      6.48,
-      3.73
-     ],
-     "tarjetas": [
-      1.95,
-      2.44
-     ],
-     "inicio": "2026-12-02T19:30:00Z",
-     "arbitro": "T Kirk",
-     "cuotas": {
-      "c1": 1.55,
-      "cx": 4.33,
-      "c2": 5.07,
-      "co25": 1.47,
-      "cu25": 2.58
-     },
-     "lh": 1.9575,
-     "la": 1.2145,
-     "p1": 0.5399,
-     "px": 0.2325,
-     "p2": 0.2277,
-     "o25": 0.6142,
-     "btts": 0.6106,
-     "marcador": "1-1",
-     "p_marcador": 0.1064
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Hull",
-     "visitante": "Nottingham Forest",
-     "pendiente": false,
-     "córners": [
-      4.95,
-      4.77
-     ],
-     "tarjetas": [
-      1.9,
-      2.06
-     ],
-     "inicio": "2026-12-02T19:30:00Z",
-     "arbitro": "C Pawson",
-     "cuotas": {
-      "c1": 3.8,
-      "cx": 3.48,
-      "c2": 1.93,
-      "co25": 1.88,
-      "cu25": 1.85
-     },
-     "lh": 1.2526,
-     "la": 1.2305,
-     "p1": 0.3611,
-     "px": 0.2885,
-     "p2": 0.3505,
-     "o25": 0.4518,
-     "btts": 0.5143,
-     "marcador": "1-1",
-     "p_marcador": 0.1374
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Bournemouth",
-     "visitante": "Brighton",
-     "pendiente": false,
-     "córners": [
-      5.5,
-      4.45
-     ],
-     "tarjetas": [
-      2.03,
-      2.37
-     ],
-     "inicio": "2026-12-02T20:15:00Z",
-     "arbitro": "T Harrington",
-     "cuotas": {
-      "c1": 2.13,
-      "cx": 3.53,
-      "c2": 3.14,
-      "co25": 1.67,
-      "cu25": 2.13
-     },
-     "lh": 1.4152,
-     "la": 1.3842,
-     "p1": 0.3726,
-     "px": 0.2689,
-     "p2": 0.3585,
-     "o25": 0.5304,
-     "btts": 0.5755,
-     "marcador": "1-1",
-     "p_marcador": 0.1272
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Newcastle",
-     "visitante": "Manchester United",
-     "pendiente": false,
-     "córners": [
-      5.62,
-      4.78
-     ],
-     "tarjetas": [
-      1.87,
-      2.42
-     ],
-     "inicio": "2026-12-02T20:15:00Z",
-     "arbitro": "D England",
-     "cuotas": {
-      "c1": 2.26,
-      "cx": 3.8,
-      "c2": 2.77,
-      "co25": 1.45,
-      "cu25": 2.62
-     },
-     "lh": 1.8987,
-     "la": 1.3685,
-     "p1": 0.4927,
-     "px": 0.2368,
-     "p2": 0.2706,
-     "o25": 0.6339,
-     "btts": 0.6405,
-     "marcador": "1-1",
-     "p_marcador": 0.1057
-    },
-    {
      "fecha": "2026-12-03",
      "local": "Tottenham",
      "visitante": "Fulham",
      "pendiente": false,
      "córners": [
       6.13,
-      4.62
+      4.61
      ],
      "tarjetas": [
       1.81,
@@ -2958,199 +1851,15 @@
       "co25": 1.73,
       "cu25": 2.03
      },
-     "lh": 1.3157,
-     "la": 1.0692,
-     "p1": 0.4136,
-     "px": 0.2925,
-     "p2": 0.294,
-     "o25": 0.4263,
-     "btts": 0.4893,
+     "lh": 1.3202,
+     "la": 1.0713,
+     "p1": 0.4123,
+     "px": 0.296,
+     "p2": 0.2917,
+     "o25": 0.4281,
+     "btts": 0.4926,
      "marcador": "1-1",
-     "p_marcador": 0.1383
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Chelsea",
-     "visitante": "Liverpool",
-     "pendiente": false,
-     "córners": [
-      5.27,
-      5.0
-     ],
-     "tarjetas": [
-      2.08,
-      2.38
-     ],
-     "lh": 1.498,
-     "la": 1.7107,
-     "p1": 0.3314,
-     "px": 0.2465,
-     "p2": 0.4221,
-     "o25": 0.6219,
-     "btts": 0.6431,
-     "marcador": "1-1",
-     "p_marcador": 0.1105
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Tottenham",
-     "visitante": "Arsenal",
-     "pendiente": false,
-     "córners": [
-      5.0,
-      4.94
-     ],
-     "tarjetas": [
-      2.08,
-      2.07
-     ],
-     "lh": 0.8454,
-     "la": 1.5058,
-     "p1": 0.2028,
-     "px": 0.2774,
-     "p2": 0.5198,
-     "o25": 0.4175,
-     "btts": 0.4522,
-     "marcador": "0-1",
-     "p_marcador": 0.1353
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Newcastle",
-     "visitante": "Sunderland",
-     "pendiente": false,
-     "córners": [
-      5.7,
-      3.9
-     ],
-     "tarjetas": [
-      1.85,
-      2.54
-     ],
-     "lh": 1.7087,
-     "la": 1.036,
-     "p1": 0.5237,
-     "px": 0.2548,
-     "p2": 0.2215,
-     "o25": 0.5173,
-     "btts": 0.536,
-     "marcador": "1-1",
-     "p_marcador": 0.1214
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Everton",
-     "visitante": "Fulham",
-     "pendiente": false,
-     "córners": [
-      4.83,
-      5.12
-     ],
-     "tarjetas": [
-      1.7,
-      2.01
-     ],
-     "lh": 1.2382,
-     "la": 0.9979,
-     "p1": 0.4081,
-     "px": 0.3036,
-     "p2": 0.2883,
-     "o25": 0.3869,
-     "btts": 0.4572,
-     "marcador": "1-1",
-     "p_marcador": 0.141
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Manchester United",
-     "visitante": "Coventry",
-     "pendiente": false,
-     "córners": [
-      5.56,
-      4.07
-     ],
-     "tarjetas": [
-      1.74,
-      2.05
-     ],
-     "lh": 2.4183,
-     "la": 1.0958,
-     "p1": 0.6599,
-     "px": 0.1898,
-     "p2": 0.1503,
-     "o25": 0.6817,
-     "btts": 0.6117,
-     "marcador": "2-1",
-     "p_marcador": 0.0954
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Aston Villa",
-     "visitante": "Crystal Palace",
-     "pendiente": false,
-     "córners": [
-      5.94,
-      4.03
-     ],
-     "tarjetas": [
-      1.69,
-      2.44
-     ],
-     "lh": 1.8523,
-     "la": 1.1706,
-     "p1": 0.526,
-     "px": 0.2414,
-     "p2": 0.2325,
-     "o25": 0.5819,
-     "btts": 0.5887,
-     "marcador": "1-1",
-     "p_marcador": 0.1126
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Nottingham Forest",
-     "visitante": "Brighton",
-     "pendiente": false,
-     "córners": [
-      4.99,
-      4.58
-     ],
-     "tarjetas": [
-      1.75,
-      2.3
-     ],
-     "lh": 1.13,
-     "la": 1.4068,
-     "p1": 0.2939,
-     "px": 0.2816,
-     "p2": 0.4245,
-     "o25": 0.4656,
-     "btts": 0.5196,
-     "marcador": "1-1",
-     "p_marcador": 0.1343
-    },
-    {
-     "fecha": "2026-12-05",
-     "local": "Bournemouth",
-     "visitante": "Hull",
-     "pendiente": false,
-     "córners": [
-      6.04,
-      4.18
-     ],
-     "tarjetas": [
-      1.96,
-      2.38
-     ],
-     "lh": 1.463,
-     "la": 1.0224,
-     "p1": 0.4645,
-     "px": 0.2798,
-     "p2": 0.2557,
-     "o25": 0.4524,
-     "btts": 0.5004,
-     "marcador": "1-1",
-     "p_marcador": 0.133
+     "p_marcador": 0.1401
     },
     {
      "fecha": "2026-12-05",
@@ -3159,21 +1868,90 @@
      "pendiente": false,
      "córners": [
       5.51,
-      3.81
+      3.85
      ],
      "tarjetas": [
-      1.76,
-      2.15
+      1.71,
+      2.13
      ],
-     "lh": 2.1197,
-     "la": 1.034,
-     "p1": 0.6161,
-     "px": 0.2145,
-     "p2": 0.1694,
-     "o25": 0.6103,
-     "btts": 0.5734,
+     "lh": 2.1141,
+     "la": 0.9761,
+     "p1": 0.6271,
+     "px": 0.216,
+     "p2": 0.1569,
+     "o25": 0.5967,
+     "btts": 0.5558,
+     "marcador": "2-0",
+     "p_marcador": 0.1017
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Bournemouth",
+     "visitante": "Hull",
+     "pendiente": false,
+     "córners": [
+      5.86,
+      4.29
+     ],
+     "tarjetas": [
+      1.93,
+      2.39
+     ],
+     "lh": 1.4205,
+     "la": 1.008,
+     "p1": 0.4546,
+     "px": 0.2884,
+     "p2": 0.257,
+     "o25": 0.4377,
+     "btts": 0.4921,
      "marcador": "1-1",
-     "p_marcador": 0.0999
+     "p_marcador": 0.1367
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Nottingham Forest",
+     "visitante": "Brighton",
+     "pendiente": false,
+     "córners": [
+      4.88,
+      4.65
+     ],
+     "tarjetas": [
+      1.73,
+      2.31
+     ],
+     "lh": 1.1146,
+     "la": 1.3768,
+     "p1": 0.2932,
+     "px": 0.2888,
+     "p2": 0.418,
+     "o25": 0.454,
+     "btts": 0.5129,
+     "marcador": "1-1",
+     "p_marcador": 0.1376
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Aston Villa",
+     "visitante": "Crystal Palace",
+     "pendiente": false,
+     "córners": [
+      6.1,
+      4.02
+     ],
+     "tarjetas": [
+      1.7,
+      2.48
+     ],
+     "lh": 1.8752,
+     "la": 1.1728,
+     "p1": 0.5292,
+     "px": 0.2426,
+     "p2": 0.2282,
+     "o25": 0.5875,
+     "btts": 0.5933,
+     "marcador": "1-1",
+     "p_marcador": 0.113
     },
     {
      "fecha": "2026-12-05",
@@ -3181,22 +1959,137 @@
      "visitante": "Manchester City",
      "pendiente": false,
      "córners": [
-      4.25,
-      5.98
+      4.27,
+      5.89
+     ],
+     "tarjetas": [
+      1.81,
+      2.03
+     ],
+     "lh": 1.4415,
+     "la": 1.5829,
+     "p1": 0.3392,
+     "px": 0.2596,
+     "p2": 0.4012,
+     "o25": 0.5822,
+     "btts": 0.6158,
+     "marcador": "1-1",
+     "p_marcador": 0.12
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Everton",
+     "visitante": "Fulham",
+     "pendiente": false,
+     "córners": [
+      4.88,
+      5.15
+     ],
+     "tarjetas": [
+      1.71,
+      2.03
+     ],
+     "lh": 1.2455,
+     "la": 1.0073,
+     "p1": 0.406,
+     "px": 0.3064,
+     "p2": 0.2876,
+     "o25": 0.3914,
+     "btts": 0.463,
+     "marcador": "1-1",
+     "p_marcador": 0.1428
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Newcastle",
+     "visitante": "Sunderland",
+     "pendiente": false,
+     "córners": [
+      5.76,
+      3.85
      ],
      "tarjetas": [
       1.85,
-      2.04
+      2.52
      ],
-     "lh": 1.4617,
-     "la": 1.582,
-     "p1": 0.346,
-     "px": 0.2554,
-     "p2": 0.3985,
-     "o25": 0.5865,
-     "btts": 0.6177,
+     "lh": 1.7301,
+     "la": 1.0345,
+     "p1": 0.5275,
+     "px": 0.2561,
+     "p2": 0.2164,
+     "o25": 0.5221,
+     "btts": 0.5397,
      "marcador": "1-1",
-     "p_marcador": 0.1176
+     "p_marcador": 0.1221
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Manchester United",
+     "visitante": "Coventry",
+     "pendiente": false,
+     "córners": [
+      5.64,
+      4.01
+     ],
+     "tarjetas": [
+      1.74,
+      2.03
+     ],
+     "lh": 2.3044,
+     "la": 1.1023,
+     "p1": 0.6359,
+     "px": 0.2025,
+     "p2": 0.1616,
+     "o25": 0.6615,
+     "btts": 0.6082,
+     "marcador": "2-1",
+     "p_marcador": 0.097
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Tottenham",
+     "visitante": "Arsenal",
+     "pendiente": false,
+     "córners": [
+      4.98,
+      4.89
+     ],
+     "tarjetas": [
+      2.06,
+      2.07
+     ],
+     "lh": 0.8494,
+     "la": 1.5108,
+     "p1": 0.2013,
+     "px": 0.2805,
+     "p2": 0.5182,
+     "o25": 0.4199,
+     "btts": 0.456,
+     "marcador": "0-1",
+     "p_marcador": 0.1326
+    },
+    {
+     "fecha": "2026-12-05",
+     "local": "Chelsea",
+     "visitante": "Liverpool",
+     "pendiente": false,
+     "córners": [
+      5.34,
+      5.0
+     ],
+     "tarjetas": [
+      2.05,
+      2.39
+     ],
+     "lh": 1.5041,
+     "la": 1.7087,
+     "p1": 0.3316,
+     "px": 0.2496,
+     "p2": 0.4187,
+     "o25": 0.6228,
+     "btts": 0.6455,
+     "marcador": "1-1",
+     "p_marcador": 0.112
     },
     {
      "fecha": "2026-12-12",
@@ -3204,22 +2097,22 @@
      "visitante": "Brentford",
      "pendiente": false,
      "córners": [
-      5.94,
-      4.38
+      5.89,
+      4.35
      ],
      "tarjetas": [
       1.81,
-      2.02
+      2.01
      ],
-     "lh": 1.3228,
-     "la": 1.2946,
+     "lh": 1.3299,
+     "la": 1.2947,
      "p1": 0.3667,
-     "px": 0.2797,
-     "p2": 0.3535,
-     "o25": 0.4859,
-     "btts": 0.541,
+     "px": 0.2831,
+     "p2": 0.3502,
+     "o25": 0.4877,
+     "btts": 0.5443,
      "marcador": "1-1",
-     "p_marcador": 0.1334
+     "p_marcador": 0.1351
     },
     {
      "fecha": "2026-12-12",
@@ -3227,22 +2120,22 @@
      "visitante": "Leeds",
      "pendiente": false,
      "córners": [
-      6.21,
+      6.25,
       3.86
      ],
      "tarjetas": [
-      1.67,
-      2.16
+      1.64,
+      2.12
      ],
-     "lh": 1.6292,
-     "la": 1.0786,
-     "p1": 0.4939,
-     "px": 0.2624,
-     "p2": 0.2437,
-     "o25": 0.5083,
-     "btts": 0.5384,
+     "lh": 1.6413,
+     "la": 1.0514,
+     "p1": 0.5016,
+     "px": 0.2651,
+     "p2": 0.2333,
+     "o25": 0.5046,
+     "btts": 0.5342,
      "marcador": "1-1",
-     "p_marcador": 0.1251
+     "p_marcador": 0.1265
     },
     {
      "fecha": "2026-12-12",
@@ -3250,22 +2143,22 @@
      "visitante": "Bournemouth",
      "pendiente": false,
      "córners": [
-      5.75,
-      3.99
+      5.76,
+      3.92
      ],
      "tarjetas": [
-      1.67,
-      2.67
+      1.66,
+      2.64
      ],
-     "lh": 1.7336,
-     "la": 0.9266,
-     "p1": 0.5564,
-     "px": 0.2515,
-     "p2": 0.1921,
-     "o25": 0.4966,
-     "btts": 0.505,
+     "lh": 1.713,
+     "la": 0.9212,
+     "p1": 0.5511,
+     "px": 0.2572,
+     "p2": 0.1918,
+     "o25": 0.4901,
+     "btts": 0.5028,
      "marcador": "1-1",
-     "p_marcador": 0.1199
+     "p_marcador": 0.1227
     },
     {
      "fecha": "2026-12-12",
@@ -3274,21 +2167,21 @@
      "pendiente": false,
      "córners": [
       4.65,
-      4.75
+      4.88
      ],
      "tarjetas": [
-      1.9,
-      2.04
+      1.88,
+      2.06
      ],
-     "lh": 1.3548,
-     "la": 1.8294,
-     "p1": 0.2782,
-     "px": 0.242,
-     "p2": 0.4797,
-     "o25": 0.6168,
-     "btts": 0.6298,
+     "lh": 1.3776,
+     "la": 1.7464,
+     "p1": 0.2954,
+     "px": 0.2508,
+     "p2": 0.4538,
+     "o25": 0.604,
+     "btts": 0.6262,
      "marcador": "1-1",
-     "p_marcador": 0.1096
+     "p_marcador": 0.1146
     },
     {
      "fecha": "2026-12-12",
@@ -3296,114 +2189,22 @@
      "visitante": "Chelsea",
      "pendiente": false,
      "córners": [
-      5.78,
-      4.36
+      5.71,
+      4.44
      ],
      "tarjetas": [
-      1.9,
-      2.57
+      1.89,
+      2.53
      ],
-     "lh": 2.1719,
-     "la": 1.1702,
-     "p1": 0.5956,
-     "px": 0.2135,
-     "p2": 0.1909,
-     "o25": 0.649,
-     "btts": 0.6172,
+     "lh": 2.1703,
+     "la": 1.1503,
+     "p1": 0.5984,
+     "px": 0.2159,
+     "p2": 0.1857,
+     "o25": 0.6447,
+     "btts": 0.6129,
      "marcador": "2-1",
-     "p_marcador": 0.0976
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Brighton",
-     "visitante": "Everton",
-     "pendiente": false,
-     "córners": [
-      5.59,
-      4.11
-     ],
-     "tarjetas": [
-      1.74,
-      2.2
-     ],
-     "lh": 1.6771,
-     "la": 0.9391,
-     "p1": 0.5396,
-     "px": 0.2578,
-     "p2": 0.2026,
-     "o25": 0.4856,
-     "btts": 0.503,
-     "marcador": "1-1",
-     "p_marcador": 0.1229
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Ipswich",
-     "visitante": "Newcastle",
-     "pendiente": false,
-     "córners": [
-      4.45,
-      5.52
-     ],
-     "tarjetas": [
-      1.98,
-      2.35
-     ],
-     "lh": 1.2357,
-     "la": 1.7424,
-     "p1": 0.2641,
-     "px": 0.2504,
-     "p2": 0.4855,
-     "o25": 0.5719,
-     "btts": 0.5926,
-     "marcador": "1-1",
-     "p_marcador": 0.117
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Crystal Palace",
-     "visitante": "Manchester United",
-     "pendiente": false,
-     "córners": [
-      4.66,
-      5.26
-     ],
-     "tarjetas": [
-      1.77,
-      2.15
-     ],
-     "lh": 1.4235,
-     "la": 1.5452,
-     "p1": 0.3435,
-     "px": 0.2592,
-     "p2": 0.3973,
-     "o25": 0.5698,
-     "btts": 0.6049,
-     "marcador": "1-1",
-     "p_marcador": 0.1206
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Hull",
-     "visitante": "Tottenham",
-     "pendiente": false,
-     "córners": [
-      4.75,
-      5.73
-     ],
-     "tarjetas": [
-      1.98,
-      2.27
-     ],
-     "lh": 1.3246,
-     "la": 1.1068,
-     "p1": 0.4075,
-     "px": 0.2899,
-     "p2": 0.3026,
-     "o25": 0.4385,
-     "btts": 0.5001,
-     "marcador": "1-1",
-     "p_marcador": 0.1376
+     "p_marcador": 0.0979
     },
     {
      "fecha": "2026-12-12",
@@ -3411,22 +2212,252 @@
      "visitante": "Nottingham Forest",
      "pendiente": false,
      "córners": [
-      4.52,
-      4.43
+      4.55,
+      4.44
      ],
      "tarjetas": [
-      1.88,
-      2.11
+      1.87,
+      2.09
      ],
-     "lh": 1.0467,
-     "la": 1.3294,
-     "p1": 0.2853,
-     "px": 0.2922,
-     "p2": 0.4225,
-     "o25": 0.424,
-     "btts": 0.4859,
+     "lh": 1.0534,
+     "la": 1.3333,
+     "p1": 0.2844,
+     "px": 0.2955,
+     "p2": 0.4201,
+     "o25": 0.4268,
+     "btts": 0.4903,
      "marcador": "1-1",
-     "p_marcador": 0.138
+     "p_marcador": 0.1398
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Ipswich",
+     "visitante": "Newcastle",
+     "pendiente": false,
+     "córners": [
+      4.51,
+      5.44
+     ],
+     "tarjetas": [
+      1.98,
+      2.33
+     ],
+     "lh": 1.2061,
+     "la": 1.7481,
+     "p1": 0.2545,
+     "px": 0.2537,
+     "p2": 0.4918,
+     "o25": 0.5665,
+     "btts": 0.5878,
+     "marcador": "1-1",
+     "p_marcador": 0.119
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Crystal Palace",
+     "visitante": "Manchester United",
+     "pendiente": false,
+     "córners": [
+      4.6,
+      5.3
+     ],
+     "tarjetas": [
+      1.79,
+      2.15
+     ],
+     "lh": 1.4291,
+     "la": 1.5356,
+     "p1": 0.3449,
+     "px": 0.263,
+     "p2": 0.392,
+     "o25": 0.5689,
+     "btts": 0.6061,
+     "marcador": "1-1",
+     "p_marcador": 0.1226
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Hull",
+     "visitante": "Tottenham",
+     "pendiente": false,
+     "córners": [
+      4.85,
+      5.6
+     ],
+     "tarjetas": [
+      1.99,
+      2.25
+     ],
+     "lh": 1.3338,
+     "la": 1.0969,
+     "p1": 0.4103,
+     "px": 0.2935,
+     "p2": 0.2962,
+     "o25": 0.4383,
+     "btts": 0.5013,
+     "marcador": "1-1",
+     "p_marcador": 0.1394
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Brighton",
+     "visitante": "Everton",
+     "pendiente": false,
+     "córners": [
+      5.7,
+      4.07
+     ],
+     "tarjetas": [
+      1.75,
+      2.21
+     ],
+     "lh": 1.6841,
+     "la": 0.9305,
+     "p1": 0.5417,
+     "px": 0.2605,
+     "p2": 0.1978,
+     "o25": 0.4852,
+     "btts": 0.5027,
+     "marcador": "1-1",
+     "p_marcador": 0.1242
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Nottingham Forest",
+     "visitante": "Everton",
+     "pendiente": false,
+     "córners": [
+      5.46,
+      4.29
+     ],
+     "tarjetas": [
+      1.59,
+      2.21
+     ],
+     "lh": 1.2152,
+     "la": 1.0208,
+     "p1": 0.3942,
+     "px": 0.3087,
+     "p2": 0.2972,
+     "o25": 0.3869,
+     "btts": 0.4609,
+     "marcador": "1-1",
+     "p_marcador": 0.1436
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Brentford",
+     "visitante": "Newcastle",
+     "pendiente": false,
+     "córners": [
+      4.97,
+      5.28
+     ],
+     "tarjetas": [
+      1.91,
+      2.29
+     ],
+     "lh": 1.8503,
+     "la": 1.1831,
+     "p1": 0.5211,
+     "px": 0.2448,
+     "p2": 0.2341,
+     "o25": 0.5843,
+     "btts": 0.5934,
+     "marcador": "1-1",
+     "p_marcador": 0.1141
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Leeds",
+     "visitante": "Fulham",
+     "pendiente": false,
+     "córners": [
+      5.01,
+      4.67
+     ],
+     "tarjetas": [
+      1.58,
+      2.12
+     ],
+     "lh": 1.412,
+     "la": 0.9437,
+     "p1": 0.4679,
+     "px": 0.291,
+     "p2": 0.2411,
+     "o25": 0.4187,
+     "btts": 0.4725,
+     "marcador": "1-1",
+     "p_marcador": 0.1368
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Brighton",
+     "visitante": "Ipswich",
+     "pendiente": false,
+     "córners": [
+      5.82,
+      3.81
+     ],
+     "tarjetas": [
+      1.94,
+      2.21
+     ],
+     "lh": 2.5225,
+     "la": 0.9557,
+     "p1": 0.7077,
+     "px": 0.1765,
+     "p2": 0.1159,
+     "o25": 0.6751,
+     "btts": 0.5722,
+     "marcador": "2-0",
+     "p_marcador": 0.0982
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Manchester City",
+     "visitante": "Hull",
+     "pendiente": false,
+     "córners": [
+      6.71,
+      3.72
+     ],
+     "tarjetas": [
+      1.59,
+      2.45
+     ],
+     "lh": 1.885,
+     "la": 0.8738,
+     "p1": 0.603,
+     "px": 0.2368,
+     "p2": 0.1603,
+     "o25": 0.5207,
+     "btts": 0.5028,
+     "marcador": "1-1",
+     "p_marcador": 0.113
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Sunderland",
+     "visitante": "Crystal Palace",
+     "pendiente": false,
+     "córners": [
+      4.99,
+      4.12
+     ],
+     "tarjetas": [
+      1.82,
+      2.15
+     ],
+     "lh": 1.2848,
+     "la": 1.1532,
+     "p1": 0.3843,
+     "px": 0.2948,
+     "p2": 0.3209,
+     "o25": 0.4402,
+     "btts": 0.5057,
+     "marcador": "1-1",
+     "p_marcador": 0.1401
     },
     {
      "fecha": "2026-12-19",
@@ -3434,71 +2465,117 @@
      "visitante": "Coventry",
      "pendiente": false,
      "córners": [
-      5.66,
+      5.7,
       4.03
      ],
      "tarjetas": [
-      1.95,
-      2.08
+      1.93,
+      2.05
      ],
-     "lh": 2.1833,
-     "la": 0.9351,
-     "p1": 0.652,
-     "px": 0.2047,
-     "p2": 0.1432,
-     "o25": 0.6028,
-     "btts": 0.5451,
+     "lh": 2.0348,
+     "la": 0.9234,
+     "p1": 0.6233,
+     "px": 0.2222,
+     "p2": 0.1545,
+     "o25": 0.5674,
+     "btts": 0.5321,
      "marcador": "2-0",
-     "p_marcador": 0.1054
+     "p_marcador": 0.1075
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Arsenal",
+     "visitante": "Manchester United",
+     "pendiente": false,
+     "córners": [
+      5.72,
+      3.88
+     ],
+     "tarjetas": [
+      1.65,
+      2.38
+     ],
+     "lh": 2.0447,
+     "la": 0.8053,
+     "p1": 0.6543,
+     "px": 0.216,
+     "p2": 0.1297,
+     "o25": 0.5424,
+     "btts": 0.4894,
+     "marcador": "2-0",
+     "p_marcador": 0.1209
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Liverpool",
+     "visitante": "Tottenham",
+     "pendiente": false,
+     "córners": [
+      6.18,
+      4.72
+     ],
+     "tarjetas": [
+      1.76,
+      2.42
+     ],
+     "lh": 1.8633,
+     "la": 1.0769,
+     "p1": 0.5487,
+     "px": 0.2432,
+     "p2": 0.2081,
+     "o25": 0.5633,
+     "btts": 0.5658,
+     "marcador": "1-1",
+     "p_marcador": 0.1148
     }
    ],
    "validacion": {
-    "partidos": 375,
-    "desde": "2025-11-29",
-    "hasta": "2026-11-29",
+    "partidos": 374,
+    "desde": "2025-12-02",
+    "hasta": "2026-12-02",
     "mercados": {
      "1X2": {
-      "modelo": 0.6284992004722918,
-      "base": 0.6680090007005044,
-      "logloss_modelo": 1.0439346549195458,
-      "logloss_base": 1.101618376357288,
-      "mejora": 0.05914561059324175,
-      "mercado": 0.6219118532936863
+      "modelo": 0.6295291317194511,
+      "base": 0.6678278823891548,
+      "logloss_modelo": 1.0455286679788862,
+      "logloss_base": 1.10182893676192,
+      "mejora": 0.05734823549548407,
+      "mercado": 0.6226683973418226
      },
      "Más de 2.5": {
-      "modelo": 0.25323824089422414,
-      "base": 0.2503065691558586,
-      "mejora": -0.011712324403839736
+      "modelo": 0.253085685542328,
+      "base": 0.25080795132931694,
+      "mejora": -0.009081586931111163
      },
      "Ambos anotan": {
-      "modelo": 0.24816030705006734,
-      "base": 0.246999626372796,
-      "mejora": -0.004699119161903242
+      "modelo": 0.24824447669580932,
+      "base": 0.24690719252122023,
+      "mejora": -0.005416141024219723
      },
      "Córners más de 9.5": {
-      "partidos": 378,
+      "partidos": 377,
       "linea": 9.5,
-      "modelo": 0.2494411143263214,
-      "base": 0.24970803964162278,
-      "prob_media": 0.5352627423244531,
-      "frecuencia_real": 0.5317460317460317,
-      "mejora": 0.0010689496248676988
+      "modelo": 0.2507297428240876,
+      "base": 0.24944941010444843,
+      "prob_media": 0.5353318492591534,
+      "frecuencia_real": 0.5358090185676393,
+      "mejora": -0.005132634785959489
      },
      "Tarjetas más de 4.5": {
-      "partidos": 378,
+      "partidos": 377,
       "linea": 4.5,
-      "modelo": 0.23396474197830053,
-      "base": 0.23847045608328482,
-      "prob_media": 0.3624623182932566,
-      "frecuencia_real": 0.3888888888888889,
-      "mejora": 0.018894223540255606
+      "modelo": 0.23240656457211523,
+      "base": 0.23735471556076287,
+      "prob_media": 0.36334557277486984,
+      "frecuencia_real": 0.38461538461538464,
+      "mejora": 0.020847072605898687
      }
     },
-    "acierto_1x2": 0.4613333333333333,
+    "acierto_1x2": 0.4679144385026738,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
-     "apuestas": 245,
-     "roi": -0.3026938775510204,
+     "apuestas": 247,
+     "roi": -0.3352226720647773,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -3518,243 +2595,59 @@
    "nombre": "LaLiga (España)",
    "temporada": "2026-27",
    "fuente": "footballdata",
-   "home": 1.4733,
-   "away": 1.1597,
-   "rho": -0.0299,
+   "home": 1.4703,
+   "away": 1.1606,
+   "rho": -0.0301,
    "conteos": {
     "córners": {
-     "home": 5.4404,
-     "away": 4.2075
+     "home": 5.4317,
+     "away": 4.2265
     },
     "tarjetas": {
-     "home": 2.2467,
-     "away": 2.4393
+     "home": 2.251,
+     "away": 2.4335
     }
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Real Sociedad",
-      "visitante": "Real Madrid",
-      "inicio": "2026-12-02T18:00:00Z",
-      "mercado": "2",
-      "etiqueta": "Gana Real Madrid",
-      "prob": 0.5731,
-      "cuota": 1.43,
-      "ve": -0.1805,
-      "prob_mercado": 0.6572
-     }
-    ],
-    "valor": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Real Sociedad",
-      "visitante": "Real Madrid",
-      "inicio": "2026-12-02T18:00:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.3748,
-      "cuota": 3.38,
-      "ve": 0.2668,
-      "prob_mercado": 0.2778
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Barcelona",
-      "visitante": "Atlético de Madrid",
-      "inicio": "2026-12-02T20:30:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.3113,
-      "cuota": 3.65,
-      "ve": 0.1362,
-      "prob_mercado": 0.2566
-     }
-    ],
-    "partidos": [
-     {
-      "fecha": "2026-12-02",
-      "local": "Real Sociedad",
-      "visitante": "Real Madrid",
-      "inicio": "2026-12-02T18:00:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Real Sociedad",
-        "prob": 0.2101,
-        "cuota": 5.81,
-        "ve": 0.2207,
-        "prob_mercado": 0.1617
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2168,
-        "cuota": 5.19,
-        "ve": 0.1252,
-        "prob_mercado": 0.1811
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Real Madrid",
-        "prob": 0.5731,
-        "cuota": 1.43,
-        "ve": -0.1805,
-        "prob_mercado": 0.6572
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Real Sociedad o empate",
-        "prob": 0.4269,
-        "cuota": 2.74,
-        "ve": 0.1702,
-        "prob_mercado": 0.3428
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Real Madrid o empate",
-        "prob": 0.7899,
-        "cuota": 1.12,
-        "ve": -0.1144,
-        "prob_mercado": 0.8383
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7832,
-        "cuota": 1.15,
-        "ve": -0.1012,
-        "prob_mercado": 0.8189
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6252,
-        "cuota": 1.3,
-        "ve": -0.1872,
-        "prob_mercado": 0.7222
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.3748,
-        "cuota": 3.38,
-        "ve": 0.2668,
-        "prob_mercado": 0.2778
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-02",
-      "local": "Barcelona",
-      "visitante": "Atlético de Madrid",
-      "inicio": "2026-12-02T20:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Barcelona",
-        "prob": 0.6361,
-        "cuota": 1.38,
-        "ve": -0.1222,
-        "prob_mercado": 0.6778
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.1907,
-        "cuota": 5.43,
-        "ve": 0.0355,
-        "prob_mercado": 0.1723
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Atlético de Madrid",
-        "prob": 0.1732,
-        "cuota": 6.24,
-        "ve": 0.0808,
-        "prob_mercado": 0.1499
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Barcelona o empate",
-        "prob": 0.8268,
-        "cuota": 1.1,
-        "ve": -0.0902,
-        "prob_mercado": 0.8501
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Atlético de Madrid o empate",
-        "prob": 0.3639,
-        "cuota": 2.9,
-        "ve": 0.0566,
-        "prob_mercado": 0.3222
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.8093,
-        "cuota": 1.13,
-        "ve": -0.0854,
-        "prob_mercado": 0.8277
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.6887,
-        "cuota": 1.26,
-        "ve": -0.1322,
-        "prob_mercado": 0.7434
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.3113,
-        "cuota": 3.65,
-        "ve": 0.1362,
-        "prob_mercado": 0.2566
-       }
-      ]
-     }
-    ],
+    "seguras": [],
+    "valor": [],
     "combinadas": [],
     "historial": {
      "seguras": {
-      "apuestas": 278,
-      "aciertos": 0.6258992805755396,
-      "cuota_media": 1.5567625899280575,
-      "roi": -0.027050359712230222,
-      "roi_min": -0.10203518037733705,
-      "roi_max": 0.047934460952876616
+      "apuestas": 277,
+      "aciertos": 0.6173285198555957,
+      "cuota_media": 1.555956678700361,
+      "roi": -0.0408664259927798,
+      "roi_min": -0.1162857051381808,
+      "roi_max": 0.0345528531526212
      },
      "valor": {
-      "apuestas": 281,
-      "aciertos": 0.34519572953736655,
-      "cuota_media": 3.2282918149466195,
-      "roi": -0.03402135231316726,
-      "roi_min": -0.1811767547876182,
-      "roi_max": 0.11313405016128368
+      "apuestas": 280,
+      "aciertos": 0.3357142857142857,
+      "cuota_media": 3.257214285714286,
+      "roi": -0.06642857142857143,
+      "roi_min": -0.21206419984069053,
+      "roi_max": 0.07920705698354767
      },
      "doble": {
       "apuestas": 36,
       "aciertos": 0.5,
-      "cuota_media": 2.1280555555555556,
-      "roi": 0.06111111111111109,
-      "roi_min": -0.23466578908272015,
-      "roi_max": 0.3568880113049423
+      "cuota_media": 2.122777777777778,
+      "roi": 0.055833333333333325,
+      "roi_min": -0.23843129670157817,
+      "roi_max": 0.35009796336824484
      },
      "triple": {
       "apuestas": 35,
-      "aciertos": 0.3142857142857143,
-      "cuota_media": 3.169142857142857,
-      "roi": -0.005428571428571478,
-      "roi_min": -0.4224534965406154,
-      "roi_max": 0.4115963536834724
+      "aciertos": 0.2857142857142857,
+      "cuota_media": 3.1542857142857144,
+      "roi": -0.10171428571428574,
+      "roi_min": -0.5052888819094843,
+      "roi_max": 0.30186031048091283
      },
-     "desde": "2025-11-30",
-     "hasta": "2026-11-30"
+     "desde": "2025-12-02",
+     "hasta": "2026-12-02"
     }
    },
    "top": {
@@ -3765,327 +2658,327 @@
     "n": 3,
     "label": "Descenso"
    },
-   "partidos_modelo": 899,
-   "ultimo_resultado": "2026-11-30",
+   "partidos_modelo": 901,
+   "ultimo_resultado": "2026-12-02",
    "equipos": [
     {
      "nombre": "Barcelona",
-     "ataque": 2.1673,
-     "defensa": 0.7643,
-     "local": 0.9833,
-     "partidos": 90,
+     "ataque": 2.1639,
+     "defensa": 0.7595,
+     "local": 0.9841,
+     "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.3077,
-      0.8568
+      1.303,
+      0.8643
      ],
      "tarjetas": [
-      0.8606,
-      1.0273
+      0.8664,
+      1.0207
      ]
     },
     {
      "nombre": "Real Madrid",
-     "ataque": 1.5835,
-     "defensa": 0.7045,
-     "local": 1.076,
-     "partidos": 90,
+     "ataque": 1.6183,
+     "defensa": 0.6897,
+     "local": 1.0566,
+     "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.2555,
-      0.8502
+      1.2767,
+      0.8462
      ],
      "tarjetas": [
-      0.9337,
-      1.0642
+      0.9279,
+      1.067
      ]
     },
     {
      "nombre": "Atlético de Madrid",
-     "ataque": 1.3306,
-     "defensa": 0.7557,
-     "local": 1.0543,
-     "partidos": 90,
+     "ataque": 1.3205,
+     "defensa": 0.7532,
+     "local": 1.0625,
+     "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.1559,
-      0.8618
+      1.1635,
+      0.8583
      ],
      "tarjetas": [
-      0.9772,
-      0.9079
+      0.9709,
+      0.9137
      ]
     },
     {
      "nombre": "Villarreal",
-     "ataque": 1.2378,
-     "defensa": 0.8949,
-     "local": 1.1504,
+     "ataque": 1.2379,
+     "defensa": 0.8955,
+     "local": 1.1515,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      1.0348,
-      0.9945
+      1.0338,
+      0.9935
      ],
      "tarjetas": [
-      1.0053,
-      1.0149
+      1.0055,
+      1.015
      ]
     },
     {
      "nombre": "Real Betis",
-     "ataque": 1.1958,
-     "defensa": 0.9411,
-     "local": 1.012,
+     "ataque": 1.1948,
+     "defensa": 0.9412,
+     "local": 1.0141,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      1.031,
-      1.0294
+      1.0298,
+      1.0283
      ],
      "tarjetas": [
-      0.9174,
-      1.0432
+      0.9178,
+      1.0433
      ]
     },
     {
      "nombre": "Athletic Club",
-     "ataque": 1.0888,
-     "defensa": 0.8795,
-     "local": 0.9636,
+     "ataque": 1.0881,
+     "defensa": 0.8803,
+     "local": 0.9647,
      "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.1316,
-      0.9052
+      1.1301,
+      0.9045
      ],
      "tarjetas": [
-      0.9463,
-      0.947
+      0.9466,
+      0.9473
      ]
     },
     {
      "nombre": "Sevilla",
-     "ataque": 1.1151,
-     "defensa": 1.0133,
-     "local": 0.8244,
+     "ataque": 1.1141,
+     "defensa": 1.0144,
+     "local": 0.8264,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.9579,
-      0.8785
+      0.957,
+      0.8776
      ],
      "tarjetas": [
-      1.1448,
-      0.9955
+      1.1447,
+      0.9957
      ]
     },
     {
      "nombre": "Celta de Vigo",
-     "ataque": 0.9994,
-     "defensa": 0.8996,
-     "local": 1.0036,
+     "ataque": 0.9989,
+     "defensa": 0.9005,
+     "local": 1.0053,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.8334,
-      0.9304
+      0.8331,
+      0.9294
      ],
      "tarjetas": [
-      0.9125,
-      1.0108
-     ]
-    },
-    {
-     "nombre": "Real Sociedad",
-     "ataque": 1.1725,
-     "defensa": 1.1168,
-     "local": 0.9645,
-     "partidos": 90,
-     "sin_datos": false,
-     "córners": [
-      1.1625,
-      0.9702
-     ],
-     "tarjetas": [
-      1.0024,
-      1.0301
+      0.9128,
+      1.011
      ]
     },
     {
      "nombre": "Rayo Vallecano",
-     "ataque": 0.9559,
-     "defensa": 0.9158,
-     "local": 1.0286,
+     "ataque": 0.9555,
+     "defensa": 0.9168,
+     "local": 1.0299,
      "partidos": 89,
      "sin_datos": false,
      "córners": [
-      1.1008,
-      1.075
+      1.0995,
+      1.0738
      ],
      "tarjetas": [
-      1.0826,
-      1.0077
+      1.0827,
+      1.0078
      ]
     },
     {
      "nombre": "Alavés",
-     "ataque": 0.9762,
-     "defensa": 0.9397,
-     "local": 1.0036,
+     "ataque": 0.9763,
+     "defensa": 0.9404,
+     "local": 1.0048,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.9997,
-      1.0005
+      0.999,
+      0.9993
      ],
      "tarjetas": [
       1.057,
-      1.0372
+      1.0374
+     ]
+    },
+    {
+     "nombre": "Real Sociedad",
+     "ataque": 1.166,
+     "defensa": 1.1349,
+     "local": 0.9475,
+     "partidos": 91,
+     "sin_datos": false,
+     "córners": [
+      1.1577,
+      0.9902
+     ],
+     "tarjetas": [
+      1.0052,
+      1.0238
      ]
     },
     {
      "nombre": "Espanyol",
-     "ataque": 0.8962,
-     "defensa": 0.9444,
-     "local": 0.9079,
+     "ataque": 0.8954,
+     "defensa": 0.945,
+     "local": 0.91,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.9077,
-      1.0726
+      0.907,
+      1.0714
      ],
      "tarjetas": [
       1.0598,
-      1.0349
+      1.0351
      ]
     },
     {
      "nombre": "Elche",
-     "ataque": 0.9999,
-     "defensa": 1.0703,
-     "local": 0.9842,
+     "ataque": 0.9993,
+     "defensa": 1.0705,
+     "local": 0.9859,
      "partidos": 52,
      "sin_datos": false,
      "córners": [
-      0.923,
-      0.9336
+      0.9222,
+      0.9328
      ],
      "tarjetas": [
-      1.0169,
-      0.9929
+      1.017,
+      0.993
      ]
     },
     {
      "nombre": "Valencia",
-     "ataque": 0.8751,
-     "defensa": 0.9653,
-     "local": 0.9458,
+     "ataque": 0.8746,
+     "defensa": 0.9654,
+     "local": 0.9475,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.9925,
-      1.0119
+      0.9915,
+      1.0107
      ],
      "tarjetas": [
-      0.9745,
-      1.0216
+      0.9748,
+      1.0217
      ]
     },
     {
      "nombre": "Osasuna",
-     "ataque": 0.8892,
-     "defensa": 1.0373,
-     "local": 1.0941,
+     "ataque": 0.8888,
+     "defensa": 1.0379,
+     "local": 1.0958,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.9005,
-      1.0013
+      0.9001,
+      1.0004
      ],
      "tarjetas": [
       1.0486,
-      0.9752
+      0.9755
      ]
     },
     {
      "nombre": "Deportivo La Coruña",
-     "ataque": 0.9152,
-     "defensa": 1.0909,
-     "local": 0.9821,
+     "ataque": 0.9144,
+     "defensa": 1.0934,
+     "local": 0.9835,
      "partidos": 14,
      "sin_datos": false,
      "córners": [
-      1.0248,
-      1.0594
+      1.0239,
+      1.059
      ],
      "tarjetas": [
-      0.9853,
-      1.0237
+      0.9855,
+      1.0236
      ]
     },
     {
      "nombre": "Getafe",
-     "ataque": 0.6508,
-     "defensa": 0.8321,
-     "local": 1.0184,
+     "ataque": 0.6509,
+     "defensa": 0.8328,
+     "local": 1.0194,
      "partidos": 90,
      "sin_datos": false,
      "córners": [
-      0.8935,
-      0.9728
+      0.893,
+      0.972
      ],
      "tarjetas": [
-      1.1899,
-      1.0429
+      1.1897,
+      1.043
      ]
     },
     {
      "nombre": "Levante",
-     "ataque": 0.9013,
-     "defensa": 1.142,
-     "local": 1.1825,
+     "ataque": 0.9007,
+     "defensa": 1.1438,
+     "local": 1.1846,
      "partidos": 52,
      "sin_datos": false,
      "córners": [
-      0.9372,
-      1.053
+      0.9364,
+      1.0522
      ],
      "tarjetas": [
-      0.9553,
-      0.9921
+      0.9556,
+      0.9922
      ]
     },
     {
      "nombre": "Racing de Santander",
-     "ataque": 1.1506,
-     "defensa": 1.5536,
-     "local": 1.1131,
+     "ataque": 1.1503,
+     "defensa": 1.5519,
+     "local": 1.1135,
      "partidos": 14,
      "sin_datos": false,
      "córners": [
-      1.0222,
-      1.2617
+      1.0212,
+      1.2602
      ],
      "tarjetas": [
-      1.0171,
-      1.0429
+      1.0172,
+      1.0428
      ]
     },
     {
      "nombre": "Málaga",
-     "ataque": 0.7133,
-     "defensa": 1.337,
-     "local": 1.079,
+     "ataque": 0.7136,
+     "defensa": 1.3375,
+     "local": 1.0781,
      "partidos": 14,
      "sin_datos": false,
      "córners": [
-      1.0166,
-      1.0234
+      1.016,
+      1.0224
      ],
      "tarjetas": [
-      0.9713,
-      1.0112
+      0.9714,
+      1.0113
      ]
     }
    ],
@@ -4103,16 +2996,16 @@
      "gc": 15
     },
     "Atlético de Madrid": {
-     "pj": 14,
+     "pj": 15,
      "pts": 34,
-     "gf": 29,
-     "gc": 12
+     "gf": 30,
+     "gc": 14
     },
     "Barcelona": {
-     "pj": 14,
-     "pts": 39,
-     "gf": 56,
-     "gc": 16
+     "pj": 15,
+     "pts": 42,
+     "gf": 58,
+     "gc": 17
     },
     "Celta de Vigo": {
      "pj": 14,
@@ -4181,16 +3074,16 @@
      "gc": 17
     },
     "Real Madrid": {
-     "pj": 14,
-     "pts": 33,
-     "gf": 34,
+     "pj": 15,
+     "pts": 36,
+     "gf": 38,
      "gc": 13
     },
     "Real Sociedad": {
-     "pj": 14,
+     "pj": 15,
      "pts": 22,
      "gf": 25,
-     "gc": 27
+     "gc": 31
     },
     "Sevilla": {
      "pj": 14,
@@ -4213,60 +3106,48 @@
    },
    "restantes": [
     [
-     "Real Sociedad",
-     "Real Madrid"
-    ],
-    [
-     "Barcelona",
-     "Atlético de Madrid"
-    ],
-    [
      "Rayo Vallecano",
      "Athletic Club"
-    ],
-    [
-     "Barcelona",
-     "Celta de Vigo"
-    ],
-    [
-     "Rayo Vallecano",
-     "Levante"
-    ],
-    [
-     "Villarreal",
-     "Real Sociedad"
-    ],
-    [
-     "Getafe",
-     "Valencia"
-    ],
-    [
-     "Athletic Club",
-     "Real Madrid"
-    ],
-    [
-     "Alavés",
-     "Espanyol"
-    ],
-    [
-     "Sevilla",
-     "Málaga"
-    ],
-    [
-     "Osasuna",
-     "Elche"
     ],
     [
      "Racing de Santander",
      "Deportivo La Coruña"
     ],
     [
+     "Osasuna",
+     "Elche"
+    ],
+    [
+     "Sevilla",
+     "Málaga"
+    ],
+    [
+     "Alavés",
+     "Espanyol"
+    ],
+    [
      "Atlético de Madrid",
      "Real Betis"
     ],
     [
+     "Athletic Club",
+     "Real Madrid"
+    ],
+    [
+     "Getafe",
+     "Valencia"
+    ],
+    [
      "Villarreal",
-     "Rayo Vallecano"
+     "Real Sociedad"
+    ],
+    [
+     "Rayo Vallecano",
+     "Levante"
+    ],
+    [
+     "Barcelona",
+     "Celta de Vigo"
     ],
     [
      "Atlético de Madrid",
@@ -4285,8 +3166,8 @@
      "Sevilla"
     ],
     [
-     "Real Madrid",
-     "Osasuna"
+     "Villarreal",
+     "Rayo Vallecano"
     ],
     [
      "Deportivo La Coruña",
@@ -4301,12 +3182,12 @@
      "Celta de Vigo"
     ],
     [
-     "Levante",
-     "Alavés"
+     "Real Madrid",
+     "Osasuna"
     ],
     [
-     "Celta de Vigo",
-     "Atlético de Madrid"
+     "Levante",
+     "Alavés"
     ],
     [
      "Deportivo La Coruña",
@@ -4317,6 +3198,10 @@
      "Espanyol"
     ],
     [
+     "Celta de Vigo",
+     "Atlético de Madrid"
+    ],
+    [
      "Sevilla",
      "Racing de Santander"
     ],
@@ -4325,8 +3210,8 @@
      "Málaga"
     ],
     [
-     "Athletic Club",
-     "Real Betis"
+     "Alavés",
+     "Elche"
     ],
     [
      "Osasuna",
@@ -4341,8 +3226,12 @@
      "Levante"
     ],
     [
-     "Alavés",
-     "Elche"
+     "Athletic Club",
+     "Real Betis"
+    ],
+    [
+     "Espanyol",
+     "Barcelona"
     ],
     [
      "Real Betis",
@@ -4353,16 +3242,16 @@
      "Atlético de Madrid"
     ],
     [
-     "Espanyol",
-     "Barcelona"
+     "Villarreal",
+     "Sevilla"
     ],
     [
      "Celta de Vigo",
      "Deportivo La Coruña"
     ],
     [
-     "Villarreal",
-     "Sevilla"
+     "Real Sociedad",
+     "Osasuna"
     ],
     [
      "Málaga",
@@ -4373,60 +3262,52 @@
      "Valencia"
     ],
     [
-     "Real Sociedad",
-     "Osasuna"
+     "Racing de Santander",
+     "Athletic Club"
     ],
     [
      "Real Madrid",
      "Getafe"
-    ],
-    [
-     "Racing de Santander",
-     "Athletic Club"
     ],
     [
      "Atlético de Madrid",
      "Racing de Santander"
     ],
     [
-     "Deportivo La Coruña",
-     "Rayo Vallecano"
-    ],
-    [
-     "Athletic Club",
-     "Villarreal"
-    ],
-    [
-     "Elche",
-     "Getafe"
-    ],
-    [
-     "Real Madrid",
-     "Levante"
-    ],
-    [
-     "Osasuna",
-     "Barcelona"
-    ],
-    [
-     "Valencia",
-     "Málaga"
-    ],
-    [
-     "Sevilla",
-     "Celta de Vigo"
+     "Alavés",
+     "Real Sociedad"
     ],
     [
      "Espanyol",
      "Real Betis"
     ],
     [
-     "Alavés",
-     "Real Sociedad"
+     "Sevilla",
+     "Celta de Vigo"
     ],
     [
-     "Real Betis",
-     "Deportivo La Coruña"
+     "Valencia",
+     "Málaga"
+    ],
+    [
+     "Real Madrid",
+     "Levante"
+    ],
+    [
+     "Elche",
+     "Getafe"
+    ],
+    [
+     "Athletic Club",
+     "Villarreal"
+    ],
+    [
+     "Deportivo La Coruña",
+     "Rayo Vallecano"
+    ],
+    [
+     "Osasuna",
+     "Barcelona"
     ],
     [
      "Rayo Vallecano",
@@ -4441,12 +3322,16 @@
      "Real Sociedad"
     ],
     [
+     "Real Betis",
+     "Deportivo La Coruña"
+    ],
+    [
      "Getafe",
      "Athletic Club"
     ],
     [
-     "Racing de Santander",
-     "Osasuna"
+     "Málaga",
+     "Real Madrid"
     ],
     [
      "Levante",
@@ -4461,8 +3346,16 @@
      "Elche"
     ],
     [
-     "Málaga",
-     "Real Madrid"
+     "Racing de Santander",
+     "Osasuna"
+    ],
+    [
+     "Real Sociedad",
+     "Málaga"
+    ],
+    [
+     "Espanyol",
+     "Villarreal"
     ],
     [
      "Athletic Club",
@@ -4473,16 +3366,12 @@
      "Celta de Vigo"
     ],
     [
-     "Real Sociedad",
-     "Málaga"
-    ],
-    [
      "Deportivo La Coruña",
      "Atlético de Madrid"
     ],
     [
-     "Espanyol",
-     "Villarreal"
+     "Alavés",
+     "Barcelona"
     ],
     [
      "Valencia",
@@ -4497,20 +3386,12 @@
      "Real Betis"
     ],
     [
-     "Alavés",
-     "Barcelona"
-    ],
-    [
      "Elche",
      "Rayo Vallecano"
     ],
     [
      "Málaga",
      "Alavés"
-    ],
-    [
-     "Osasuna",
-     "Deportivo La Coruña"
     ],
     [
      "Barcelona",
@@ -4525,8 +3406,12 @@
      "Athletic Club"
     ],
     [
-     "Celta de Vigo",
-     "Getafe"
+     "Osasuna",
+     "Deportivo La Coruña"
+    ],
+    [
+     "Atlético de Madrid",
+     "Espanyol"
     ],
     [
      "Rayo Vallecano",
@@ -4541,12 +3426,8 @@
      "Elche"
     ],
     [
-     "Atlético de Madrid",
-     "Espanyol"
-    ],
-    [
-     "Real Betis",
-     "Sevilla"
+     "Celta de Vigo",
+     "Getafe"
     ],
     [
      "Elche",
@@ -4557,6 +3438,10 @@
      "Celta de Vigo"
     ],
     [
+     "Real Betis",
+     "Sevilla"
+    ],
+    [
      "Espanyol",
      "Rayo Vallecano"
     ],
@@ -4565,16 +3450,16 @@
      "Villarreal"
     ],
     [
-     "Deportivo La Coruña",
-     "Málaga"
-    ],
-    [
      "Valencia",
      "Racing de Santander"
     ],
     [
      "Athletic Club",
      "Osasuna"
+    ],
+    [
+     "Deportivo La Coruña",
+     "Málaga"
     ],
     [
      "Valencia",
@@ -4589,12 +3474,12 @@
      "Getafe"
     ],
     [
-     "Levante",
-     "Málaga"
-    ],
-    [
      "Elche",
      "Deportivo La Coruña"
+    ],
+    [
+     "Levante",
+     "Málaga"
     ],
     [
      "Villarreal",
@@ -4617,14 +3502,6 @@
      "Real Betis"
     ],
     [
-     "Atlético de Madrid",
-     "Elche"
-    ],
-    [
-     "Espanyol",
-     "Osasuna"
-    ],
-    [
      "Rayo Vallecano",
      "Getafe"
     ],
@@ -4633,12 +3510,16 @@
      "Real Sociedad"
     ],
     [
+     "Atlético de Madrid",
+     "Elche"
+    ],
+    [
      "Sevilla",
      "Real Madrid"
     ],
     [
-     "Alavés",
-     "Racing de Santander"
+     "Espanyol",
+     "Osasuna"
     ],
     [
      "Barcelona",
@@ -4653,12 +3534,16 @@
      "Real Betis"
     ],
     [
+     "Alavés",
+     "Racing de Santander"
+    ],
+    [
      "Athletic Club",
      "Celta de Vigo"
     ],
     [
-     "Real Betis",
-     "Villarreal"
+     "Racing de Santander",
+     "Rayo Vallecano"
     ],
     [
      "Athletic Club",
@@ -4669,16 +3554,16 @@
      "Elche"
     ],
     [
+     "Real Betis",
+     "Villarreal"
+    ],
+    [
      "Getafe",
      "Alavés"
     ],
     [
-     "Racing de Santander",
-     "Rayo Vallecano"
-    ],
-    [
-     "Osasuna",
-     "Sevilla"
+     "Celta de Vigo",
+     "Espanyol"
     ],
     [
      "Málaga",
@@ -4693,8 +3578,16 @@
      "Valencia"
     ],
     [
-     "Celta de Vigo",
-     "Espanyol"
+     "Osasuna",
+     "Sevilla"
+    ],
+    [
+     "Villarreal",
+     "Real Madrid"
+    ],
+    [
+     "Espanyol",
+     "Racing de Santander"
     ],
     [
      "Deportivo La Coruña",
@@ -4705,16 +3598,12 @@
      "Celta de Vigo"
     ],
     [
-     "Villarreal",
-     "Real Madrid"
-    ],
-    [
      "Valencia",
      "Levante"
     ],
     [
-     "Espanyol",
-     "Racing de Santander"
+     "Rayo Vallecano",
+     "Osasuna"
     ],
     [
      "Barcelona",
@@ -4729,16 +3618,8 @@
      "Málaga"
     ],
     [
-     "Rayo Vallecano",
-     "Osasuna"
-    ],
-    [
      "Sevilla",
      "Real Sociedad"
-    ],
-    [
-     "Racing de Santander",
-     "Atlético de Madrid"
     ],
     [
      "Real Madrid",
@@ -4757,8 +3638,12 @@
      "Rayo Vallecano"
     ],
     [
-     "Alavés",
-     "Sevilla"
+     "Racing de Santander",
+     "Atlético de Madrid"
+    ],
+    [
+     "Athletic Club",
+     "Valencia"
     ],
     [
      "Elche",
@@ -4773,12 +3658,8 @@
      "Levante"
     ],
     [
-     "Athletic Club",
-     "Valencia"
-    ],
-    [
-     "Racing de Santander",
-     "Real Betis"
+     "Alavés",
+     "Sevilla"
     ],
     [
      "Atlético de Madrid",
@@ -4793,16 +3674,16 @@
      "Deportivo La Coruña"
     ],
     [
+     "Racing de Santander",
+     "Real Betis"
+    ],
+    [
      "Real Sociedad",
      "Alavés"
     ],
     [
      "Levante",
      "Osasuna"
-    ],
-    [
-     "Celta de Vigo",
-     "Real Madrid"
     ],
     [
      "Sevilla",
@@ -4817,12 +3698,20 @@
      "Barcelona"
     ],
     [
-     "Real Betis",
-     "Celta de Vigo"
+     "Celta de Vigo",
+     "Real Madrid"
     ],
     [
      "Getafe",
      "Espanyol"
+    ],
+    [
+     "Real Sociedad",
+     "Valencia"
+    ],
+    [
+     "Real Betis",
+     "Celta de Vigo"
     ],
     [
      "Real Madrid",
@@ -4831,10 +3720,6 @@
     [
      "Elche",
      "Alavés"
-    ],
-    [
-     "Real Sociedad",
-     "Valencia"
     ],
     [
      "Málaga",
@@ -4865,10 +3750,6 @@
      "Levante"
     ],
     [
-     "Rayo Vallecano",
-     "Real Sociedad"
-    ],
-    [
      "Racing de Santander",
      "Barcelona"
     ],
@@ -4877,8 +3758,12 @@
      "Real Madrid"
     ],
     [
-     "Sevilla",
-     "Deportivo La Coruña"
+     "Rayo Vallecano",
+     "Real Sociedad"
+    ],
+    [
+     "Villarreal",
+     "Athletic Club"
     ],
     [
      "Espanyol",
@@ -4893,48 +3778,56 @@
      "Real Betis"
     ],
     [
-     "Villarreal",
-     "Athletic Club"
-    ],
-    [
-     "Real Betis",
-     "Athletic Club"
-    ],
-    [
-     "Elche",
-     "Osasuna"
+     "Sevilla",
+     "Deportivo La Coruña"
     ],
     [
      "Deportivo La Coruña",
      "Celta de Vigo"
     ],
     [
-     "Alavés",
-     "Rayo Vallecano"
-    ],
-    [
-     "Getafe",
-     "Real Madrid"
-    ],
-    [
-     "Atlético de Madrid",
-     "Sevilla"
-    ],
-    [
-     "Real Sociedad",
-     "Racing de Santander"
+     "Barcelona",
+     "Espanyol"
     ],
     [
      "Levante",
      "Villarreal"
     ],
     [
-     "Barcelona",
-     "Espanyol"
+     "Real Sociedad",
+     "Racing de Santander"
+    ],
+    [
+     "Atlético de Madrid",
+     "Sevilla"
     ],
     [
      "Málaga",
      "Valencia"
+    ],
+    [
+     "Alavés",
+     "Rayo Vallecano"
+    ],
+    [
+     "Real Betis",
+     "Athletic Club"
+    ],
+    [
+     "Getafe",
+     "Real Madrid"
+    ],
+    [
+     "Elche",
+     "Osasuna"
+    ],
+    [
+     "Racing de Santander",
+     "Málaga"
+    ],
+    [
+     "Villarreal",
+     "Atlético de Madrid"
     ],
     [
      "Espanyol",
@@ -4945,24 +3838,16 @@
      "Levante"
     ],
     [
-     "Villarreal",
-     "Atlético de Madrid"
-    ],
-    [
      "Athletic Club",
      "Deportivo La Coruña"
     ],
     [
-     "Racing de Santander",
-     "Málaga"
+     "Valencia",
+     "Rayo Vallecano"
     ],
     [
      "Celta de Vigo",
      "Barcelona"
-    ],
-    [
-     "Valencia",
-     "Rayo Vallecano"
     ],
     [
      "Getafe",
@@ -4997,8 +3882,8 @@
      "Alavés"
     ],
     [
-     "Deportivo La Coruña",
-     "Racing de Santander"
+     "Real Sociedad",
+     "Athletic Club"
     ],
     [
      "Celta de Vigo",
@@ -5013,28 +3898,32 @@
      "Osasuna"
     ],
     [
-     "Real Sociedad",
-     "Athletic Club"
+     "Deportivo La Coruña",
+     "Racing de Santander"
     ],
     [
      "Real Betis",
      "Espanyol"
     ],
     [
+     "Villarreal",
+     "Celta de Vigo"
+    ],
+    [
      "Getafe",
      "Elche"
     ],
     [
-     "Villarreal",
-     "Celta de Vigo"
+     "Real Madrid",
+     "Barcelona"
     ],
     [
      "Rayo Vallecano",
      "Deportivo La Coruña"
     ],
     [
-     "Real Madrid",
-     "Barcelona"
+     "Valencia",
+     "Atlético de Madrid"
     ],
     [
      "Athletic Club",
@@ -5049,16 +3938,12 @@
      "Real Sociedad"
     ],
     [
-     "Valencia",
-     "Atlético de Madrid"
-    ],
-    [
      "Racing de Santander",
      "Sevilla"
     ],
     [
-     "Espanyol",
-     "Valencia"
+     "Deportivo La Coruña",
+     "Alavés"
     ],
     [
      "Real Madrid",
@@ -5069,24 +3954,20 @@
      "Real Betis"
     ],
     [
-     "Deportivo La Coruña",
-     "Alavés"
+     "Espanyol",
+     "Valencia"
     ],
     [
      "Levante",
      "Getafe"
     ],
     [
-     "Elche",
-     "Athletic Club"
+     "Málaga",
+     "Celta de Vigo"
     ],
     [
      "Real Sociedad",
      "Barcelona"
-    ],
-    [
-     "Málaga",
-     "Celta de Vigo"
     ],
     [
      "Sevilla",
@@ -5097,16 +3978,16 @@
      "Rayo Vallecano"
     ],
     [
-     "Alavés",
-     "Real Madrid"
-    ],
-    [
-     "Sevilla",
-     "Getafe"
+     "Elche",
+     "Athletic Club"
     ],
     [
      "Atlético de Madrid",
      "Athletic Club"
+    ],
+    [
+     "Alavés",
+     "Real Madrid"
     ],
     [
      "Villarreal",
@@ -5117,12 +3998,16 @@
      "Málaga"
     ],
     [
-     "Valencia",
-     "Elche"
+     "Sevilla",
+     "Getafe"
     ],
     [
      "Rayo Vallecano",
      "Real Betis"
+    ],
+    [
+     "Valencia",
+     "Elche"
     ],
     [
      "Celta de Vigo",
@@ -5179,273 +4064,27 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-02",
-     "local": "Real Sociedad",
-     "visitante": "Real Madrid",
-     "pendiente": false,
-     "córners": [
-      5.38,
-      5.13
-     ],
-     "tarjetas": [
-      2.4,
-      2.35
-     ],
-     "inicio": "2026-12-02T18:00:00Z",
-     "cuotas": {
-      "c1": 5.81,
-      "cx": 5.19,
-      "c2": 1.43,
-      "co25": 1.3,
-      "cu25": 3.38
-     },
-     "lh": 1.1737,
-     "la": 2.0509,
-     "p1": 0.2101,
-     "px": 0.2168,
-     "p2": 0.5731,
-     "o25": 0.6252,
-     "btts": 0.6048,
-     "marcador": "1-1",
-     "p_marcador": 0.0986
-    },
-    {
-     "fecha": "2026-12-02",
-     "local": "Barcelona",
-     "visitante": "Atlético de Madrid",
-     "pendiente": false,
-     "córners": [
-      6.13,
-      4.17
-     ],
-     "tarjetas": [
-      1.76,
-      2.45
-     ],
-     "inicio": "2026-12-02T20:30:00Z",
-     "cuotas": {
-      "c1": 1.38,
-      "cx": 5.43,
-      "c2": 6.24,
-      "co25": 1.26,
-      "cu25": 3.65
-     },
-     "lh": 2.3726,
-     "la": 1.1794,
-     "p1": 0.6361,
-     "px": 0.1907,
-     "p2": 0.1732,
-     "o25": 0.6887,
-     "btts": 0.6304,
-     "marcador": "2-1",
-     "p_marcador": 0.0952
-    },
-    {
-     "fecha": "2026-12-02",
+     "fecha": "2026-12-03",
      "local": "Rayo Vallecano",
      "visitante": "Athletic Club",
      "pendiente": false,
      "córners": [
-      5.42,
-      5.12
+      5.4,
+      5.13
      ],
      "tarjetas": [
-      2.3,
-      2.33
+      2.31,
+      2.32
      ],
-     "lh": 1.274,
-     "la": 1.1563,
-     "p1": 0.3875,
+     "lh": 1.2738,
+     "la": 1.1578,
+     "p1": 0.3871,
      "px": 0.2817,
-     "p2": 0.3307,
-     "o25": 0.4382,
-     "btts": 0.4975,
+     "p2": 0.3312,
+     "o25": 0.4385,
+     "btts": 0.4979,
      "marcador": "1-1",
      "p_marcador": 0.1335
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Barcelona",
-     "visitante": "Celta de Vigo",
-     "pendiente": false,
-     "córners": [
-      6.62,
-      3.0
-     ],
-     "tarjetas": [
-      1.95,
-      2.29
-     ],
-     "lh": 2.8245,
-     "la": 0.8859,
-     "p1": 0.772,
-     "px": 0.1402,
-     "p2": 0.0879,
-     "o25": 0.7163,
-     "btts": 0.5546,
-     "marcador": "2-0",
-     "p_marcador": 0.0976
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Rayo Vallecano",
-     "visitante": "Levante",
-     "pendiente": false,
-     "córners": [
-      6.31,
-      4.24
-     ],
-     "tarjetas": [
-      2.41,
-      2.35
-     ],
-     "lh": 1.6542,
-     "la": 0.9573,
-     "p1": 0.5338,
-     "px": 0.2516,
-     "p2": 0.2145,
-     "o25": 0.4845,
-     "btts": 0.5017,
-     "marcador": "1-1",
-     "p_marcador": 0.1198
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Villarreal",
-     "visitante": "Real Sociedad",
-     "pendiente": false,
-     "córners": [
-      5.46,
-      4.86
-     ],
-     "tarjetas": [
-      2.33,
-      2.48
-     ],
-     "lh": 2.3431,
-     "la": 1.2168,
-     "p1": 0.6223,
-     "px": 0.1942,
-     "p2": 0.1835,
-     "o25": 0.6901,
-     "btts": 0.6387,
-     "marcador": "2-1",
-     "p_marcador": 0.095
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Getafe",
-     "visitante": "Valencia",
-     "pendiente": false,
-     "córners": [
-      4.92,
-      4.06
-     ],
-     "tarjetas": [
-      2.73,
-      2.48
-     ],
-     "lh": 0.9425,
-     "la": 0.8444,
-     "p1": 0.358,
-     "px": 0.3377,
-     "p2": 0.3043,
-     "o25": 0.2659,
-     "btts": 0.352,
-     "marcador": "0-0",
-     "p_marcador": 0.1715
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Athletic Club",
-     "visitante": "Real Madrid",
-     "pendiente": false,
-     "córners": [
-      5.23,
-      4.78
-     ],
-     "tarjetas": [
-      2.26,
-      2.16
-     ],
-     "lh": 1.089,
-     "la": 1.6152,
-     "p1": 0.2528,
-     "px": 0.2548,
-     "p2": 0.4924,
-     "o25": 0.5074,
-     "btts": 0.535,
-     "marcador": "1-1",
-     "p_marcador": 0.1212
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Alavés",
-     "visitante": "Espanyol",
-     "pendiente": false,
-     "córners": [
-      5.83,
-      3.82
-     ],
-     "tarjetas": [
-      2.46,
-      2.68
-     ],
-     "lh": 1.3632,
-     "la": 0.9767,
-     "p1": 0.4532,
-     "px": 0.2819,
-     "p2": 0.2649,
-     "o25": 0.4145,
-     "btts": 0.4678,
-     "marcador": "1-1",
-     "p_marcador": 0.1321
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Sevilla",
-     "visitante": "Málaga",
-     "pendiente": false,
-     "córners": [
-      5.33,
-      3.76
-     ],
-     "tarjetas": [
-      2.6,
-      2.36
-     ],
-     "lh": 1.8109,
-     "la": 0.8382,
-     "p1": 0.6009,
-     "px": 0.2328,
-     "p2": 0.1664,
-     "o25": 0.4938,
-     "btts": 0.4779,
-     "marcador": "1-0",
-     "p_marcador": 0.1248
-    },
-    {
-     "fecha": "2026-12-06",
-     "local": "Osasuna",
-     "visitante": "Elche",
-     "pendiente": false,
-     "córners": [
-      4.57,
-      3.89
-     ],
-     "tarjetas": [
-      2.34,
-      2.42
-     ],
-     "lh": 1.5341,
-     "la": 1.2028,
-     "p1": 0.4459,
-     "px": 0.2593,
-     "p2": 0.2948,
-     "o25": 0.5154,
-     "btts": 0.5523,
-     "marcador": "1-1",
-     "p_marcador": 0.1231
     },
     {
      "fecha": "2026-12-06",
@@ -5453,22 +4092,91 @@
      "visitante": "Deportivo La Coruña",
      "pendiente": false,
      "córners": [
-      5.89,
-      5.44
+      5.87,
+      5.45
      ],
      "tarjetas": [
       2.34,
-      2.51
+      2.5
      ],
-     "lh": 2.0585,
-     "la": 1.6489,
-     "p1": 0.473,
+     "lh": 2.0594,
+     "la": 1.6469,
+     "p1": 0.4736,
      "px": 0.2167,
-     "p2": 0.3103,
-     "o25": 0.7158,
-     "btts": 0.7071,
+     "p2": 0.3097,
+     "o25": 0.7156,
+     "btts": 0.7069,
      "marcador": "1-1",
      "p_marcador": 0.0858
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Osasuna",
+     "visitante": "Elche",
+     "pendiente": false,
+     "córners": [
+      4.56,
+      3.9
+     ],
+     "tarjetas": [
+      2.34,
+      2.41
+     ],
+     "lh": 1.5331,
+     "la": 1.2038,
+     "p1": 0.4454,
+     "px": 0.2594,
+     "p2": 0.2952,
+     "o25": 0.5154,
+     "btts": 0.5525,
+     "marcador": "1-1",
+     "p_marcador": 0.1231
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Sevilla",
+     "visitante": "Málaga",
+     "pendiente": false,
+     "córners": [
+      5.31,
+      3.77
+     ],
+     "tarjetas": [
+      2.61,
+      2.35
+     ],
+     "lh": 1.8105,
+     "la": 0.8402,
+     "p1": 0.6002,
+     "px": 0.2329,
+     "p2": 0.1668,
+     "o25": 0.4942,
+     "btts": 0.4786,
+     "marcador": "1-0",
+     "p_marcador": 0.1246
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Alavés",
+     "visitante": "Espanyol",
+     "pendiente": false,
+     "córners": [
+      5.81,
+      3.83
+     ],
+     "tarjetas": [
+      2.46,
+      2.68
+     ],
+     "lh": 1.363,
+     "la": 0.9773,
+     "p1": 0.453,
+     "px": 0.2819,
+     "p2": 0.2651,
+     "o25": 0.4146,
+     "btts": 0.4679,
+     "marcador": "1-1",
+     "p_marcador": 0.1321
     },
     {
      "fecha": "2026-12-06",
@@ -5476,45 +4184,137 @@
      "visitante": "Real Betis",
      "pendiente": false,
      "córners": [
-      6.47,
+      6.5,
       3.74
      ],
      "tarjetas": [
-      2.29,
-      2.03
+      2.28,
+      2.04
      ],
-     "lh": 1.9452,
-     "la": 1.048,
+     "lh": 1.9416,
+     "la": 1.0445,
      "p1": 0.5795,
-     "px": 0.2239,
-     "p2": 0.1966,
-     "o25": 0.5753,
-     "btts": 0.5596,
+     "px": 0.2243,
+     "p2": 0.1963,
+     "o25": 0.5737,
+     "btts": 0.5582,
      "marcador": "1-1",
-     "p_marcador": 0.1052
+     "p_marcador": 0.1055
     },
     {
-     "fecha": "2026-12-13",
-     "local": "Villarreal",
-     "visitante": "Rayo Vallecano",
+     "fecha": "2026-12-06",
+     "local": "Athletic Club",
+     "visitante": "Real Madrid",
      "pendiente": false,
      "córners": [
-      6.05,
-      4.61
+      5.19,
+      4.88
      ],
      "tarjetas": [
-      2.28,
-      2.68
+      2.27,
+      2.14
      ],
-     "lh": 1.9214,
-     "la": 0.992,
-     "p1": 0.5876,
-     "px": 0.2251,
-     "p2": 0.1873,
-     "o25": 0.5571,
-     "btts": 0.5402,
+     "lh": 1.0645,
+     "la": 1.6534,
+     "p1": 0.2409,
+     "px": 0.2515,
+     "p2": 0.5076,
+     "o25": 0.5108,
+     "btts": 0.5332,
      "marcador": "1-1",
-     "p_marcador": 0.1066
+     "p_marcador": 0.1197
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Getafe",
+     "visitante": "Valencia",
+     "pendiente": false,
+     "córners": [
+      4.9,
+      4.07
+     ],
+     "tarjetas": [
+      2.74,
+      2.47
+     ],
+     "lh": 0.9418,
+     "la": 0.8454,
+     "p1": 0.3575,
+     "px": 0.3378,
+     "p2": 0.3047,
+     "o25": 0.2659,
+     "btts": 0.3521,
+     "marcador": "0-0",
+     "p_marcador": 0.1715
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Villarreal",
+     "visitante": "Real Sociedad",
+     "pendiente": false,
+     "córners": [
+      5.56,
+      4.86
+     ],
+     "tarjetas": [
+      2.32,
+      2.48
+     ],
+     "lh": 2.3786,
+     "la": 1.2119,
+     "p1": 0.6301,
+     "px": 0.1913,
+     "p2": 0.1786,
+     "o25": 0.6955,
+     "btts": 0.6397,
+     "marcador": "2-1",
+     "p_marcador": 0.0946
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Rayo Vallecano",
+     "visitante": "Levante",
+     "pendiente": false,
+     "córners": [
+      6.28,
+      4.25
+     ],
+     "tarjetas": [
+      2.42,
+      2.34
+     ],
+     "lh": 1.6551,
+     "la": 0.9584,
+     "p1": 0.5337,
+     "px": 0.2516,
+     "p2": 0.2147,
+     "o25": 0.485,
+     "btts": 0.5022,
+     "marcador": "1-1",
+     "p_marcador": 0.1197
+    },
+    {
+     "fecha": "2026-12-06",
+     "local": "Barcelona",
+     "visitante": "Celta de Vigo",
+     "pendiente": false,
+     "córners": [
+      6.58,
+      3.04
+     ],
+     "tarjetas": [
+      1.97,
+      2.27
+     ],
+     "lh": 2.8195,
+     "la": 0.8806,
+     "p1": 0.7723,
+     "px": 0.1402,
+     "p2": 0.0874,
+     "o25": 0.7145,
+     "btts": 0.5524,
+     "marcador": "2-0",
+     "p_marcador": 0.0983
     },
     {
      "fecha": "2026-12-13",
@@ -5522,22 +4322,22 @@
      "visitante": "Valencia",
      "pendiente": false,
      "córners": [
-      6.36,
+      6.39,
       3.6
      ],
      "tarjetas": [
-      2.24,
-      2.16
+      2.23,
+      2.17
      ],
-     "lh": 1.9951,
-     "la": 0.7669,
-     "p1": 0.6588,
-     "px": 0.2095,
-     "p2": 0.1317,
-     "o25": 0.5214,
-     "btts": 0.4656,
+     "lh": 1.9915,
+     "la": 0.7645,
+     "p1": 0.6586,
+     "px": 0.2098,
+     "p2": 0.1316,
+     "o25": 0.52,
+     "btts": 0.4644,
      "marcador": "2-0",
-     "p_marcador": 0.1257
+     "p_marcador": 0.126
     },
     {
      "fecha": "2026-12-13",
@@ -5545,22 +4345,22 @@
      "visitante": "Getafe",
      "pendiente": false,
      "córners": [
-      6.15,
-      3.65
+      6.11,
+      3.74
      ],
      "tarjetas": [
-      2.35,
-      2.99
+      2.36,
+      2.96
      ],
-     "lh": 1.3863,
-     "la": 0.8429,
-     "p1": 0.4928,
-     "px": 0.2828,
-     "p2": 0.2244,
-     "o25": 0.3851,
-     "btts": 0.4309,
+     "lh": 1.3529,
+     "la": 0.8573,
+     "p1": 0.4798,
+     "px": 0.2866,
+     "p2": 0.2336,
+     "o25": 0.38,
+     "btts": 0.4307,
      "marcador": "1-0",
-     "p_marcador": 0.1454
+     "p_marcador": 0.1445
     },
     {
      "fecha": "2026-12-13",
@@ -5568,22 +4368,22 @@
      "visitante": "Racing de Santander",
      "pendiente": false,
      "córners": [
-      7.08,
-      4.43
+      7.05,
+      4.44
      ],
      "tarjetas": [
       2.15,
-      2.59
+      2.58
      ],
-     "lh": 2.77,
-     "la": 1.2558,
-     "p1": 0.689,
-     "px": 0.1638,
-     "p2": 0.1472,
-     "o25": 0.7656,
+     "lh": 2.7648,
+     "la": 1.2566,
+     "p1": 0.688,
+     "px": 0.1642,
+     "p2": 0.1478,
+     "o25": 0.765,
      "btts": 0.6722,
      "marcador": "2-1",
-     "p_marcador": 0.086
+     "p_marcador": 0.0861
     },
     {
      "fecha": "2026-12-13",
@@ -5591,45 +4391,45 @@
      "visitante": "Sevilla",
      "pendiente": false,
      "córners": [
-      4.41,
-      3.76
+      4.4,
+      3.77
      ],
      "tarjetas": [
-      2.27,
+      2.28,
       2.77
      ],
-     "lh": 1.4691,
-     "la": 1.3841,
+     "lh": 1.4695,
+     "la": 1.3842,
      "p1": 0.3907,
-     "px": 0.2568,
-     "p2": 0.3525,
-     "o25": 0.5431,
-     "btts": 0.5805,
+     "px": 0.2569,
+     "p2": 0.3524,
+     "o25": 0.5433,
+     "btts": 0.5806,
      "marcador": "1-1",
      "p_marcador": 0.1208
     },
     {
      "fecha": "2026-12-13",
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
+     "local": "Villarreal",
+     "visitante": "Rayo Vallecano",
      "pendiente": false,
      "córners": [
-      6.84,
-      3.22
+      6.03,
+      4.62
      ],
      "tarjetas": [
-      2.05,
-      2.72
+      2.28,
+      2.67
      ],
-     "lh": 2.6039,
-     "la": 0.7265,
-     "p1": 0.7739,
-     "px": 0.1471,
-     "p2": 0.0789,
-     "o25": 0.6466,
-     "btts": 0.4802,
-     "marcador": "2-0",
-     "p_marcador": 0.1213
+     "lh": 1.9216,
+     "la": 0.9931,
+     "p1": 0.5873,
+     "px": 0.2251,
+     "p2": 0.1875,
+     "o25": 0.5574,
+     "btts": 0.5405,
+     "marcador": "1-1",
+     "p_marcador": 0.1066
     },
     {
      "fecha": "2026-12-13",
@@ -5637,20 +4437,20 @@
      "visitante": "Athletic Club",
      "pendiente": false,
      "córners": [
-      5.05,
-      5.04
+      5.03,
+      5.06
      ],
      "tarjetas": [
       2.1,
       2.36
      ],
-     "lh": 1.1646,
-     "la": 1.3774,
-     "p1": 0.3132,
-     "px": 0.2731,
-     "p2": 0.4137,
-     "o25": 0.4669,
-     "btts": 0.5182,
+     "lh": 1.1639,
+     "la": 1.3809,
+     "p1": 0.3123,
+     "px": 0.273,
+     "p2": 0.4147,
+     "o25": 0.4676,
+     "btts": 0.5187,
      "marcador": "1-1",
      "p_marcador": 0.13
     },
@@ -5660,22 +4460,22 @@
      "visitante": "Barcelona",
      "pendiente": false,
      "córners": [
-      4.74,
+      4.77,
       5.63
      ],
      "tarjetas": [
-      2.24,
-      2.12
+      2.23,
+      2.13
      ],
-     "lh": 0.8666,
-     "la": 3.3604,
-     "p1": 0.0583,
-     "px": 0.1027,
-     "p2": 0.839,
-     "o25": 0.7932,
-     "btts": 0.5608,
+     "lh": 0.8592,
+     "la": 3.3591,
+     "p1": 0.0576,
+     "px": 0.1023,
+     "p2": 0.84,
+     "o25": 0.792,
+     "btts": 0.5577,
      "marcador": "0-3",
-     "p_marcador": 0.0924
+     "p_marcador": 0.0931
     },
     {
      "fecha": "2026-12-13",
@@ -5683,22 +4483,45 @@
      "visitante": "Celta de Vigo",
      "pendiente": false,
      "córners": [
-      4.59,
-      3.76
+      4.58,
+      3.77
      ],
      "tarjetas": [
       2.41,
       2.3
      ],
-     "lh": 1.0784,
-     "la": 1.0946,
-     "p1": 0.3452,
+     "lh": 1.0788,
+     "la": 1.0956,
+     "p1": 0.345,
      "px": 0.3015,
-     "p2": 0.3533,
-     "o25": 0.37,
-     "btts": 0.443,
+     "p2": 0.3535,
+     "o25": 0.3704,
+     "btts": 0.4434,
      "marcador": "1-1",
      "p_marcador": 0.1384
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "pendiente": false,
+     "córners": [
+      6.94,
+      3.22
+     ],
+     "tarjetas": [
+      2.04,
+      2.72
+     ],
+     "lh": 2.6092,
+     "la": 0.7115,
+     "p1": 0.7779,
+     "px": 0.1456,
+     "p2": 0.0765,
+     "o25": 0.6447,
+     "btts": 0.4737,
+     "marcador": "2-0",
+     "p_marcador": 0.123
     },
     {
      "fecha": "2026-12-13",
@@ -5706,45 +4529,22 @@
      "visitante": "Alavés",
      "pendiente": false,
      "córners": [
-      5.1,
-      4.43
+      5.08,
+      4.44
      ],
      "tarjetas": [
       2.23,
-      2.56
+      2.55
      ],
-     "lh": 1.4757,
-     "la": 1.2929,
-     "p1": 0.4114,
+     "lh": 1.4753,
+     "la": 1.2961,
+     "p1": 0.4106,
      "px": 0.2604,
-     "p2": 0.3282,
-     "o25": 0.523,
-     "btts": 0.5632,
+     "p2": 0.3291,
+     "o25": 0.5237,
+     "btts": 0.5639,
      "marcador": "1-1",
      "p_marcador": 0.1233
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Celta de Vigo",
-     "visitante": "Atlético de Madrid",
-     "pendiente": false,
-     "córners": [
-      3.91,
-      4.52
-     ],
-     "tarjetas": [
-      1.86,
-      2.41
-     ],
-     "lh": 1.1168,
-     "la": 1.3882,
-     "p1": 0.2984,
-     "px": 0.2743,
-     "p2": 0.4273,
-     "o25": 0.4575,
-     "btts": 0.5086,
-     "marcador": "1-1",
-     "p_marcador": 0.1304
     },
     {
      "fecha": "2026-12-20",
@@ -5752,22 +4552,22 @@
      "visitante": "Real Madrid",
      "pendiente": false,
      "córners": [
-      4.74,
-      5.6
+      4.71,
+      5.71
      ],
      "tarjetas": [
-      2.36,
-      2.33
+      2.37,
+      2.31
      ],
-     "lh": 0.9329,
-     "la": 2.0034,
-     "p1": 0.1651,
-     "px": 0.2153,
-     "p2": 0.6196,
-     "o25": 0.5624,
-     "btts": 0.5277,
+     "lh": 0.9119,
+     "la": 2.0537,
+     "p1": 0.1553,
+     "px": 0.2096,
+     "p2": 0.6351,
+     "o25": 0.5691,
+     "btts": 0.5244,
      "marcador": "0-2",
-     "p_marcador": 0.1065
+     "p_marcador": 0.1087
     },
     {
      "fecha": "2026-12-20",
@@ -5775,22 +4575,45 @@
      "visitante": "Espanyol",
      "pendiente": false,
      "córners": [
-      5.79,
-      3.86
+      5.77,
+      3.87
      ],
      "tarjetas": [
       2.27,
-      2.64
+      2.63
      ],
-     "lh": 1.1515,
+     "lh": 1.1514,
      "la": 1.0032,
-     "p1": 0.3867,
-     "px": 0.3019,
+     "p1": 0.3866,
+     "px": 0.302,
      "p2": 0.3114,
      "o25": 0.3651,
      "btts": 0.4371,
      "marcador": "1-1",
-     "p_marcador": 0.1379
+     "p_marcador": 0.138
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Celta de Vigo",
+     "visitante": "Atlético de Madrid",
+     "pendiente": false,
+     "córners": [
+      3.88,
+      4.57
+     ],
+     "tarjetas": [
+      1.88,
+      2.39
+     ],
+     "lh": 1.1121,
+     "la": 1.3801,
+     "p1": 0.2986,
+     "px": 0.2752,
+     "p2": 0.4261,
+     "o25": 0.4542,
+     "btts": 0.5061,
+     "marcador": "1-1",
+     "p_marcador": 0.1308
     },
     {
      "fecha": "2026-12-20",
@@ -5798,20 +4621,20 @@
      "visitante": "Racing de Santander",
      "pendiente": false,
      "córners": [
-      6.58,
-      3.78
+      6.55,
+      3.79
      ],
      "tarjetas": [
-      2.68,
-      2.47
+      2.69,
+      2.46
      ],
-     "lh": 2.1043,
-     "la": 1.3522,
-     "p1": 0.5447,
-     "px": 0.2147,
-     "p2": 0.2406,
-     "o25": 0.671,
-     "btts": 0.6536,
+     "lh": 2.1007,
+     "la": 1.3544,
+     "p1": 0.5435,
+     "px": 0.215,
+     "p2": 0.2415,
+     "o25": 0.6708,
+     "btts": 0.6538,
      "marcador": "2-1",
      "p_marcador": 0.0944
     },
@@ -5821,45 +4644,45 @@
      "visitante": "Málaga",
      "pendiente": false,
      "córners": [
-      6.13,
-      4.6
+      6.11,
+      4.61
      ],
      "tarjetas": [
       2.46,
-      2.39
+      2.38
      ],
-     "lh": 1.9367,
-     "la": 0.7575,
-     "p1": 0.649,
-     "px": 0.2156,
-     "p2": 0.1354,
-     "o25": 0.505,
-     "btts": 0.4576,
+     "lh": 1.9353,
+     "la": 0.7593,
+     "p1": 0.6482,
+     "px": 0.2159,
+     "p2": 0.1359,
+     "o25": 0.5051,
+     "btts": 0.4582,
      "marcador": "1-0",
-     "p_marcador": 0.1279
+     "p_marcador": 0.1278
     },
     {
      "fecha": "2026-12-20",
-     "local": "Athletic Club",
-     "visitante": "Real Betis",
+     "local": "Alavés",
+     "visitante": "Elche",
      "pendiente": false,
      "córners": [
-      6.34,
-      3.93
+      5.06,
+      3.9
      ],
      "tarjetas": [
-      2.22,
-      2.12
+      2.36,
+      2.57
      ],
-     "lh": 1.4547,
-     "la": 1.2197,
-     "p1": 0.4218,
-     "px": 0.2648,
-     "p2": 0.3133,
-     "o25": 0.5001,
-     "btts": 0.5438,
+     "lh": 1.5441,
+     "la": 1.0908,
+     "p1": 0.474,
+     "px": 0.2613,
+     "p2": 0.2647,
+     "o25": 0.4903,
+     "btts": 0.5259,
      "marcador": "1-1",
-     "p_marcador": 0.126
+     "p_marcador": 0.1244
     },
     {
      "fecha": "2026-12-20",
@@ -5867,71 +4690,117 @@
      "visitante": "Villarreal",
      "pendiente": false,
      "córners": [
-      4.87,
-      4.36
+      4.86,
+      4.37
      ],
      "tarjetas": [
-      2.39,
+      2.4,
       2.39
      ],
-     "lh": 1.2827,
-     "la": 1.489,
-     "p1": 0.3231,
-     "px": 0.2599,
-     "p2": 0.417,
-     "o25": 0.5238,
-     "btts": 0.5632,
+     "lh": 1.2824,
+     "la": 1.4912,
+     "p1": 0.3226,
+     "px": 0.2598,
+     "p2": 0.4176,
+     "o25": 0.5242,
+     "btts": 0.5636,
      "marcador": "1-1",
-     "p_marcador": 0.1231
+     "p_marcador": 0.123
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Barcelona",
+     "visitante": "Real Sociedad",
+     "pendiente": false,
+     "córners": [
+      7.01,
+      4.23
+     ],
+     "tarjetas": [
+      2.0,
+      2.5
+     ],
+     "lh": 3.5534,
+     "la": 1.0279,
+     "p1": 0.8323,
+     "px": 0.1017,
+     "p2": 0.066,
+     "o25": 0.8352,
+     "btts": 0.625,
+     "marcador": "3-1",
+     "p_marcador": 0.0788
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Getafe",
+     "visitante": "Levante",
+     "pendiente": false,
+     "córners": [
+      5.1,
+      3.85
+     ],
+     "tarjetas": [
+      2.66,
+      2.43
+     ],
+     "lh": 1.1159,
+     "la": 0.8706,
+     "p1": 0.4069,
+     "px": 0.3146,
+     "p2": 0.2785,
+     "o25": 0.3197,
+     "btts": 0.3949,
+     "marcador": "1-0",
+     "p_marcador": 0.1491
     }
    ],
    "validacion": {
-    "partidos": 375,
-    "desde": "2025-11-30",
-    "hasta": "2026-11-30",
+    "partidos": 373,
+    "desde": "2025-12-02",
+    "hasta": "2026-12-02",
     "mercados": {
      "1X2": {
-      "modelo": 0.5843349021706076,
-      "base": 0.643064650938328,
-      "logloss_modelo": 0.9840046393467965,
-      "logloss_base": 1.0643727990102259,
-      "mejora": 0.09132790720501416,
-      "mercado": 0.5688876779292134
+      "modelo": 0.5831000411138407,
+      "base": 0.641710215839611,
+      "logloss_modelo": 0.9828496251145631,
+      "logloss_base": 1.0625038616175404,
+      "mejora": 0.09133433328482221,
+      "mercado": 0.5651019596232463
      },
      "Más de 2.5": {
-      "modelo": 0.24143238100190612,
-      "base": 0.2499437076053047,
-      "mejora": 0.034052974107430356
+      "modelo": 0.24068425627768322,
+      "base": 0.24992857729268672,
+      "mejora": 0.036987851149881346
      },
      "Ambos anotan": {
-      "modelo": 0.24654542954106834,
-      "base": 0.24547961381350197,
-      "mejora": -0.004341768797045953
+      "modelo": 0.24517184669318912,
+      "base": 0.24543947813773037,
+      "mejora": 0.0010904172652741462
      },
      "Córners más de 9.5": {
-      "partidos": 381,
+      "partidos": 377,
       "linea": 9.5,
-      "modelo": 0.23560784738552895,
-      "base": 0.25172354303408884,
-      "prob_media": 0.49558840176727376,
-      "frecuencia_real": 0.5091863517060368,
-      "mejora": 0.06402140798716416
+      "modelo": 0.23519628627077963,
+      "base": 0.2512044940225124,
+      "prob_media": 0.4960672134174089,
+      "frecuencia_real": 0.5092838196286472,
+      "mejora": 0.06372580161841424
      },
      "Tarjetas más de 4.5": {
-      "partidos": 381,
+      "partidos": 377,
       "linea": 4.5,
-      "modelo": 0.24775021057926244,
-      "base": 0.2511036710203569,
-      "prob_media": 0.4987726134671671,
-      "frecuencia_real": 0.49081364829396323,
-      "mejora": 0.013354884169824
+      "modelo": 0.2478980727064198,
+      "base": 0.25072857700329304,
+      "prob_media": 0.4987975861163886,
+      "frecuencia_real": 0.4880636604774536,
+      "mejora": 0.0112891172227092
      }
     },
-    "acierto_1x2": 0.5253333333333333,
+    "acierto_1x2": 0.5201072386058981,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
-     "apuestas": 246,
-     "roi": -0.07304878048780487,
+     "apuestas": 249,
+     "roi": -0.10180722891566264,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
