@@ -4,16 +4,16 @@
    "normal": {
     "mejor": {
      "apuestas": 180,
-     "aciertos": 0.6611111111111111,
+     "aciertos": 0.6555555555555556,
      "cuota_media": 1.475,
-     "roi": -0.03016666666666669,
-     "roi_min": -0.11589723164853133,
-     "roi_max": 0.05556389831519795
+     "roi": -0.03794444444444446,
+     "roi_min": -0.12403898195888104,
+     "roi_max": 0.048150093069992114
     },
     "doble": {
      "apuestas": 155,
      "aciertos": 0.3870967741935484,
-     "cuota_media": 2.2059387096774192,
+     "cuota_media": 2.205852258064516,
      "roi": -0.16811096774193554,
      "roi_min": -0.3075280834900138,
      "roi_max": -0.028693851993857294
@@ -21,7 +21,7 @@
     "triple": {
      "apuestas": 129,
      "aciertos": 0.24806201550387597,
-     "cuota_media": 3.293059263565891,
+     "cuota_media": 3.2948146124031004,
      "roi": -0.2296661317829458,
      "roi_min": -0.4254490524493528,
      "roi_max": -0.033883211116538775
@@ -34,27 +34,27 @@
    "conservador": {
     "mejor": {
      "apuestas": 181,
-     "aciertos": 0.7900552486187845,
-     "cuota_media": 1.2379558011049723,
-     "roi": -0.02182320441988951,
-     "roi_min": -0.0838088061764181,
-     "roi_max": 0.04016239733663908
+     "aciertos": 0.7955801104972375,
+     "cuota_media": 1.238342541436464,
+     "roi": -0.014751381215469622,
+     "roi_min": -0.07614810015206867,
+     "roi_max": 0.04664533772112943
     },
     "doble": {
      "apuestas": 163,
-     "aciertos": 0.6319018404907976,
-     "cuota_media": 1.544355828220859,
-     "roi": -0.025754601226993867,
-     "roi_min": -0.12219808995888268,
-     "roi_max": 0.07068888750489494
+     "aciertos": 0.6380368098159509,
+     "cuota_media": 1.5448269938650308,
+     "roi": -0.015781595092024547,
+     "roi_min": -0.11193717480764373,
+     "roi_max": 0.08037398462359463
     },
     "triple": {
      "apuestas": 132,
-     "aciertos": 0.5454545454545454,
+     "aciertos": 0.553030303030303,
      "cuota_media": 1.9289909166666668,
-     "roi": 0.052411265151515146,
-     "roi_min": -0.08643882948243473,
-     "roi_max": 0.19126135978546502
+     "roi": 0.06731259848484847,
+     "roi_min": -0.0713680820171782,
+     "roi_max": 0.20599327898687514
     },
     "regla": {
      "cuota_min": 1.2,
@@ -111,7 +111,7 @@
   "desde": "2025-12-06",
   "hasta": "2026-12-07"
  },
- "generado": "2026-12-09T21:24:03+00:00",
+ "generado": "2026-12-10T10:31:52+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -2455,17 +2455,17 @@
    "nombre": "LaLiga (España)",
    "temporada": "2026-27",
    "fuente": "footballdata",
-   "home": 1.4818,
-   "away": 1.17,
-   "rho": -0.0326,
+   "home": 1.4796,
+   "away": 1.1749,
+   "rho": -0.0325,
    "conteos": {
     "córners": {
-     "home": 5.4576,
-     "away": 4.2639
+     "home": 5.4527,
+     "away": 4.2675
     },
     "tarjetas": {
-     "home": 2.2469,
-     "away": 2.4272
+     "home": 2.2445,
+     "away": 2.4267
     }
    },
    "arbitros": {},
@@ -2475,36 +2475,36 @@
     "combinadas": [],
     "historial": {
      "seguras": {
-      "apuestas": 278,
-      "aciertos": 0.6079136690647482,
-      "cuota_media": 1.5561870503597122,
-      "roi": -0.05514388489208634,
-      "roi_min": -0.13076790744777722,
-      "roi_max": 0.020480137663604542
+      "apuestas": 280,
+      "aciertos": 0.6071428571428571,
+      "cuota_media": 1.5565357142857141,
+      "roi": -0.05585714285714286,
+      "roi_min": -0.13127326760182445,
+      "roi_max": 0.019558981887538733
      },
      "valor": {
-      "apuestas": 279,
-      "aciertos": 0.3333333333333333,
-      "cuota_media": 3.259964157706093,
-      "roi": -0.06530465949820788,
-      "roi_min": -0.21163130250222403,
-      "roi_max": 0.08102198350580828
+      "apuestas": 282,
+      "aciertos": 0.3262411347517731,
+      "cuota_media": 3.2814893617021275,
+      "roi": -0.07439716312056736,
+      "roi_min": -0.22053006577847323,
+      "roi_max": 0.07173573953733851
      },
      "doble": {
       "apuestas": 36,
-      "aciertos": 0.4444444444444444,
-      "cuota_media": 2.121944444444444,
-      "roi": -0.06027777777777779,
-      "roi_min": -0.3531136575208379,
-      "roi_max": 0.2325581019652823
+      "aciertos": 0.4166666666666667,
+      "cuota_media": 2.1161111111111115,
+      "roi": -0.12694444444444444,
+      "roi_min": -0.4145659203304045,
+      "roi_max": 0.1606770314415156
      },
      "triple": {
       "apuestas": 36,
-      "aciertos": 0.2777777777777778,
-      "cuota_media": 3.1855555555555557,
-      "roi": -0.11694444444444452,
-      "roi_min": -0.515347557233121,
-      "roi_max": 0.2814586683442319
+      "aciertos": 0.25,
+      "cuota_media": 3.1822222222222223,
+      "roi": -0.2230555555555556,
+      "roi_min": -0.5985611377773208,
+      "roi_max": 0.15245002666620958
      },
      "desde": "2025-12-07",
      "hasta": "2026-12-07"
@@ -2518,327 +2518,327 @@
     "n": 3,
     "label": "Descenso"
    },
-   "partidos_modelo": 911,
+   "partidos_modelo": 912,
    "ultimo_resultado": "2026-12-07",
    "equipos": [
     {
      "nombre": "Barcelona",
-     "ataque": 2.153,
-     "defensa": 0.7548,
-     "local": 0.9952,
+     "ataque": 2.1466,
+     "defensa": 0.7534,
+     "local": 0.9981,
      "partidos": 92,
      "sin_datos": false,
      "córners": [
       1.2797,
-      0.8614
+      0.8615
      ],
      "tarjetas": [
-      0.8645,
-      1.0346
+      0.8649,
+      1.0349
      ]
     },
     {
      "nombre": "Real Madrid",
-     "ataque": 1.5847,
-     "defensa": 0.6828,
-     "local": 1.0661,
+     "ataque": 1.5805,
+     "defensa": 0.682,
+     "local": 1.0687,
      "partidos": 92,
      "sin_datos": false,
      "córners": [
-      1.2664,
-      0.8528
+      1.2663,
+      0.853
      ],
      "tarjetas": [
-      0.9336,
-      1.0859
+      0.934,
+      1.0862
      ]
     },
     {
      "nombre": "Atlético de Madrid",
-     "ataque": 1.3289,
-     "defensa": 0.7991,
-     "local": 1.1026,
+     "ataque": 1.3258,
+     "defensa": 0.7982,
+     "local": 1.1064,
      "partidos": 92,
      "sin_datos": false,
      "córners": [
-      1.162,
-      0.8545
+      1.1621,
+      0.8546
      ],
      "tarjetas": [
-      0.9611,
-      0.9151
+      0.9614,
+      0.9154
      ]
     },
     {
      "nombre": "Villarreal",
-     "ataque": 1.2279,
-     "defensa": 0.8828,
-     "local": 1.1612,
+     "ataque": 1.2246,
+     "defensa": 0.8823,
+     "local": 1.1653,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
       1.0371,
-      0.9939
+      0.994
      ],
      "tarjetas": [
-      0.9997,
-      1.0084
+      0.9999,
+      1.0087
      ]
     },
     {
      "nombre": "Real Betis",
-     "ataque": 1.2974,
-     "defensa": 0.9711,
-     "local": 0.9443,
+     "ataque": 1.2934,
+     "defensa": 0.9705,
+     "local": 0.9466,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.0232,
-      1.0292
+      1.0231,
+      1.0294
      ],
      "tarjetas": [
-      0.9191,
-      1.0328
+      0.9195,
+      1.0332
      ]
     },
     {
      "nombre": "Athletic Club",
-     "ataque": 1.077,
-     "defensa": 0.8617,
-     "local": 0.9652,
-     "partidos": 90,
+     "ataque": 1.1485,
+     "defensa": 0.8489,
+     "local": 0.9201,
+     "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.1338,
-      0.9002
+      1.1389,
+      0.894
      ],
      "tarjetas": [
-      0.9655,
-      0.9531
+      0.9643,
+      0.9478
      ]
     },
     {
      "nombre": "Sevilla",
-     "ataque": 1.1299,
-     "defensa": 1.0053,
-     "local": 0.8751,
+     "ataque": 1.127,
+     "defensa": 1.0043,
+     "local": 0.8771,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.9521,
-      0.8764
+      0.9522,
+      0.8766
      ],
      "tarjetas": [
-      1.1408,
-      0.9996
+      1.1411,
+      1.0
      ]
     },
     {
      "nombre": "Celta de Vigo",
-     "ataque": 0.9994,
-     "defensa": 0.9081,
-     "local": 0.9982,
+     "ataque": 0.996,
+     "defensa": 0.9069,
+     "local": 1.0023,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.8302,
-      0.9134
+      0.8304,
+      0.9136
      ],
      "tarjetas": [
-      0.9271,
-      1.0074
-     ]
-    },
-    {
-     "nombre": "Rayo Vallecano",
-     "ataque": 0.9548,
-     "defensa": 0.9081,
-     "local": 1.0409,
-     "partidos": 90,
-     "sin_datos": false,
-     "córners": [
-      1.1063,
-      1.0761
-     ],
-     "tarjetas": [
-      1.0801,
-      0.9971
+      0.9274,
+      1.0078
      ]
     },
     {
      "nombre": "Alavés",
-     "ataque": 0.978,
-     "defensa": 0.9443,
-     "local": 1.0163,
+     "ataque": 0.9751,
+     "defensa": 0.9435,
+     "local": 1.0199,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      1.005,
-      1.0062
+      1.0051,
+      1.0064
      ],
      "tarjetas": [
-      1.0648,
-      1.0444
+      1.0651,
+      1.0448
      ]
     },
     {
      "nombre": "Real Sociedad",
-     "ataque": 1.1477,
-     "defensa": 1.1314,
-     "local": 0.9556,
+     "ataque": 1.1446,
+     "defensa": 1.1303,
+     "local": 0.9578,
      "partidos": 92,
      "sin_datos": false,
      "córners": [
       1.1551,
-      0.9939
+      0.994
      ],
      "tarjetas": [
-      0.9986,
-      1.018
+      0.999,
+      1.0184
+     ]
+    },
+    {
+     "nombre": "Rayo Vallecano",
+     "ataque": 0.9477,
+     "defensa": 0.9453,
+     "local": 1.0274,
+     "partidos": 91,
+     "sin_datos": false,
+     "córners": [
+      1.0994,
+      1.0811
+     ],
+     "tarjetas": [
+      1.0744,
+      0.9958
      ]
     },
     {
      "nombre": "Valencia",
-     "ataque": 0.9221,
-     "defensa": 0.9496,
-     "local": 0.9095,
+     "ataque": 0.9187,
+     "defensa": 0.9482,
+     "local": 0.9133,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.9776,
-      1.0098
+      0.9777,
+      1.01
      ],
      "tarjetas": [
-      0.9692,
-      1.0333
+      0.9695,
+      1.0336
      ]
     },
     {
      "nombre": "Espanyol",
-     "ataque": 0.9117,
-     "defensa": 0.9509,
-     "local": 0.8959,
+     "ataque": 0.9088,
+     "defensa": 0.9501,
+     "local": 0.8992,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.9137,
-      1.0768
+      0.9138,
+      1.0769
      ],
      "tarjetas": [
-      1.067,
-      1.0434
+      1.0674,
+      1.0438
      ]
     },
     {
      "nombre": "Elche",
-     "ataque": 0.9701,
-     "defensa": 1.0674,
-     "local": 0.9993,
+     "ataque": 0.967,
+     "defensa": 1.067,
+     "local": 1.0028,
      "partidos": 53,
      "sin_datos": false,
      "córners": [
-      0.9448,
-      0.9181
+      0.9449,
+      0.9183
      ],
      "tarjetas": [
-      1.0097,
-      0.9867
+      1.0099,
+      0.987
      ]
     },
     {
      "nombre": "Osasuna",
-     "ataque": 0.8853,
-     "defensa": 1.014,
-     "local": 1.0974,
+     "ataque": 0.8832,
+     "defensa": 1.0119,
+     "local": 1.1,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.8868,
-      1.0183
+      0.887,
+      1.0184
      ],
      "tarjetas": [
-      1.0422,
-      0.9696
+      1.0426,
+      0.97
      ]
     },
     {
      "nombre": "Deportivo La Coruña",
-     "ataque": 0.9081,
-     "defensa": 1.0439,
-     "local": 0.985,
+     "ataque": 0.9073,
+     "defensa": 1.044,
+     "local": 0.9866,
      "partidos": 15,
      "sin_datos": false,
      "córners": [
-      1.0537,
+      1.0536,
       1.0629
      ],
      "tarjetas": [
-      0.9826,
+      0.9827,
       1.0142
      ]
     },
     {
      "nombre": "Getafe",
-     "ataque": 0.6443,
-     "defensa": 0.8517,
-     "local": 1.0029,
+     "ataque": 0.643,
+     "defensa": 0.8508,
+     "local": 1.0044,
      "partidos": 91,
      "sin_datos": false,
      "córners": [
-      0.8931,
-      0.9595
+      0.8932,
+      0.9597
      ],
      "tarjetas": [
-      1.2004,
-      1.0363
+      1.2007,
+      1.0366
      ]
     },
     {
      "nombre": "Levante",
-     "ataque": 0.896,
-     "defensa": 1.1448,
-     "local": 1.181,
+     "ataque": 0.8933,
+     "defensa": 1.1431,
+     "local": 1.1855,
      "partidos": 53,
      "sin_datos": false,
      "córners": [
-      0.9399,
-      1.0617
+      0.94,
+      1.0618
      ],
      "tarjetas": [
-      0.9448,
-      0.9909
+      0.9451,
+      0.9913
      ]
     },
     {
      "nombre": "Racing de Santander",
-     "ataque": 1.1117,
-     "defensa": 1.5506,
-     "local": 1.093,
+     "ataque": 1.1086,
+     "defensa": 1.5522,
+     "local": 1.096,
      "partidos": 15,
      "sin_datos": false,
      "córners": [
-      1.0249,
-      1.2907
+      1.0248,
+      1.2906
      ],
      "tarjetas": [
-      1.0074,
-      1.0388
+      1.0075,
+      1.0389
      ]
     },
     {
      "nombre": "Málaga",
-     "ataque": 0.7091,
-     "defensa": 1.4643,
-     "local": 1.0812,
+     "ataque": 0.7093,
+     "defensa": 1.4587,
+     "local": 1.0824,
      "partidos": 15,
      "sin_datos": false,
      "córners": [
-      1.0131,
-      1.0176
+      1.0133,
+      1.0175
      ],
      "tarjetas": [
-      0.9773,
-      1.0069
+      0.9774,
+      1.007
      ]
     }
    ],
@@ -2850,9 +2850,9 @@
      "gc": 21
     },
     "Athletic Club": {
-     "pj": 14,
-     "pts": 20,
-     "gf": 20,
+     "pj": 15,
+     "pts": 23,
+     "gf": 25,
      "gc": 16
     },
     "Atlético de Madrid": {
@@ -2922,10 +2922,10 @@
      "gc": 35
     },
     "Rayo Vallecano": {
-     "pj": 14,
+     "pj": 15,
      "pts": 18,
      "gf": 18,
-     "gc": 23
+     "gc": 28
     },
     "Real Betis": {
      "pj": 15,
@@ -2966,12 +2966,8 @@
    },
    "restantes": [
     [
-     "Rayo Vallecano",
-     "Athletic Club"
-    ],
-    [
-     "Real Madrid",
-     "Osasuna"
+     "Levante",
+     "Alavés"
     ],
     [
      "Espanyol",
@@ -2986,8 +2982,8 @@
      "Athletic Club"
     ],
     [
-     "Levante",
-     "Alavés"
+     "Real Madrid",
+     "Osasuna"
     ],
     [
      "Elche",
@@ -3010,44 +3006,44 @@
      "Valencia"
     ],
     [
-     "Deportivo La Coruña",
-     "Real Madrid"
+     "Sevilla",
+     "Racing de Santander"
     ],
     [
-     "Valencia",
-     "Espanyol"
+     "Deportivo La Coruña",
+     "Real Madrid"
     ],
     [
      "Celta de Vigo",
      "Atlético de Madrid"
     ],
     [
-     "Sevilla",
-     "Racing de Santander"
+     "Barcelona",
+     "Real Sociedad"
     ],
     [
      "Rayo Vallecano",
      "Málaga"
     ],
     [
-     "Barcelona",
-     "Real Sociedad"
-    ],
-    [
      "Athletic Club",
      "Real Betis"
-    ],
-    [
-     "Osasuna",
-     "Villarreal"
     ],
     [
      "Getafe",
      "Levante"
     ],
     [
+     "Osasuna",
+     "Villarreal"
+    ],
+    [
      "Alavés",
      "Elche"
+    ],
+    [
+     "Valencia",
+     "Espanyol"
     ],
     [
      "Villarreal",
@@ -3150,32 +3146,24 @@
      "Athletic Club"
     ],
     [
-     "Racing de Santander",
-     "Osasuna"
+     "Barcelona",
+     "Elche"
     ],
     [
      "Villarreal",
      "Alavés"
     ],
     [
-     "Barcelona",
-     "Elche"
-    ],
-    [
      "Málaga",
      "Real Madrid"
     ],
     [
+     "Racing de Santander",
+     "Osasuna"
+    ],
+    [
      "Levante",
      "Espanyol"
-    ],
-    [
-     "Racing de Santander",
-     "Celta de Vigo"
-    ],
-    [
-     "Espanyol",
-     "Villarreal"
     ],
     [
      "Athletic Club",
@@ -3184,6 +3172,14 @@
     [
      "Real Sociedad",
      "Málaga"
+    ],
+    [
+     "Espanyol",
+     "Villarreal"
+    ],
+    [
+     "Racing de Santander",
+     "Celta de Vigo"
     ],
     [
      "Deportivo La Coruña",
@@ -3214,16 +3210,16 @@
      "Alavés"
     ],
     [
+     "Sevilla",
+     "Athletic Club"
+    ],
+    [
      "Barcelona",
      "Valencia"
     ],
     [
      "Levante",
      "Real Sociedad"
-    ],
-    [
-     "Sevilla",
-     "Athletic Club"
     ],
     [
      "Osasuna",
@@ -3238,12 +3234,12 @@
      "Real Madrid"
     ],
     [
-     "Villarreal",
-     "Racing de Santander"
-    ],
-    [
      "Real Betis",
      "Elche"
+    ],
+    [
+     "Villarreal",
+     "Racing de Santander"
     ],
     [
      "Celta de Vigo",
@@ -3252,6 +3248,10 @@
     [
      "Elche",
      "Levante"
+    ],
+    [
+     "Athletic Club",
+     "Osasuna"
     ],
     [
      "Alavés",
@@ -3266,32 +3266,16 @@
      "Rayo Vallecano"
     ],
     [
-     "Getafe",
-     "Villarreal"
+     "Deportivo La Coruña",
+     "Málaga"
     ],
     [
      "Valencia",
      "Racing de Santander"
     ],
     [
-     "Athletic Club",
-     "Osasuna"
-    ],
-    [
-     "Deportivo La Coruña",
-     "Málaga"
-    ],
-    [
-     "Levante",
-     "Málaga"
-    ],
-    [
-     "Valencia",
-     "Alavés"
-    ],
-    [
-     "Real Madrid",
-     "Athletic Club"
+     "Getafe",
+     "Villarreal"
     ],
     [
      "Racing de Santander",
@@ -3302,12 +3286,20 @@
      "Deportivo La Coruña"
     ],
     [
-     "Villarreal",
-     "Barcelona"
+     "Valencia",
+     "Alavés"
     ],
     [
-     "Sevilla",
-     "Espanyol"
+     "Real Madrid",
+     "Athletic Club"
+    ],
+    [
+     "Levante",
+     "Málaga"
+    ],
+    [
+     "Real Sociedad",
+     "Real Betis"
     ],
     [
      "Celta de Vigo",
@@ -3318,8 +3310,12 @@
      "Atlético de Madrid"
     ],
     [
-     "Real Sociedad",
-     "Real Betis"
+     "Sevilla",
+     "Espanyol"
+    ],
+    [
+     "Villarreal",
+     "Barcelona"
     ],
     [
      "Rayo Vallecano",
@@ -3522,12 +3518,12 @@
      "Getafe"
     ],
     [
-     "Elche",
-     "Alavés"
-    ],
-    [
      "Real Sociedad",
      "Valencia"
+    ],
+    [
+     "Elche",
+     "Alavés"
     ],
     [
      "Real Betis",
@@ -3562,6 +3558,10 @@
      "Osasuna"
     ],
     [
+     "Sevilla",
+     "Deportivo La Coruña"
+    ],
+    [
      "Celta de Vigo",
      "Elche"
     ],
@@ -3570,60 +3570,52 @@
      "Levante"
     ],
     [
-     "Rayo Vallecano",
-     "Real Sociedad"
+     "Osasuna",
+     "Real Madrid"
     ],
     [
      "Racing de Santander",
      "Barcelona"
     ],
     [
-     "Osasuna",
-     "Real Madrid"
-    ],
-    [
-     "Sevilla",
-     "Deportivo La Coruña"
-    ],
-    [
-     "Espanyol",
-     "Málaga"
+     "Villarreal",
+     "Athletic Club"
     ],
     [
      "Valencia",
      "Getafe"
     ],
     [
+     "Espanyol",
+     "Málaga"
+    ],
+    [
      "Alavés",
      "Real Betis"
     ],
     [
-     "Villarreal",
-     "Athletic Club"
-    ],
-    [
-     "Real Betis",
-     "Athletic Club"
-    ],
-    [
-     "Elche",
-     "Osasuna"
-    ],
-    [
-     "Getafe",
-     "Real Madrid"
+     "Rayo Vallecano",
+     "Real Sociedad"
     ],
     [
      "Alavés",
      "Rayo Vallecano"
     ],
     [
+     "Getafe",
+     "Real Madrid"
+    ],
+    [
+     "Real Betis",
+     "Athletic Club"
+    ],
+    [
      "Deportivo La Coruña",
      "Celta de Vigo"
     ],
     [
-     "Atlético de Madrid",
-     "Sevilla"
+     "Elche",
+     "Osasuna"
     ],
     [
      "Real Sociedad",
@@ -3642,8 +3634,8 @@
      "Valencia"
     ],
     [
-     "Racing de Santander",
-     "Málaga"
+     "Atlético de Madrid",
+     "Sevilla"
     ],
     [
      "Espanyol",
@@ -3656,6 +3648,10 @@
     [
      "Villarreal",
      "Atlético de Madrid"
+    ],
+    [
+     "Racing de Santander",
+     "Málaga"
     ],
     [
      "Athletic Club",
@@ -3702,48 +3698,48 @@
      "Alavés"
     ],
     [
-     "Deportivo La Coruña",
-     "Racing de Santander"
-    ],
-    [
      "Real Sociedad",
      "Athletic Club"
-    ],
-    [
-     "Celta de Vigo",
-     "Sevilla"
-    ],
-    [
-     "Rayo Vallecano",
-     "Villarreal"
     ],
     [
      "Barcelona",
      "Osasuna"
     ],
     [
-     "Getafe",
-     "Elche"
+     "Celta de Vigo",
+     "Sevilla"
     ],
     [
-     "Real Madrid",
-     "Barcelona"
-    ],
-    [
-     "Real Betis",
-     "Espanyol"
+     "Deportivo La Coruña",
+     "Racing de Santander"
     ],
     [
      "Rayo Vallecano",
-     "Deportivo La Coruña"
+     "Villarreal"
     ],
     [
      "Villarreal",
      "Celta de Vigo"
     ],
     [
-     "Athletic Club",
-     "Málaga"
+     "Getafe",
+     "Elche"
+    ],
+    [
+     "Real Betis",
+     "Espanyol"
+    ],
+    [
+     "Real Madrid",
+     "Barcelona"
+    ],
+    [
+     "Rayo Vallecano",
+     "Deportivo La Coruña"
+    ],
+    [
+     "Valencia",
+     "Atlético de Madrid"
     ],
     [
      "Alavés",
@@ -3754,8 +3750,8 @@
      "Real Sociedad"
     ],
     [
-     "Valencia",
-     "Atlético de Madrid"
+     "Athletic Club",
+     "Málaga"
     ],
     [
      "Racing de Santander",
@@ -3770,12 +3766,12 @@
      "Real Betis"
     ],
     [
-     "Deportivo La Coruña",
-     "Alavés"
-    ],
-    [
      "Levante",
      "Getafe"
+    ],
+    [
+     "Deportivo La Coruña",
+     "Alavés"
     ],
     [
      "Espanyol",
@@ -3786,10 +3782,6 @@
      "Barcelona"
     ],
     [
-     "Málaga",
-     "Celta de Vigo"
-    ],
-    [
      "Sevilla",
      "Villarreal"
     ],
@@ -3798,64 +3790,64 @@
      "Rayo Vallecano"
     ],
     [
+     "Málaga",
+     "Celta de Vigo"
+    ],
+    [
      "Elche",
      "Athletic Club"
-    ],
-    [
-     "Atlético de Madrid",
-     "Athletic Club"
-    ],
-    [
-     "Alavés",
-     "Real Madrid"
-    ],
-    [
-     "Sevilla",
-     "Getafe"
-    ],
-    [
-     "Villarreal",
-     "Osasuna"
     ],
     [
      "Barcelona",
      "Málaga"
     ],
     [
-     "Deportivo La Coruña",
-     "Espanyol"
+     "Celta de Vigo",
+     "Real Sociedad"
     ],
     [
      "Valencia",
      "Elche"
     ],
     [
-     "Celta de Vigo",
-     "Real Sociedad"
-    ],
-    [
-     "Racing de Santander",
-     "Levante"
+     "Deportivo La Coruña",
+     "Espanyol"
     ],
     [
      "Rayo Vallecano",
      "Real Betis"
     ],
     [
-     "Real Madrid",
-     "Deportivo La Coruña"
+     "Villarreal",
+     "Osasuna"
     ],
     [
-     "Getafe",
-     "Barcelona"
+     "Alavés",
+     "Real Madrid"
     ],
     [
-     "Levante",
-     "Celta de Vigo"
+     "Atlético de Madrid",
+     "Athletic Club"
     ],
     [
-     "Espanyol",
-     "Alavés"
+     "Sevilla",
+     "Getafe"
+    ],
+    [
+     "Racing de Santander",
+     "Levante"
+    ],
+    [
+     "Real Sociedad",
+     "Villarreal"
+    ],
+    [
+     "Elche",
+     "Racing de Santander"
+    ],
+    [
+     "Málaga",
+     "Sevilla"
     ],
     [
      "Real Betis",
@@ -3866,16 +3858,20 @@
      "Rayo Vallecano"
     ],
     [
-     "Málaga",
-     "Sevilla"
+     "Levante",
+     "Celta de Vigo"
     ],
     [
-     "Elche",
-     "Racing de Santander"
+     "Getafe",
+     "Barcelona"
     ],
     [
-     "Real Sociedad",
-     "Villarreal"
+     "Espanyol",
+     "Alavés"
+    ],
+    [
+     "Real Madrid",
+     "Deportivo La Coruña"
     ],
     [
      "Osasuna",
@@ -3883,121 +3879,6 @@
     ]
    ],
    "proximos": [
-    {
-     "fecha": "2026-12-09",
-     "local": "Rayo Vallecano",
-     "visitante": "Athletic Club",
-     "pendiente": false,
-     "córners": [
-      5.44,
-      5.2
-     ],
-     "tarjetas": [
-      2.31,
-      2.34
-     ],
-     "lh": 1.269,
-     "la": 1.1443,
-     "p1": 0.3884,
-     "px": 0.2835,
-     "p2": 0.3281,
-     "o25": 0.4338,
-     "btts": 0.4942,
-     "marcador": "1-1",
-     "p_marcador": 0.1342
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
-     "pendiente": false,
-     "córners": [
-      7.04,
-      3.22
-     ],
-     "tarjetas": [
-      2.03,
-      2.75
-     ],
-     "lh": 2.5384,
-     "la": 0.7072,
-     "p1": 0.7683,
-     "px": 0.1518,
-     "p2": 0.0798,
-     "o25": 0.6295,
-     "btts": 0.4692,
-     "marcador": "2-0",
-     "p_marcador": 0.1255
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Espanyol",
-     "visitante": "Celta de Vigo",
-     "pendiente": false,
-     "córners": [
-      4.55,
-      3.81
-     ],
-     "tarjetas": [
-      2.42,
-      2.35
-     ],
-     "lh": 1.0991,
-     "la": 1.1118,
-     "p1": 0.3472,
-     "px": 0.2992,
-     "p2": 0.3536,
-     "o25": 0.3802,
-     "btts": 0.4518,
-     "marcador": "1-1",
-     "p_marcador": 0.1383
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Málaga",
-     "visitante": "Barcelona",
-     "pendiente": false,
-     "córners": [
-      4.76,
-      5.55
-     ],
-     "tarjetas": [
-      2.27,
-      2.11
-     ],
-     "lh": 0.8575,
-     "la": 3.6885,
-     "p1": 0.0453,
-     "px": 0.0844,
-     "p2": 0.8703,
-     "o25": 0.8313,
-     "btts": 0.5624,
-     "marcador": "0-3",
-     "p_marcador": 0.0889
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Deportivo La Coruña",
-     "visitante": "Athletic Club",
-     "pendiente": false,
-     "córners": [
-      5.18,
-      5.14
-     ],
-     "tarjetas": [
-      2.1,
-      2.38
-     ],
-     "lh": 1.1421,
-     "la": 1.3154,
-     "p1": 0.3185,
-     "px": 0.2799,
-     "p2": 0.4016,
-     "o25": 0.4453,
-     "btts": 0.5023,
-     "marcador": "1-1",
-     "p_marcador": 0.1329
-    },
     {
      "fecha": "2026-12-13",
      "local": "Levante",
@@ -4011,15 +3892,107 @@
       2.22,
       2.56
      ],
-     "lh": 1.4807,
-     "la": 1.31,
-     "p1": 0.4087,
-     "px": 0.26,
-     "p2": 0.3313,
-     "o25": 0.5283,
-     "btts": 0.568,
+     "lh": 1.4783,
+     "la": 1.3095,
+     "p1": 0.4082,
+     "px": 0.2602,
+     "p2": 0.3316,
+     "o25": 0.5276,
+     "btts": 0.5675,
      "marcador": "1-1",
-     "p_marcador": 0.1229
+     "p_marcador": 0.123
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Espanyol",
+     "visitante": "Celta de Vigo",
+     "pendiente": false,
+     "córners": [
+      4.55,
+      3.82
+     ],
+     "tarjetas": [
+      2.41,
+      2.35
+     ],
+     "lh": 1.0965,
+     "la": 1.1119,
+     "p1": 0.3465,
+     "px": 0.2993,
+     "p2": 0.3542,
+     "o25": 0.3795,
+     "btts": 0.4513,
+     "marcador": "1-1",
+     "p_marcador": 0.1383
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Málaga",
+     "visitante": "Barcelona",
+     "pendiente": false,
+     "córners": [
+      4.76,
+      5.56
+     ],
+     "tarjetas": [
+      2.27,
+      2.11
+     ],
+     "lh": 0.8559,
+     "la": 3.679,
+     "p1": 0.0455,
+     "px": 0.0848,
+     "p2": 0.8697,
+     "o25": 0.83,
+     "btts": 0.5616,
+     "marcador": "0-3",
+     "p_marcador": 0.0892
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Deportivo La Coruña",
+     "visitante": "Athletic Club",
+     "pendiente": false,
+     "córners": [
+      5.14,
+      5.17
+     ],
+     "tarjetas": [
+      2.09,
+      2.37
+     ],
+     "lh": 1.1243,
+     "la": 1.4087,
+     "p1": 0.2964,
+     "px": 0.2729,
+     "p2": 0.4307,
+     "o25": 0.4646,
+     "btts": 0.5142,
+     "marcador": "1-1",
+     "p_marcador": 0.1299
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "pendiente": false,
+     "córners": [
+      7.03,
+      3.23
+     ],
+     "tarjetas": [
+      2.03,
+      2.75
+     ],
+     "lh": 2.5291,
+     "la": 0.7077,
+     "p1": 0.7669,
+     "px": 0.1527,
+     "p2": 0.0805,
+     "o25": 0.6277,
+     "btts": 0.4691,
+     "marcador": "2-0",
+     "p_marcador": 0.1257
     },
     {
      "fecha": "2026-12-13",
@@ -4034,13 +4007,13 @@
       2.27,
       2.73
      ],
-     "lh": 1.4442,
-     "la": 1.411,
-     "p1": 0.3787,
-     "px": 0.2576,
-     "p2": 0.3637,
-     "o25": 0.5436,
-     "btts": 0.5815,
+     "lh": 1.4408,
+     "la": 1.4128,
+     "p1": 0.3775,
+     "px": 0.2577,
+     "p2": 0.3649,
+     "o25": 0.5432,
+     "btts": 0.5813,
      "marcador": "1-1",
      "p_marcador": 0.1211
     },
@@ -4050,22 +4023,22 @@
      "visitante": "Rayo Vallecano",
      "pendiente": false,
      "córners": [
-      6.09,
-      4.69
+      6.11,
+      4.66
      ],
      "tarjetas": [
-      2.24,
-      2.64
+      2.23,
+      2.63
      ],
-     "lh": 1.9188,
-     "la": 0.9862,
-     "p1": 0.5881,
-     "px": 0.2258,
-     "p2": 0.1861,
-     "o25": 0.5552,
-     "btts": 0.5383,
+     "lh": 1.996,
+     "la": 0.9825,
+     "p1": 0.6058,
+     "px": 0.2181,
+     "p2": 0.1761,
+     "o25": 0.572,
+     "btts": 0.5438,
      "marcador": "1-1",
-     "p_marcador": 0.107
+     "p_marcador": 0.103
     },
     {
      "fecha": "2026-12-13",
@@ -4073,20 +4046,20 @@
      "visitante": "Racing de Santander",
      "pendiente": false,
      "córners": [
-      7.21,
+      7.2,
       4.5
      ],
      "tarjetas": [
-      2.15,
+      2.14,
       2.53
      ],
-     "lh": 2.815,
-     "la": 1.2631,
-     "p1": 0.6946,
-     "px": 0.1613,
-     "p2": 0.1441,
-     "o25": 0.7731,
-     "btts": 0.6762,
+     "lh": 2.8119,
+     "la": 1.2641,
+     "p1": 0.6939,
+     "px": 0.1615,
+     "p2": 0.1446,
+     "o25": 0.7728,
+     "btts": 0.6763,
      "marcador": "2-1",
      "p_marcador": 0.0848
     },
@@ -4096,20 +4069,20 @@
      "visitante": "Getafe",
      "pendiente": false,
      "córners": [
-      6.05,
-      3.78
+      6.04,
+      3.79
      ],
      "tarjetas": [
-      2.33,
+      2.32,
       2.97
      ],
-     "lh": 1.3843,
-     "la": 0.8528,
-     "p1": 0.4894,
-     "px": 0.2835,
-     "p2": 0.2271,
-     "o25": 0.3872,
-     "btts": 0.4342,
+     "lh": 1.3801,
+     "la": 0.8538,
+     "p1": 0.488,
+     "px": 0.2839,
+     "p2": 0.2281,
+     "o25": 0.3864,
+     "btts": 0.4339,
      "marcador": "1-0",
      "p_marcador": 0.1437
     },
@@ -4120,21 +4093,44 @@
      "pendiente": false,
      "córners": [
       6.4,
-      3.56
+      3.57
      ],
      "tarjetas": [
       2.23,
       2.15
      ],
-     "lh": 2.0618,
-     "la": 0.8621,
-     "p1": 0.6486,
-     "px": 0.2073,
-     "p2": 0.1441,
-     "o25": 0.5595,
-     "btts": 0.5073,
+     "lh": 2.058,
+     "la": 0.8615,
+     "p1": 0.648,
+     "px": 0.2076,
+     "p2": 0.1444,
+     "o25": 0.5585,
+     "btts": 0.5068,
      "marcador": "2-0",
-     "p_marcador": 0.1142
+     "p_marcador": 0.1143
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Sevilla",
+     "visitante": "Racing de Santander",
+     "pendiente": false,
+     "córners": [
+      6.7,
+      3.83
+     ],
+     "tarjetas": [
+      2.66,
+      2.44
+     ],
+     "lh": 2.2703,
+     "la": 1.3081,
+     "p1": 0.588,
+     "px": 0.2024,
+     "p2": 0.2096,
+     "o25": 0.6934,
+     "btts": 0.657,
+     "marcador": "2-1",
+     "p_marcador": 0.0941
     },
     {
      "fecha": "2026-12-20",
@@ -4149,38 +4145,15 @@
       2.4,
       2.3
      ],
-     "lh": 0.905,
-     "la": 1.9355,
-     "p1": 0.1665,
-     "px": 0.2219,
-     "p2": 0.6116,
-     "o25": 0.5401,
-     "btts": 0.5128,
+     "lh": 0.9033,
+     "la": 1.9386,
+     "p1": 0.1658,
+     "px": 0.2215,
+     "p2": 0.6127,
+     "o25": 0.5405,
+     "btts": 0.5125,
      "marcador": "0-1",
      "p_marcador": 0.1097
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Valencia",
-     "visitante": "Espanyol",
-     "pendiente": false,
-     "córners": [
-      5.74,
-      3.93
-     ],
-     "tarjetas": [
-      2.27,
-      2.68
-     ],
-     "lh": 1.1817,
-     "la": 1.0129,
-     "p1": 0.3929,
-     "px": 0.2991,
-     "p2": 0.308,
-     "o25": 0.3758,
-     "btts": 0.4458,
-     "marcador": "1-1",
-     "p_marcador": 0.1377
     },
     {
      "fecha": "2026-12-20",
@@ -4195,61 +4168,15 @@
       1.91,
       2.35
      ],
-     "lh": 1.1812,
-     "la": 1.412,
-     "p1": 0.3108,
+     "lh": 1.1791,
+     "la": 1.4127,
+     "p1": 0.3101,
      "px": 0.2704,
-     "p2": 0.4188,
-     "o25": 0.4798,
-     "btts": 0.5283,
+     "p2": 0.4195,
+     "o25": 0.4795,
+     "btts": 0.5279,
      "marcador": "1-1",
      "p_marcador": 0.1288
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Sevilla",
-     "visitante": "Racing de Santander",
-     "pendiente": false,
-     "córners": [
-      6.71,
-      3.83
-     ],
-     "tarjetas": [
-      2.66,
-      2.44
-     ],
-     "lh": 2.2718,
-     "la": 1.3077,
-     "p1": 0.5884,
-     "px": 0.2023,
-     "p2": 0.2093,
-     "o25": 0.6936,
-     "btts": 0.657,
-     "marcador": "2-1",
-     "p_marcador": 0.0941
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Rayo Vallecano",
-     "visitante": "Málaga",
-     "pendiente": false,
-     "córners": [
-      6.14,
-      4.65
-     ],
-     "tarjetas": [
-      2.44,
-      2.37
-     ],
-     "lh": 2.1564,
-     "la": 0.7534,
-     "p1": 0.6936,
-     "px": 0.1919,
-     "p2": 0.1145,
-     "o25": 0.5563,
-     "btts": 0.4709,
-     "marcador": "2-0",
-     "p_marcador": 0.1267
     },
     {
      "fecha": "2026-12-20",
@@ -4258,21 +4185,44 @@
      "pendiente": false,
      "córners": [
       6.94,
-      4.24
+      4.25
      ],
      "tarjetas": [
       1.98,
       2.51
      ],
-     "lh": 3.592,
-     "la": 1.0136,
-     "p1": 0.8382,
-     "px": 0.099,
-     "p2": 0.0628,
-     "o25": 0.8377,
-     "btts": 0.6207,
+     "lh": 3.5832,
+     "la": 1.0132,
+     "p1": 0.8374,
+     "px": 0.0994,
+     "p2": 0.0632,
+     "o25": 0.8368,
+     "btts": 0.6204,
      "marcador": "3-1",
-     "p_marcador": 0.0784
+     "p_marcador": 0.0785
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Rayo Vallecano",
+     "visitante": "Málaga",
+     "pendiente": false,
+     "córners": [
+      6.1,
+      4.67
+     ],
+     "tarjetas": [
+      2.43,
+      2.36
+     ],
+     "lh": 2.1015,
+     "la": 0.7878,
+     "p1": 0.6747,
+     "px": 0.1996,
+     "p2": 0.1258,
+     "o25": 0.5515,
+     "btts": 0.4815,
+     "marcador": "2-0",
+     "p_marcador": 0.1228
     },
     {
      "fecha": "2026-12-20",
@@ -4280,45 +4230,22 @@
      "visitante": "Real Betis",
      "pendiente": false,
      "córners": [
-      6.37,
-      3.93
+      6.39,
+      3.9
      ],
      "tarjetas": [
       2.24,
-      2.13
+      2.11
      ],
-     "lh": 1.4958,
-     "la": 1.308,
-     "p1": 0.413,
-     "px": 0.2591,
-     "p2": 0.3279,
-     "o25": 0.5315,
-     "btts": 0.57,
+     "lh": 1.5173,
+     "la": 1.2901,
+     "p1": 0.4222,
+     "px": 0.2583,
+     "p2": 0.3195,
+     "o25": 0.5323,
+     "btts": 0.5696,
      "marcador": "1-1",
-     "p_marcador": 0.1224
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Osasuna",
-     "visitante": "Villarreal",
-     "pendiente": false,
-     "córners": [
-      4.81,
-      4.5
-     ],
-     "tarjetas": [
-      2.36,
-      2.35
-     ],
-     "lh": 1.2709,
-     "la": 1.4568,
-     "p1": 0.3258,
-     "px": 0.2633,
-     "p2": 0.411,
-     "o25": 0.5131,
-     "btts": 0.5558,
-     "marcador": "1-1",
-     "p_marcador": 0.125
+     "p_marcador": 0.122
     },
     {
      "fecha": "2026-12-20",
@@ -4333,15 +4260,38 @@
       2.67,
       2.38
      ],
-     "lh": 1.0961,
+     "lh": 1.0922,
      "la": 0.8929,
-     "p1": 0.3952,
-     "px": 0.316,
-     "p2": 0.2888,
-     "o25": 0.3203,
-     "btts": 0.3976,
+     "p1": 0.394,
+     "px": 0.3165,
+     "p2": 0.2895,
+     "o25": 0.3193,
+     "btts": 0.3968,
      "marcador": "1-0",
-     "p_marcador": 0.1456
+     "p_marcador": 0.1457
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Osasuna",
+     "visitante": "Villarreal",
+     "pendiente": false,
+     "córners": [
+      4.81,
+      4.51
+     ],
+     "tarjetas": [
+      2.36,
+      2.35
+     ],
+     "lh": 1.2685,
+     "la": 1.456,
+     "p1": 0.3253,
+     "px": 0.2634,
+     "p2": 0.4113,
+     "o25": 0.5123,
+     "btts": 0.5551,
+     "marcador": "1-1",
+     "p_marcador": 0.1251
     },
     {
      "fecha": "2026-12-20",
@@ -4349,22 +4299,45 @@
      "visitante": "Elche",
      "pendiente": false,
      "córners": [
-      5.04,
-      4.05
+      5.03,
+      4.06
      ],
      "tarjetas": [
       2.36,
       2.56
      ],
-     "lh": 1.5721,
-     "la": 1.0718,
-     "p1": 0.4853,
-     "px": 0.2596,
-     "p2": 0.255,
-     "o25": 0.4925,
-     "btts": 0.525,
+     "lh": 1.57,
+     "la": 1.0719,
+     "p1": 0.4848,
+     "px": 0.2598,
+     "p2": 0.2554,
+     "o25": 0.492,
+     "btts": 0.5247,
      "marcador": "1-1",
-     "p_marcador": 0.1237
+     "p_marcador": 0.1238
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Valencia",
+     "visitante": "Espanyol",
+     "pendiente": false,
+     "córners": [
+      5.74,
+      3.94
+     ],
+     "tarjetas": [
+      2.27,
+      2.68
+     ],
+     "lh": 1.1795,
+     "la": 1.0124,
+     "p1": 0.3924,
+     "px": 0.2993,
+     "p2": 0.3083,
+     "o25": 0.3751,
+     "btts": 0.4453,
+     "marcador": "1-1",
+     "p_marcador": 0.1377
     },
     {
      "fecha": "2027-01-03",
@@ -4373,18 +4346,18 @@
      "pendiente": false,
      "córners": [
       4.96,
-      4.03
+      4.04
      ],
      "tarjetas": [
-      2.25,
+      2.24,
       2.79
      ],
-     "lh": 2.1242,
-     "la": 1.167,
-     "p1": 0.5897,
-     "px": 0.2111,
-     "p2": 0.1992,
-     "o25": 0.6388,
+     "lh": 2.1205,
+     "la": 1.1683,
+     "p1": 0.5887,
+     "px": 0.2114,
+     "p2": 0.1999,
+     "o25": 0.6383,
      "btts": 0.6094,
      "marcador": "2-1",
      "p_marcador": 0.098
@@ -4395,22 +4368,22 @@
      "visitante": "Alavés",
      "pendiente": false,
      "córners": [
-      5.62,
-      4.41
+      5.61,
+      4.42
      ],
      "tarjetas": [
       2.16,
       2.67
      ],
-     "lh": 1.7143,
-     "la": 1.1112,
-     "p1": 0.5111,
-     "px": 0.2462,
-     "p2": 0.2427,
-     "o25": 0.5366,
-     "btts": 0.5537,
+     "lh": 1.7092,
+     "la": 1.1118,
+     "p1": 0.5098,
+     "px": 0.2466,
+     "p2": 0.2436,
+     "o25": 0.5355,
+     "btts": 0.5533,
      "marcador": "1-1",
-     "p_marcador": 0.1166
+     "p_marcador": 0.1168
     },
     {
      "fecha": "2027-01-03",
@@ -4418,22 +4391,22 @@
      "visitante": "Atlético de Madrid",
      "pendiente": false,
      "córners": [
-      5.16,
-      5.33
+      5.12,
+      5.36
      ],
      "tarjetas": [
-      2.22,
-      2.33
+      2.21,
+      2.32
      ],
-     "lh": 1.1768,
-     "la": 1.4119,
-     "p1": 0.3097,
-     "px": 0.2705,
-     "p2": 0.4198,
-     "o25": 0.4787,
-     "btts": 0.5273,
+     "lh": 1.1499,
+     "la": 1.4724,
+     "p1": 0.2918,
+     "px": 0.2666,
+     "p2": 0.4417,
+     "o25": 0.4872,
+     "btts": 0.5306,
      "marcador": "1-1",
-     "p_marcador": 0.1289
+     "p_marcador": 0.127
     },
     {
      "fecha": "2027-01-03",
@@ -4441,20 +4414,20 @@
      "visitante": "Deportivo La Coruña",
      "pendiente": false,
      "córners": [
-      4.82,
-      4.1
+      4.81,
+      4.11
      ],
      "tarjetas": [
       2.11,
       2.4
      ],
-     "lh": 1.5431,
-     "la": 0.9648,
-     "p1": 0.5037,
-     "px": 0.2639,
-     "p2": 0.2324,
-     "o25": 0.4582,
-     "btts": 0.4906,
+     "lh": 1.5421,
+     "la": 0.9667,
+     "p1": 0.503,
+     "px": 0.264,
+     "p2": 0.233,
+     "o25": 0.4585,
+     "btts": 0.491,
      "marcador": "1-1",
      "p_marcador": 0.1252
     },
@@ -4464,22 +4437,22 @@
      "visitante": "Barcelona",
      "pendiente": false,
      "córners": [
-      4.3,
+      4.29,
       5.88
      ],
      "tarjetas": [
       2.48,
       2.19
      ],
-     "lh": 0.9135,
-     "la": 2.3953,
-     "p1": 0.123,
-     "px": 0.1778,
-     "p2": 0.6992,
-     "o25": 0.6423,
-     "btts": 0.5469,
+     "lh": 0.9109,
+     "la": 2.3963,
+     "p1": 0.1225,
+     "px": 0.1775,
+     "p2": 0.7,
+     "o25": 0.642,
+     "btts": 0.546,
      "marcador": "0-2",
-     "p_marcador": 0.1049
+     "p_marcador": 0.1051
     },
     {
      "fecha": "2027-01-03",
@@ -4487,22 +4460,22 @@
      "visitante": "Elche",
      "pendiente": false,
      "córners": [
-      5.08,
+      5.07,
       4.1
      ],
      "tarjetas": [
       2.17,
       2.47
      ],
-     "lh": 1.2126,
-     "la": 1.662,
-     "p1": 0.2753,
-     "px": 0.2495,
-     "p2": 0.4752,
-     "o25": 0.5481,
-     "btts": 0.573,
+     "lh": 1.2122,
+     "la": 1.6572,
+     "p1": 0.276,
+     "px": 0.2499,
+     "p2": 0.4741,
+     "o25": 0.5469,
+     "btts": 0.5722,
      "marcador": "1-1",
-     "p_marcador": 0.1175
+     "p_marcador": 0.1177
     },
     {
      "fecha": "2027-01-03",
@@ -4510,22 +4483,22 @@
      "visitante": "Athletic Club",
      "pendiente": false,
      "córners": [
-      5.04,
-      6.24
+      5.0,
+      6.27
      ],
      "tarjetas": [
-      2.16,
+      2.14,
       2.43
      ],
-     "lh": 1.5516,
-     "la": 1.9538,
-     "p1": 0.3059,
-     "px": 0.2243,
-     "p2": 0.4698,
-     "o25": 0.6802,
-     "btts": 0.6794,
-     "marcador": "1-1",
-     "p_marcador": 0.094
+     "lh": 1.5262,
+     "la": 2.0944,
+     "p1": 0.2785,
+     "px": 0.2161,
+     "p2": 0.5054,
+     "o25": 0.7009,
+     "btts": 0.689,
+     "marcador": "1-2",
+     "p_marcador": 0.0896
     },
     {
      "fecha": "2027-01-03",
@@ -4540,15 +4513,15 @@
       2.19,
       2.33
      ],
-     "lh": 1.489,
-     "la": 1.235,
-     "p1": 0.427,
-     "px": 0.2623,
-     "p2": 0.3107,
-     "o25": 0.5122,
-     "btts": 0.5531,
+     "lh": 1.4857,
+     "la": 1.2337,
+     "p1": 0.4264,
+     "px": 0.2626,
+     "p2": 0.311,
+     "o25": 0.5111,
+     "btts": 0.5523,
      "marcador": "1-1",
-     "p_marcador": 0.1246
+     "p_marcador": 0.1247
     },
     {
      "fecha": "2027-01-03",
@@ -4556,71 +4529,94 @@
      "visitante": "Osasuna",
      "pendiente": false,
      "córners": [
-      6.42,
+      6.41,
       3.76
      ],
      "tarjetas": [
-      2.18,
+      2.17,
       2.58
      ],
-     "lh": 1.648,
-     "la": 1.1719,
-     "p1": 0.481,
-     "px": 0.2513,
-     "p2": 0.2677,
-     "o25": 0.5353,
-     "btts": 0.5612,
+     "lh": 1.6415,
+     "la": 1.1729,
+     "p1": 0.4792,
+     "px": 0.2518,
+     "p2": 0.269,
+     "o25": 0.534,
+     "btts": 0.5605,
      "marcador": "1-1",
-     "p_marcador": 0.1189
+     "p_marcador": 0.1192
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Real Madrid",
+     "visitante": "Getafe",
+     "pendiente": false,
+     "córners": [
+      6.63,
+      3.25
+     ],
+     "tarjetas": [
+      2.17,
+      3.16
+     ],
+     "lh": 2.1263,
+     "la": 0.5152,
+     "p1": 0.7473,
+     "px": 0.1786,
+     "p2": 0.0741,
+     "o25": 0.4919,
+     "btts": 0.3571,
+     "marcador": "2-0",
+     "p_marcador": 0.1611
     }
    ],
    "validacion": {
-    "partidos": 375,
+    "partidos": 376,
     "desde": "2025-12-07",
     "hasta": "2026-12-07",
     "mercados": {
      "1X2": {
-      "modelo": 0.5808842310823574,
-      "base": 0.6411112854679115,
-      "logloss_modelo": 0.9795202239598839,
-      "logloss_base": 1.061579525112501,
-      "mejora": 0.09394165373582175,
-      "mercado": 0.5652201320287646
+      "modelo": 0.5812286183453858,
+      "base": 0.6414603615336378,
+      "logloss_modelo": 0.9799751149531406,
+      "logloss_base": 1.062010091524198,
+      "mejora": 0.09389784123877398,
+      "mercado": 0.5652180737108657
      },
      "Más de 2.5": {
-      "modelo": 0.24202761874446588,
-      "base": 0.2495219285501577,
-      "mejora": 0.030034674103544212
+      "modelo": 0.24229980947720545,
+      "base": 0.24944010051622645,
+      "mejora": 0.028625273258966244
      },
      "Ambos anotan": {
-      "modelo": 0.24665442268007895,
-      "base": 0.24417242690839017,
-      "mejora": -0.01016493059070922
+      "modelo": 0.2465979285606926,
+      "base": 0.24440910792906734,
+      "mejora": -0.008955560822473618
      },
      "Córners más de 9.5": {
-      "partidos": 381,
+      "partidos": 382,
       "linea": 9.5,
-      "modelo": 0.23480412585413082,
-      "base": 0.25083018854109734,
-      "prob_media": 0.4963441813868771,
-      "frecuencia_real": 0.5118110236220472,
-      "mejora": 0.06389208085429765
+      "modelo": 0.23463718184103996,
+      "base": 0.25084286018854723,
+      "prob_media": 0.49655663365326236,
+      "frecuencia_real": 0.5130890052356021,
+      "mejora": 0.06460490179120981
      },
      "Tarjetas más de 4.5": {
-      "partidos": 381,
+      "partidos": 382,
       "linea": 4.5,
-      "modelo": 0.24780328861740808,
-      "base": 0.2509812452655603,
-      "prob_media": 0.4997794224522674,
-      "frecuencia_real": 0.4881889763779528,
-      "mejora": 0.012662127980079485
+      "modelo": 0.2477486951266665,
+      "base": 0.25096608750948407,
+      "prob_media": 0.4995921889496216,
+      "frecuencia_real": 0.4869109947643979,
+      "mejora": 0.012820028453828347
      }
     },
-    "acierto_1x2": 0.5253333333333333,
+    "acierto_1x2": 0.5186170212765957,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
-     "apuestas": 245,
-     "roi": -0.10085714285714284,
+     "apuestas": 249,
+     "roi": -0.09811244979919678,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
