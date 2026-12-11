@@ -111,7 +111,7 @@
   "desde": "2025-12-06",
   "hasta": "2026-12-07"
  },
- "generado": "2026-12-10T10:31:52+00:00",
+ "generado": "2026-12-11T23:45:09+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -241,22 +241,1001 @@
     }
    },
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Manchester City",
+      "visitante": "Chelsea",
+      "inicio": "2026-12-12T17:30:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6358,
+      "cuota": 1.41,
+      "ve": -0.1035,
+      "prob_mercado": 0.6619
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Fulham",
+      "visitante": "Brentford",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Fulham o empate",
+      "prob": 0.6495,
+      "cuota": 1.61,
+      "ve": 0.0483,
+      "prob_mercado": 0.5823
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Coventry",
+      "visitante": "Aston Villa",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6184,
+      "cuota": 1.61,
+      "ve": -0.0044,
+      "prob_mercado": 0.5807
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Crystal Palace",
+      "visitante": "Manchester United",
+      "inicio": "2026-12-13T19:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5769,
+      "cuota": 1.51,
+      "ve": -0.1289,
+      "prob_mercado": 0.6206
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Sunderland",
+      "visitante": "Nottingham Forest",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5876,
+      "cuota": 1.56,
+      "ve": -0.0833,
+      "prob_mercado": 0.5979
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Hull",
+      "visitante": "Tottenham",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Hull o empate",
+      "prob": 0.7215,
+      "cuota": 2.03,
+      "ve": 0.4643,
+      "prob_mercado": 0.4616
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Arsenal",
+      "visitante": "Bournemouth",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Arsenal",
+      "prob": 0.553,
+      "cuota": 1.58,
+      "ve": -0.1263,
+      "prob_mercado": 0.594
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Ipswich",
+      "visitante": "Newcastle",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5588,
+      "cuota": 1.66,
+      "ve": -0.0724,
+      "prob_mercado": 0.5632
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Brighton",
+      "visitante": "Everton",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Brighton",
+      "prob": 0.5453,
+      "cuota": 1.69,
+      "ve": -0.0784,
+      "prob_mercado": 0.556
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2026-12-14",
+      "local": "Hull",
+      "visitante": "Tottenham",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Hull",
+      "prob": 0.4248,
+      "cuota": 4.51,
+      "ve": 0.9158,
+      "prob_mercado": 0.2077
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Fulham",
+      "visitante": "Brentford",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Fulham",
+      "prob": 0.3652,
+      "cuota": 3.01,
+      "ve": 0.0993,
+      "prob_mercado": 0.3122
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Brighton",
+      "visitante": "Everton",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5116,
+      "cuota": 2.11,
+      "ve": 0.0795,
+      "prob_mercado": 0.4433
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Coventry",
+      "visitante": "Aston Villa",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Coventry",
+      "prob": 0.2953,
+      "cuota": 3.63,
+      "ve": 0.0719,
+      "prob_mercado": 0.2583
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Crystal Palace",
+      "visitante": "Manchester United",
+      "inicio": "2026-12-13T19:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Crystal Palace",
+      "prob": 0.3432,
+      "cuota": 3.08,
+      "ve": 0.0571,
+      "prob_mercado": 0.3046
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Sunderland",
+      "visitante": "Nottingham Forest",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Sunderland",
+      "prob": 0.2865,
+      "cuota": 3.68,
+      "ve": 0.0543,
+      "prob_mercado": 0.2552
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Ipswich",
+      "visitante": "Newcastle",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Ipswich",
+        "prob": 0.2568,
+        "cuota": 3.51,
+        "ve": -0.0986,
+        "prob_mercado": 0.2675
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2581,
+        "cuota": 3.57,
+        "ve": -0.0786,
+        "prob_mercado": 0.263
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Newcastle",
+        "prob": 0.485,
+        "cuota": 2.0,
+        "ve": -0.03,
+        "prob_mercado": 0.4695
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Ipswich o empate",
+        "prob": 0.5149,
+        "cuota": 1.77,
+        "ve": -0.0887,
+        "prob_mercado": 0.5305
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Newcastle o empate",
+        "prob": 0.7431,
+        "cuota": 1.28,
+        "ve": -0.0474,
+        "prob_mercado": 0.7325
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7418,
+        "cuota": 1.27,
+        "ve": -0.0549,
+        "prob_mercado": 0.737
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5588,
+        "cuota": 1.66,
+        "ve": -0.0724,
+        "prob_mercado": 0.5632
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4412,
+        "cuota": 2.14,
+        "ve": -0.0558,
+        "prob_mercado": 0.4368
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Manchester City",
+      "visitante": "Chelsea",
+      "inicio": "2026-12-12T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Manchester City",
+        "prob": 0.5858,
+        "cuota": 1.59,
+        "ve": -0.0686,
+        "prob_mercado": 0.5909
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2221,
+        "cuota": 4.43,
+        "ve": -0.0161,
+        "prob_mercado": 0.2121
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Chelsea",
+        "prob": 0.1921,
+        "cuota": 4.77,
+        "ve": -0.0837,
+        "prob_mercado": 0.197
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Manchester City o empate",
+        "prob": 0.8079,
+        "cuota": 1.17,
+        "ve": -0.0547,
+        "prob_mercado": 0.803
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Chelsea o empate",
+        "prob": 0.4142,
+        "cuota": 2.3,
+        "ve": -0.0486,
+        "prob_mercado": 0.4091
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7779,
+        "cuota": 1.19,
+        "ve": -0.0724,
+        "prob_mercado": 0.7879
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6358,
+        "cuota": 1.41,
+        "ve": -0.1035,
+        "prob_mercado": 0.6619
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3642,
+        "cuota": 2.76,
+        "ve": 0.0052,
+        "prob_mercado": 0.3381
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Liverpool",
+      "visitante": "Leeds",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Liverpool",
+        "prob": 0.4916,
+        "cuota": 1.83,
+        "ve": -0.1004,
+        "prob_mercado": 0.5114
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2681,
+        "cuota": 3.71,
+        "ve": -0.0053,
+        "prob_mercado": 0.2523
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Leeds",
+        "prob": 0.2402,
+        "cuota": 3.96,
+        "ve": -0.0488,
+        "prob_mercado": 0.2363
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Liverpool o empate",
+        "prob": 0.7597,
+        "cuota": 1.23,
+        "ve": -0.069,
+        "prob_mercado": 0.7637
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Leeds o empate",
+        "prob": 0.5083,
+        "cuota": 1.92,
+        "ve": -0.0264,
+        "prob_mercado": 0.4886
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7318,
+        "cuota": 1.25,
+        "ve": -0.0841,
+        "prob_mercado": 0.7477
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5074,
+        "cuota": 1.71,
+        "ve": -0.1323,
+        "prob_mercado": 0.5464
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4926,
+        "cuota": 2.06,
+        "ve": 0.0148,
+        "prob_mercado": 0.4536
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Fulham",
+      "visitante": "Brentford",
+      "inicio": "2026-12-12T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Fulham",
+        "prob": 0.3652,
+        "cuota": 3.01,
+        "ve": 0.0993,
+        "prob_mercado": 0.3122
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2843,
+        "cuota": 3.48,
+        "ve": -0.0106,
+        "prob_mercado": 0.2701
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Brentford",
+        "prob": 0.3505,
+        "cuota": 2.25,
+        "ve": -0.2114,
+        "prob_mercado": 0.4177
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Fulham o empate",
+        "prob": 0.6495,
+        "cuota": 1.61,
+        "ve": 0.0483,
+        "prob_mercado": 0.5823
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Brentford o empate",
+        "prob": 0.6348,
+        "cuota": 1.37,
+        "ve": -0.1326,
+        "prob_mercado": 0.6878
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7157,
+        "cuota": 1.29,
+        "ve": -0.0785,
+        "prob_mercado": 0.7299
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4914,
+        "cuota": 1.71,
+        "ve": -0.1597,
+        "prob_mercado": 0.5464
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5086,
+        "cuota": 2.06,
+        "ve": 0.0477,
+        "prob_mercado": 0.4536
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Brighton",
+      "visitante": "Everton",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Brighton",
+        "prob": 0.5453,
+        "cuota": 1.69,
+        "ve": -0.0784,
+        "prob_mercado": 0.556
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2607,
+        "cuota": 3.92,
+        "ve": 0.0219,
+        "prob_mercado": 0.2397
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Everton",
+        "prob": 0.1941,
+        "cuota": 4.6,
+        "ve": -0.1071,
+        "prob_mercado": 0.2043
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Brighton o empate",
+        "prob": 0.806,
+        "cuota": 1.18,
+        "ve": -0.0482,
+        "prob_mercado": 0.7957
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Everton o empate",
+        "prob": 0.4548,
+        "cuota": 2.12,
+        "ve": -0.0374,
+        "prob_mercado": 0.444
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7394,
+        "cuota": 1.24,
+        "ve": -0.0862,
+        "prob_mercado": 0.7603
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4884,
+        "cuota": 1.68,
+        "ve": -0.1795,
+        "prob_mercado": 0.5567
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5116,
+        "cuota": 2.11,
+        "ve": 0.0795,
+        "prob_mercado": 0.4433
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Arsenal",
+      "visitante": "Bournemouth",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Arsenal",
+        "prob": 0.553,
+        "cuota": 1.58,
+        "ve": -0.1263,
+        "prob_mercado": 0.594
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2574,
+        "cuota": 4.03,
+        "ve": 0.0373,
+        "prob_mercado": 0.2329
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Bournemouth",
+        "prob": 0.1897,
+        "cuota": 5.42,
+        "ve": 0.0282,
+        "prob_mercado": 0.1732
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Arsenal o empate",
+        "prob": 0.8104,
+        "cuota": 1.14,
+        "ve": -0.0802,
+        "prob_mercado": 0.8268
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Bournemouth o empate",
+        "prob": 0.4471,
+        "cuota": 2.31,
+        "ve": 0.0334,
+        "prob_mercado": 0.406
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7427,
+        "cuota": 1.22,
+        "ve": -0.0914,
+        "prob_mercado": 0.7671
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.495,
+        "cuota": 1.75,
+        "ve": -0.1338,
+        "prob_mercado": 0.5346
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.505,
+        "cuota": 2.01,
+        "ve": 0.0151,
+        "prob_mercado": 0.4654
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Sunderland",
+      "visitante": "Nottingham Forest",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Sunderland",
+        "prob": 0.2865,
+        "cuota": 3.68,
+        "ve": 0.0543,
+        "prob_mercado": 0.2552
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.3023,
+        "cuota": 3.11,
+        "ve": -0.0598,
+        "prob_mercado": 0.3019
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Nottingham Forest",
+        "prob": 0.4112,
+        "cuota": 2.12,
+        "ve": -0.1283,
+        "prob_mercado": 0.4429
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Sunderland o empate",
+        "prob": 0.5888,
+        "cuota": 1.69,
+        "ve": -0.0076,
+        "prob_mercado": 0.5571
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Nottingham Forest o empate",
+        "prob": 0.7135,
+        "cuota": 1.26,
+        "ve": -0.1005,
+        "prob_mercado": 0.7448
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.6977,
+        "cuota": 1.35,
+        "ve": -0.0615,
+        "prob_mercado": 0.6981
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4124,
+        "cuota": 2.32,
+        "ve": -0.0432,
+        "prob_mercado": 0.4021
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5876,
+        "cuota": 1.56,
+        "ve": -0.0833,
+        "prob_mercado": 0.5979
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Coventry",
+      "visitante": "Aston Villa",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Coventry",
+        "prob": 0.2953,
+        "cuota": 3.63,
+        "ve": 0.0719,
+        "prob_mercado": 0.2583
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2492,
+        "cuota": 3.56,
+        "ve": -0.1128,
+        "prob_mercado": 0.2634
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Aston Villa",
+        "prob": 0.4555,
+        "cuota": 1.96,
+        "ve": -0.1072,
+        "prob_mercado": 0.4784
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Coventry o empate",
+        "prob": 0.5445,
+        "cuota": 1.8,
+        "ve": -0.0214,
+        "prob_mercado": 0.5216
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Aston Villa o empate",
+        "prob": 0.7047,
+        "cuota": 1.26,
+        "ve": -0.1092,
+        "prob_mercado": 0.7417
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7508,
+        "cuota": 1.27,
+        "ve": -0.0444,
+        "prob_mercado": 0.7366
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6184,
+        "cuota": 1.61,
+        "ve": -0.0044,
+        "prob_mercado": 0.5807
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3816,
+        "cuota": 2.23,
+        "ve": -0.149,
+        "prob_mercado": 0.4193
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Crystal Palace",
+      "visitante": "Manchester United",
+      "inicio": "2026-12-13T19:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Crystal Palace",
+        "prob": 0.3432,
+        "cuota": 3.08,
+        "ve": 0.0571,
+        "prob_mercado": 0.3046
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.263,
+        "cuota": 3.74,
+        "ve": -0.0164,
+        "prob_mercado": 0.2508
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Manchester United",
+        "prob": 0.3938,
+        "cuota": 2.11,
+        "ve": -0.1691,
+        "prob_mercado": 0.4446
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Crystal Palace o empate",
+        "prob": 0.6062,
+        "cuota": 1.69,
+        "ve": 0.0239,
+        "prob_mercado": 0.5554
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Manchester United o empate",
+        "prob": 0.6568,
+        "cuota": 1.35,
+        "ve": -0.114,
+        "prob_mercado": 0.6954
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.737,
+        "cuota": 1.25,
+        "ve": -0.0771,
+        "prob_mercado": 0.7492
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5769,
+        "cuota": 1.51,
+        "ve": -0.1289,
+        "prob_mercado": 0.6206
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4231,
+        "cuota": 2.47,
+        "ve": 0.0451,
+        "prob_mercado": 0.3794
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Hull",
+      "visitante": "Tottenham",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Hull",
+        "prob": 0.4248,
+        "cuota": 4.51,
+        "ve": 0.9158,
+        "prob_mercado": 0.2077
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2967,
+        "cuota": 3.69,
+        "ve": 0.0948,
+        "prob_mercado": 0.2539
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Tottenham",
+        "prob": 0.2785,
+        "cuota": 1.74,
+        "ve": -0.5154,
+        "prob_mercado": 0.5384
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Hull o empate",
+        "prob": 0.7215,
+        "cuota": 2.03,
+        "ve": 0.4643,
+        "prob_mercado": 0.4616
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Tottenham o empate",
+        "prob": 0.5752,
+        "cuota": 1.18,
+        "ve": -0.3199,
+        "prob_mercado": 0.7923
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7033,
+        "cuota": 1.26,
+        "ve": -0.1169,
+        "prob_mercado": 0.7461
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4284,
+        "cuota": 1.87,
+        "ve": -0.1989,
+        "prob_mercado": 0.4987
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5716,
+        "cuota": 1.86,
+        "ve": 0.0632,
+        "prob_mercado": 0.5013
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.413,
+      "cuota": 2.27,
+      "ve": -0.0626,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Manchester City",
+        "visitante": "Chelsea",
+        "inicio": "2026-12-12T17:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6358,
+        "cuota": 1.41,
+        "ve": -0.1035,
+        "prob_mercado": 0.6619
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Fulham",
+        "visitante": "Brentford",
+        "inicio": "2026-12-12T15:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Fulham o empate",
+        "prob": 0.6495,
+        "cuota": 1.61,
+        "ve": 0.0483,
+        "prob_mercado": 0.5823
+       }
+      ]
+     },
+     {
+      "prob": 0.2554,
+      "cuota": 3.65,
+      "ve": -0.0667,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Manchester City",
+        "visitante": "Chelsea",
+        "inicio": "2026-12-12T17:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6358,
+        "cuota": 1.41,
+        "ve": -0.1035,
+        "prob_mercado": 0.6619
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Fulham",
+        "visitante": "Brentford",
+        "inicio": "2026-12-12T15:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Fulham o empate",
+        "prob": 0.6495,
+        "cuota": 1.61,
+        "ve": 0.0483,
+        "prob_mercado": 0.5823
+       },
+       {
+        "fecha": "2026-12-13",
+        "local": "Coventry",
+        "visitante": "Aston Villa",
+        "inicio": "2026-12-13T16:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6184,
+        "cuota": 1.61,
+        "ve": -0.0044,
+        "prob_mercado": 0.5807
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 296,
       "aciertos": 0.597972972972973,
       "cuota_media": 1.5756756756756756,
-      "roi": -0.06594594594594594,
-      "roi_min": -0.13987994805123433,
-      "roi_max": 0.007988056159342463
+      "roi": -0.06594594594594595,
+      "roi_min": -0.13987994805123435,
+      "roi_max": 0.00798805615934245
      },
      "valor": {
       "apuestas": 287,
       "aciertos": 0.29965156794425085,
-      "cuota_media": 3.5575958188153307,
+      "cuota_media": 3.557595818815331,
       "roi": -0.11362369337979093,
       "roi_min": -0.2611647174789176,
       "roi_max": 0.03391733071933574
@@ -737,36 +1716,12 @@
    },
    "restantes": [
     [
-     "Hull",
-     "Tottenham"
-    ],
-    [
-     "Crystal Palace",
-     "Manchester United"
-    ],
-    [
      "Ipswich",
      "Newcastle"
     ],
     [
-     "Sunderland",
-     "Nottingham Forest"
-    ],
-    [
-     "Brighton",
-     "Everton"
-    ],
-    [
      "Manchester City",
      "Chelsea"
-    ],
-    [
-     "Coventry",
-     "Aston Villa"
-    ],
-    [
-     "Arsenal",
-     "Bournemouth"
     ],
     [
      "Liverpool",
@@ -777,56 +1732,80 @@
      "Brentford"
     ],
     [
-     "Chelsea",
-     "Aston Villa"
-    ],
-    [
-     "Liverpool",
-     "Tottenham"
-    ],
-    [
-     "Arsenal",
-     "Manchester United"
-    ],
-    [
-     "Bournemouth",
-     "Coventry"
-    ],
-    [
-     "Sunderland",
-     "Crystal Palace"
-    ],
-    [
-     "Nottingham Forest",
+     "Brighton",
      "Everton"
     ],
     [
-     "Brighton",
-     "Ipswich"
+     "Arsenal",
+     "Bournemouth"
     ],
     [
-     "Leeds",
-     "Fulham"
+     "Sunderland",
+     "Nottingham Forest"
+    ],
+    [
+     "Coventry",
+     "Aston Villa"
+    ],
+    [
+     "Crystal Palace",
+     "Manchester United"
+    ],
+    [
+     "Hull",
+     "Tottenham"
     ],
     [
      "Brentford",
      "Newcastle"
     ],
     [
+     "Leeds",
+     "Fulham"
+    ],
+    [
+     "Brighton",
+     "Ipswich"
+    ],
+    [
+     "Nottingham Forest",
+     "Everton"
+    ],
+    [
      "Manchester City",
      "Hull"
+    ],
+    [
+     "Bournemouth",
+     "Coventry"
+    ],
+    [
+     "Arsenal",
+     "Manchester United"
+    ],
+    [
+     "Liverpool",
+     "Tottenham"
+    ],
+    [
+     "Chelsea",
+     "Aston Villa"
+    ],
+    [
+     "Sunderland",
+     "Crystal Palace"
     ],
     [
      "Tottenham",
      "Bournemouth"
     ],
     [
-     "Aston Villa",
-     "Leeds"
-    ],
-    [
      "Everton",
      "Sunderland"
+    ],
+    [
+     "Aston Villa",
+     "Leeds"
     ],
     [
      "Fulham",
@@ -1700,52 +2679,6 @@
    "proximos": [
     {
      "fecha": "2026-12-12",
-     "local": "Hull",
-     "visitante": "Tottenham",
-     "pendiente": false,
-     "córners": [
-      4.75,
-      5.7
-     ],
-     "tarjetas": [
-      1.96,
-      2.23
-     ],
-     "lh": 1.3477,
-     "la": 1.0451,
-     "p1": 0.4248,
-     "px": 0.2967,
-     "p2": 0.2785,
-     "o25": 0.4284,
-     "btts": 0.4916,
-     "marcador": "1-1",
-     "p_marcador": 0.1405
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Crystal Palace",
-     "visitante": "Manchester United",
-     "pendiente": false,
-     "córners": [
-      4.6,
-      5.29
-     ],
-     "tarjetas": [
-      1.81,
-      2.14
-     ],
-     "lh": 1.4428,
-     "la": 1.5577,
-     "p1": 0.3432,
-     "px": 0.263,
-     "p2": 0.3938,
-     "o25": 0.5769,
-     "btts": 0.6131,
-     "marcador": "1-1",
-     "p_marcador": 0.1221
-    },
-    {
-     "fecha": "2026-12-12",
      "local": "Ipswich",
      "visitante": "Newcastle",
      "pendiente": false,
@@ -1757,6 +2690,15 @@
       1.99,
       2.37
      ],
+     "inicio": "2026-12-12T15:00:00Z",
+     "arbitro": "P Bankes",
+     "cuotas": {
+      "c1": 3.51,
+      "cx": 3.57,
+      "c2": 2.0,
+      "co25": 1.66,
+      "cu25": 2.14
+     },
      "lh": 1.2013,
      "la": 1.7194,
      "p1": 0.2568,
@@ -1766,52 +2708,6 @@
      "btts": 0.5841,
      "marcador": "1-1",
      "p_marcador": 0.1215
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Sunderland",
-     "visitante": "Nottingham Forest",
-     "pendiente": false,
-     "córners": [
-      4.53,
-      4.55
-     ],
-     "tarjetas": [
-      1.87,
-      2.12
-     ],
-     "lh": 1.0387,
-     "la": 1.2933,
-     "p1": 0.2865,
-     "px": 0.3023,
-     "p2": 0.4112,
-     "o25": 0.4124,
-     "btts": 0.4807,
-     "marcador": "1-1",
-     "p_marcador": 0.1424
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Brighton",
-     "visitante": "Everton",
-     "pendiente": false,
-     "córners": [
-      5.73,
-      4.11
-     ],
-     "tarjetas": [
-      1.74,
-      2.2
-     ],
-     "lh": 1.6998,
-     "la": 0.9276,
-     "p1": 0.5453,
-     "px": 0.2607,
-     "p2": 0.1941,
-     "o25": 0.4884,
-     "btts": 0.5045,
-     "marcador": "1-1",
-     "p_marcador": 0.1244
     },
     {
      "fecha": "2026-12-12",
@@ -1826,6 +2722,15 @@
       1.91,
       2.54
      ],
+     "inicio": "2026-12-12T17:30:00Z",
+     "arbitro": "S Barrott",
+     "cuotas": {
+      "c1": 1.59,
+      "cx": 4.43,
+      "c2": 4.77,
+      "co25": 1.41,
+      "cu25": 2.76
+     },
      "lh": 2.1198,
      "la": 1.1564,
      "p1": 0.5858,
@@ -1835,52 +2740,6 @@
      "btts": 0.6116,
      "marcador": "1-1",
      "p_marcador": 0.1011
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Coventry",
-     "visitante": "Aston Villa",
-     "pendiente": false,
-     "córners": [
-      4.67,
-      4.87
-     ],
-     "tarjetas": [
-      1.9,
-      2.05
-     ],
-     "lh": 1.4078,
-     "la": 1.7844,
-     "p1": 0.2953,
-     "px": 0.2492,
-     "p2": 0.4555,
-     "o25": 0.6184,
-     "btts": 0.6379,
-     "marcador": "1-1",
-     "p_marcador": 0.1126
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Arsenal",
-     "visitante": "Bournemouth",
-     "pendiente": false,
-     "córners": [
-      5.74,
-      3.93
-     ],
-     "tarjetas": [
-      1.64,
-      2.63
-     ],
-     "lh": 1.7289,
-     "la": 0.925,
-     "p1": 0.553,
-     "px": 0.2574,
-     "p2": 0.1897,
-     "o25": 0.495,
-     "btts": 0.5067,
-     "marcador": "1-1",
-     "p_marcador": 0.1228
     },
     {
      "fecha": "2026-12-12",
@@ -1895,6 +2754,15 @@
       1.68,
       2.15
      ],
+     "inicio": "2026-12-12T15:00:00Z",
+     "arbitro": "S Attwell",
+     "cuotas": {
+      "c1": 1.83,
+      "cx": 3.71,
+      "c2": 3.96,
+      "co25": 1.71,
+      "cu25": 2.06
+     },
      "lh": 1.6285,
      "la": 1.0757,
      "p1": 0.4916,
@@ -1918,6 +2786,15 @@
       1.79,
       1.99
      ],
+     "inicio": "2026-12-12T15:00:00Z",
+     "arbitro": "C Kavanagh",
+     "cuotas": {
+      "c1": 3.01,
+      "cx": 3.48,
+      "c2": 2.25,
+      "co25": 1.71,
+      "cu25": 2.06
+     },
      "lh": 1.3356,
      "la": 1.3039,
      "p1": 0.3652,
@@ -1929,188 +2806,196 @@
      "p_marcador": 0.1357
     },
     {
-     "fecha": "2026-12-19",
-     "local": "Chelsea",
-     "visitante": "Aston Villa",
-     "pendiente": false,
-     "córners": [
-      5.92,
-      4.27
-     ],
-     "tarjetas": [
-      2.3,
-      2.48
-     ],
-     "lh": 1.7961,
-     "la": 1.3825,
-     "p1": 0.4636,
-     "px": 0.2489,
-     "p2": 0.2875,
-     "o25": 0.6156,
-     "btts": 0.6342,
-     "marcador": "1-1",
-     "p_marcador": 0.1129
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Liverpool",
-     "visitante": "Tottenham",
-     "pendiente": false,
-     "córners": [
-      6.08,
-      4.64
-     ],
-     "tarjetas": [
-      1.78,
-      2.44
-     ],
-     "lh": 1.8333,
-     "la": 1.1027,
-     "p1": 0.5348,
-     "px": 0.2481,
-     "p2": 0.2171,
-     "o25": 0.5623,
-     "btts": 0.571,
-     "marcador": "1-1",
-     "p_marcador": 0.1171
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Arsenal",
-     "visitante": "Manchester United",
-     "pendiente": false,
-     "córners": [
-      5.76,
-      3.79
-     ],
-     "tarjetas": [
-      1.64,
-      2.38
-     ],
-     "lh": 2.0404,
-     "la": 0.8152,
-     "p1": 0.6501,
-     "px": 0.2187,
-     "p2": 0.1312,
-     "o25": 0.5437,
-     "btts": 0.4937,
-     "marcador": "2-0",
-     "p_marcador": 0.1197
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Bournemouth",
-     "visitante": "Coventry",
-     "pendiente": false,
-     "córners": [
-      5.82,
-      3.99
-     ],
-     "tarjetas": [
-      1.91,
-      2.05
-     ],
-     "lh": 2.0232,
-     "la": 0.9352,
-     "p1": 0.6171,
-     "px": 0.2255,
-     "p2": 0.1573,
-     "o25": 0.5674,
-     "btts": 0.5361,
-     "marcador": "1-1",
-     "p_marcador": 0.1072
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Sunderland",
-     "visitante": "Crystal Palace",
-     "pendiente": false,
-     "córners": [
-      5.05,
-      4.17
-     ],
-     "tarjetas": [
-      1.82,
-      2.21
-     ],
-     "lh": 1.2999,
-     "la": 1.1588,
-     "p1": 0.3861,
-     "px": 0.2955,
-     "p2": 0.3184,
-     "o25": 0.4455,
-     "btts": 0.5109,
-     "marcador": "1-1",
-     "p_marcador": 0.1407
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Nottingham Forest",
+     "fecha": "2026-12-13",
+     "local": "Brighton",
      "visitante": "Everton",
      "pendiente": false,
      "córners": [
-      5.51,
-      4.32
+      5.73,
+      4.11
      ],
      "tarjetas": [
-      1.58,
+      1.74,
       2.2
      ],
-     "lh": 1.2139,
-     "la": 1.0141,
-     "p1": 0.3942,
-     "px": 0.3115,
-     "p2": 0.2943,
-     "o25": 0.3848,
-     "btts": 0.4601,
+     "inicio": "2026-12-13T14:00:00Z",
+     "arbitro": "D England",
+     "cuotas": {
+      "c1": 1.69,
+      "cx": 3.92,
+      "c2": 4.6,
+      "co25": 1.68,
+      "cu25": 2.11
+     },
+     "lh": 1.6998,
+     "la": 0.9276,
+     "p1": 0.5453,
+     "px": 0.2607,
+     "p2": 0.1941,
+     "o25": 0.4884,
+     "btts": 0.5045,
      "marcador": "1-1",
-     "p_marcador": 0.1448
+     "p_marcador": 0.1244
     },
     {
-     "fecha": "2026-12-19",
-     "local": "Brighton",
-     "visitante": "Ipswich",
+     "fecha": "2026-12-13",
+     "local": "Arsenal",
+     "visitante": "Bournemouth",
      "pendiente": false,
      "córners": [
-      5.8,
-      3.73
+      5.74,
+      3.93
      ],
      "tarjetas": [
-      1.93,
-      2.22
+      1.64,
+      2.63
      ],
-     "lh": 2.4841,
-     "la": 0.9386,
-     "p1": 0.7043,
-     "px": 0.1803,
-     "p2": 0.1154,
-     "o25": 0.6646,
-     "btts": 0.565,
-     "marcador": "2-0",
-     "p_marcador": 0.1007
+     "inicio": "2026-12-13T14:00:00Z",
+     "arbitro": "A Madley",
+     "cuotas": {
+      "c1": 1.58,
+      "cx": 4.03,
+      "c2": 5.42,
+      "co25": 1.75,
+      "cu25": 2.01
+     },
+     "lh": 1.7289,
+     "la": 0.925,
+     "p1": 0.553,
+     "px": 0.2574,
+     "p2": 0.1897,
+     "o25": 0.495,
+     "btts": 0.5067,
+     "marcador": "1-1",
+     "p_marcador": 0.1228
     },
     {
-     "fecha": "2026-12-19",
-     "local": "Leeds",
-     "visitante": "Fulham",
+     "fecha": "2026-12-13",
+     "local": "Sunderland",
+     "visitante": "Nottingham Forest",
      "pendiente": false,
      "córners": [
-      5.08,
-      4.53
+      4.53,
+      4.55
      ],
      "tarjetas": [
-      1.57,
-      2.13
+      1.87,
+      2.12
      ],
-     "lh": 1.4055,
-     "la": 0.9613,
-     "p1": 0.4607,
-     "px": 0.2935,
-     "p2": 0.2458,
-     "o25": 0.4216,
-     "btts": 0.4777,
+     "inicio": "2026-12-13T14:00:00Z",
+     "arbitro": "R Jones",
+     "cuotas": {
+      "c1": 3.68,
+      "cx": 3.11,
+      "c2": 2.12,
+      "co25": 2.32,
+      "cu25": 1.56
+     },
+     "lh": 1.0387,
+     "la": 1.2933,
+     "p1": 0.2865,
+     "px": 0.3023,
+     "p2": 0.4112,
+     "o25": 0.4124,
+     "btts": 0.4807,
      "marcador": "1-1",
-     "p_marcador": 0.1383
+     "p_marcador": 0.1424
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Coventry",
+     "visitante": "Aston Villa",
+     "pendiente": false,
+     "córners": [
+      4.67,
+      4.87
+     ],
+     "tarjetas": [
+      1.9,
+      2.05
+     ],
+     "inicio": "2026-12-13T16:30:00Z",
+     "arbitro": "J Gillett",
+     "cuotas": {
+      "c1": 3.63,
+      "cx": 3.56,
+      "c2": 1.96,
+      "co25": 1.61,
+      "cu25": 2.23
+     },
+     "lh": 1.4078,
+     "la": 1.7844,
+     "p1": 0.2953,
+     "px": 0.2492,
+     "p2": 0.4555,
+     "o25": 0.6184,
+     "btts": 0.6379,
+     "marcador": "1-1",
+     "p_marcador": 0.1126
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Crystal Palace",
+     "visitante": "Manchester United",
+     "pendiente": false,
+     "córners": [
+      4.6,
+      5.29
+     ],
+     "tarjetas": [
+      1.81,
+      2.14
+     ],
+     "inicio": "2026-12-13T19:00:00Z",
+     "arbitro": "S Hooper",
+     "cuotas": {
+      "c1": 3.08,
+      "cx": 3.74,
+      "c2": 2.11,
+      "co25": 1.51,
+      "cu25": 2.47
+     },
+     "lh": 1.4428,
+     "la": 1.5577,
+     "p1": 0.3432,
+     "px": 0.263,
+     "p2": 0.3938,
+     "o25": 0.5769,
+     "btts": 0.6131,
+     "marcador": "1-1",
+     "p_marcador": 0.1221
+    },
+    {
+     "fecha": "2026-12-14",
+     "local": "Hull",
+     "visitante": "Tottenham",
+     "pendiente": false,
+     "córners": [
+      4.75,
+      5.7
+     ],
+     "tarjetas": [
+      1.96,
+      2.23
+     ],
+     "inicio": "2026-12-14T20:00:00Z",
+     "arbitro": "T Harrington",
+     "cuotas": {
+      "c1": 4.51,
+      "cx": 3.69,
+      "c2": 1.74,
+      "co25": 1.87,
+      "cu25": 1.86
+     },
+     "lh": 1.3477,
+     "la": 1.0451,
+     "p1": 0.4248,
+     "px": 0.2967,
+     "p2": 0.2785,
+     "o25": 0.4284,
+     "btts": 0.4916,
+     "marcador": "1-1",
+     "p_marcador": 0.1405
     },
     {
      "fecha": "2026-12-19",
@@ -2137,6 +3022,75 @@
     },
     {
      "fecha": "2026-12-19",
+     "local": "Leeds",
+     "visitante": "Fulham",
+     "pendiente": false,
+     "córners": [
+      5.08,
+      4.53
+     ],
+     "tarjetas": [
+      1.57,
+      2.13
+     ],
+     "lh": 1.4055,
+     "la": 0.9613,
+     "p1": 0.4607,
+     "px": 0.2935,
+     "p2": 0.2458,
+     "o25": 0.4216,
+     "btts": 0.4777,
+     "marcador": "1-1",
+     "p_marcador": 0.1383
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Brighton",
+     "visitante": "Ipswich",
+     "pendiente": false,
+     "córners": [
+      5.8,
+      3.73
+     ],
+     "tarjetas": [
+      1.93,
+      2.22
+     ],
+     "lh": 2.4841,
+     "la": 0.9386,
+     "p1": 0.7043,
+     "px": 0.1803,
+     "p2": 0.1154,
+     "o25": 0.6646,
+     "btts": 0.565,
+     "marcador": "2-0",
+     "p_marcador": 0.1007
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Nottingham Forest",
+     "visitante": "Everton",
+     "pendiente": false,
+     "córners": [
+      5.51,
+      4.32
+     ],
+     "tarjetas": [
+      1.58,
+      2.2
+     ],
+     "lh": 1.2139,
+     "la": 1.0141,
+     "p1": 0.3942,
+     "px": 0.3115,
+     "p2": 0.2943,
+     "o25": 0.3848,
+     "btts": 0.4601,
+     "marcador": "1-1",
+     "p_marcador": 0.1448
+    },
+    {
+     "fecha": "2026-12-19",
      "local": "Manchester City",
      "visitante": "Hull",
      "pendiente": false,
@@ -2157,6 +3111,121 @@
      "btts": 0.5076,
      "marcador": "1-1",
      "p_marcador": 0.1192
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Bournemouth",
+     "visitante": "Coventry",
+     "pendiente": false,
+     "córners": [
+      5.82,
+      3.99
+     ],
+     "tarjetas": [
+      1.91,
+      2.05
+     ],
+     "lh": 2.0232,
+     "la": 0.9352,
+     "p1": 0.6171,
+     "px": 0.2255,
+     "p2": 0.1573,
+     "o25": 0.5674,
+     "btts": 0.5361,
+     "marcador": "1-1",
+     "p_marcador": 0.1072
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Arsenal",
+     "visitante": "Manchester United",
+     "pendiente": false,
+     "córners": [
+      5.76,
+      3.79
+     ],
+     "tarjetas": [
+      1.64,
+      2.38
+     ],
+     "lh": 2.0404,
+     "la": 0.8152,
+     "p1": 0.6501,
+     "px": 0.2187,
+     "p2": 0.1312,
+     "o25": 0.5437,
+     "btts": 0.4937,
+     "marcador": "2-0",
+     "p_marcador": 0.1197
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Liverpool",
+     "visitante": "Tottenham",
+     "pendiente": false,
+     "córners": [
+      6.08,
+      4.64
+     ],
+     "tarjetas": [
+      1.78,
+      2.44
+     ],
+     "lh": 1.8333,
+     "la": 1.1027,
+     "p1": 0.5348,
+     "px": 0.2481,
+     "p2": 0.2171,
+     "o25": 0.5623,
+     "btts": 0.571,
+     "marcador": "1-1",
+     "p_marcador": 0.1171
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Chelsea",
+     "visitante": "Aston Villa",
+     "pendiente": false,
+     "córners": [
+      5.92,
+      4.27
+     ],
+     "tarjetas": [
+      2.3,
+      2.48
+     ],
+     "lh": 1.7961,
+     "la": 1.3825,
+     "p1": 0.4636,
+     "px": 0.2489,
+     "p2": 0.2875,
+     "o25": 0.6156,
+     "btts": 0.6342,
+     "marcador": "1-1",
+     "p_marcador": 0.1129
+    },
+    {
+     "fecha": "2026-12-19",
+     "local": "Sunderland",
+     "visitante": "Crystal Palace",
+     "pendiente": false,
+     "córners": [
+      5.05,
+      4.17
+     ],
+     "tarjetas": [
+      1.82,
+      2.21
+     ],
+     "lh": 1.2999,
+     "la": 1.1588,
+     "p1": 0.3861,
+     "px": 0.2955,
+     "p2": 0.3184,
+     "o25": 0.4455,
+     "btts": 0.5109,
+     "marcador": "1-1",
+     "p_marcador": 0.1407
     },
     {
      "fecha": "2026-12-26",
@@ -2183,29 +3252,6 @@
     },
     {
      "fecha": "2026-12-26",
-     "local": "Aston Villa",
-     "visitante": "Leeds",
-     "pendiente": false,
-     "córners": [
-      5.45,
-      4.14
-     ],
-     "tarjetas": [
-      1.68,
-      2.38
-     ],
-     "lh": 1.455,
-     "la": 1.2166,
-     "p1": 0.415,
-     "px": 0.28,
-     "p2": 0.3049,
-     "o25": 0.4994,
-     "btts": 0.5507,
-     "marcador": "1-1",
-     "p_marcador": 0.1336
-    },
-    {
-     "fecha": "2026-12-26",
      "local": "Everton",
      "visitante": "Sunderland",
      "pendiente": false,
@@ -2226,6 +3272,29 @@
      "btts": 0.4646,
      "marcador": "1-1",
      "p_marcador": 0.1419
+    },
+    {
+     "fecha": "2026-12-26",
+     "local": "Aston Villa",
+     "visitante": "Leeds",
+     "pendiente": false,
+     "córners": [
+      5.45,
+      4.14
+     ],
+     "tarjetas": [
+      1.68,
+      2.38
+     ],
+     "lh": 1.455,
+     "la": 1.2166,
+     "p1": 0.415,
+     "px": 0.28,
+     "p2": 0.3049,
+     "o25": 0.4994,
+     "btts": 0.5507,
+     "marcador": "1-1",
+     "p_marcador": 0.1336
     },
     {
      "fecha": "2026-12-26",
@@ -2395,47 +3464,47 @@
     "hasta": "2026-12-06",
     "mercados": {
      "1X2": {
-      "modelo": 0.6301703801376539,
-      "base": 0.6672686488527175,
-      "logloss_modelo": 1.0464280458617043,
+      "modelo": 0.6301703801379546,
+      "base": 0.6672686488527174,
+      "logloss_modelo": 1.046428045862336,
       "logloss_base": 1.100988258248719,
-      "mejora": 0.055597200286345405,
-      "mercado": 0.6255256371240739
+      "mejora": 0.055597200285894655,
+      "mercado": 0.625525637124074
      },
      "Más de 2.5": {
-      "modelo": 0.2517916518456102,
+      "modelo": 0.25179165184579483,
       "base": 0.25023507349346413,
-      "mejora": -0.006220464343447585
+      "mejora": -0.006220464344185439
      },
      "Ambos anotan": {
-      "modelo": 0.24835229830702837,
+      "modelo": 0.2483522983069133,
       "base": 0.2467781936348628,
-      "mejora": -0.006378621421042618
+      "mejora": -0.006378621420576325
      },
      "Córners más de 9.5": {
       "partidos": 378,
       "linea": 9.5,
       "modelo": 0.25119384771915426,
       "base": 0.24954419198869726,
-      "prob_media": 0.5351010291589922,
+      "prob_media": 0.535101029158992,
       "frecuencia_real": 0.5343915343915344,
       "mejora": -0.00661067571763696
      },
      "Tarjetas más de 4.5": {
       "partidos": 378,
       "linea": 4.5,
-      "modelo": 0.23395054551570457,
+      "modelo": 0.23395054551570454,
       "base": 0.23932408670662292,
-      "prob_media": 0.3633719262275597,
+      "prob_media": 0.36337192622755976,
       "frecuencia_real": 0.3915343915343915,
-      "mejora": 0.022452989437312887
+      "mejora": 0.022452989437312998
      }
     },
     "acierto_1x2": 0.45866666666666667,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 243,
-     "roi": -0.25580246913580246,
+     "roi": -0.2558024691358025,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -2470,25 +3539,984 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Real Betis",
+      "visitante": "Racing de Santander",
+      "inicio": "2026-12-12T20:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Real Betis",
+      "prob": 0.6939,
+      "cuota": 1.42,
+      "ve": -0.0147,
+      "prob_mercado": 0.6602
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Espanyol",
+      "visitante": "Celta de Vigo",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Espanyol o empate",
+      "prob": 0.6458,
+      "cuota": 1.41,
+      "ve": -0.0899,
+      "prob_mercado": 0.6652
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Levante",
+      "visitante": "Alavés",
+      "inicio": "2026-12-12T13:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Levante o empate",
+      "prob": 0.6684,
+      "cuota": 1.46,
+      "ve": -0.0212,
+      "prob_mercado": 0.6415
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Villarreal",
+      "visitante": "Rayo Vallecano",
+      "inicio": "2026-12-12T15:15:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.572,
+      "cuota": 1.53,
+      "ve": -0.1248,
+      "prob_mercado": 0.6097
+     },
+     {
+      "fecha": "2026-12-11",
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "inicio": "2026-12-11T20:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Elche o empate",
+      "prob": 0.6352,
+      "cuota": 1.84,
+      "ve": 0.1663,
+      "prob_mercado": 0.5112
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Deportivo La Coruña",
+      "visitante": "Athletic Club",
+      "inicio": "2026-12-13T15:15:00Z",
+      "mercado": "1X",
+      "etiqueta": "Deportivo La Coruña o empate",
+      "prob": 0.5693,
+      "cuota": 1.65,
+      "ve": -0.058,
+      "prob_mercado": 0.5651
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Atlético de Madrid",
+      "visitante": "Valencia",
+      "inicio": "2026-12-13T13:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5585,
+      "cuota": 1.64,
+      "ve": -0.0841,
+      "prob_mercado": 0.5696
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Real Sociedad",
+      "visitante": "Getafe",
+      "inicio": "2026-12-13T17:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Real Sociedad",
+      "prob": 0.488,
+      "cuota": 1.53,
+      "ve": -0.2534,
+      "prob_mercado": 0.6134
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2026-12-11",
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "inicio": "2026-12-11T20:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Elche",
+      "prob": 0.3775,
+      "cuota": 3.85,
+      "ve": 0.4534,
+      "prob_mercado": 0.2438
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Real Madrid",
+      "visitante": "Osasuna",
+      "inicio": "2026-12-13T20:00:00Z",
+      "mercado": "X2",
+      "etiqueta": "Osasuna o empate",
+      "prob": 0.2332,
+      "cuota": 5.79,
+      "ve": 0.351,
+      "prob_mercado": 0.162
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Real Sociedad",
+      "visitante": "Getafe",
+      "inicio": "2026-12-13T17:30:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Getafe",
+      "prob": 0.2281,
+      "cuota": 5.81,
+      "ve": 0.3253,
+      "prob_mercado": 0.1615
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Atlético de Madrid",
+      "visitante": "Valencia",
+      "inicio": "2026-12-13T13:00:00Z",
+      "mercado": "X2",
+      "etiqueta": "Valencia o empate",
+      "prob": 0.352,
+      "cuota": 3.3,
+      "ve": 0.1605,
+      "prob_mercado": 0.2844
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Levante",
+      "visitante": "Alavés",
+      "inicio": "2026-12-12T13:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Levante",
+      "prob": 0.4082,
+      "cuota": 2.62,
+      "ve": 0.0695,
+      "prob_mercado": 0.3585
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Espanyol",
+      "visitante": "Celta de Vigo",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.6205,
+      "cuota": 1.7,
+      "ve": 0.0549,
+      "prob_mercado": 0.5491
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2026-12-11",
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "inicio": "2026-12-11T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Elche",
+        "prob": 0.3775,
+        "cuota": 3.85,
+        "ve": 0.4534,
+        "prob_mercado": 0.2438
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2577,
+        "cuota": 3.51,
+        "ve": -0.0955,
+        "prob_mercado": 0.2674
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Sevilla",
+        "prob": 0.3649,
+        "cuota": 1.92,
+        "ve": -0.2994,
+        "prob_mercado": 0.4888
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Elche o empate",
+        "prob": 0.6352,
+        "cuota": 1.84,
+        "ve": 0.1663,
+        "prob_mercado": 0.5112
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Sevilla o empate",
+        "prob": 0.6226,
+        "cuota": 1.24,
+        "ve": -0.2273,
+        "prob_mercado": 0.7562
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7424,
+        "cuota": 1.28,
+        "ve": -0.0489,
+        "prob_mercado": 0.7326
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5432,
+        "cuota": 1.86,
+        "ve": 0.0104,
+        "prob_mercado": 0.5013
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4568,
+        "cuota": 1.87,
+        "ve": -0.1458,
+        "prob_mercado": 0.4987
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Real Betis",
+      "visitante": "Racing de Santander",
+      "inicio": "2026-12-12T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Betis",
+        "prob": 0.6939,
+        "cuota": 1.42,
+        "ve": -0.0147,
+        "prob_mercado": 0.6602
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1615,
+        "cuota": 5.15,
+        "ve": -0.1683,
+        "prob_mercado": 0.182
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Racing de Santander",
+        "prob": 0.1446,
+        "cuota": 5.94,
+        "ve": -0.1411,
+        "prob_mercado": 0.1578
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Real Betis o empate",
+        "prob": 0.8554,
+        "cuota": 1.11,
+        "ve": -0.0479,
+        "prob_mercado": 0.8422
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Racing de Santander o empate",
+        "prob": 0.3061,
+        "cuota": 2.76,
+        "ve": -0.1556,
+        "prob_mercado": 0.3398
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8385,
+        "cuota": 1.15,
+        "ve": -0.0391,
+        "prob_mercado": 0.818
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.7728,
+        "cuota": 1.26,
+        "ve": -0.0263,
+        "prob_mercado": 0.7429
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.2272,
+        "cuota": 3.64,
+        "ve": -0.173,
+        "prob_mercado": 0.2571
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Levante",
+      "visitante": "Alavés",
+      "inicio": "2026-12-12T13:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Levante",
+        "prob": 0.4082,
+        "cuota": 2.62,
+        "ve": 0.0695,
+        "prob_mercado": 0.3585
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2602,
+        "cuota": 3.32,
+        "ve": -0.1361,
+        "prob_mercado": 0.2829
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Alavés",
+        "prob": 0.3316,
+        "cuota": 2.62,
+        "ve": -0.1312,
+        "prob_mercado": 0.3585
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Levante o empate",
+        "prob": 0.6684,
+        "cuota": 1.46,
+        "ve": -0.0212,
+        "prob_mercado": 0.6415
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Alavés o empate",
+        "prob": 0.5918,
+        "cuota": 1.46,
+        "ve": -0.1334,
+        "prob_mercado": 0.6415
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7398,
+        "cuota": 1.31,
+        "ve": -0.0309,
+        "prob_mercado": 0.7171
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5276,
+        "cuota": 1.89,
+        "ve": -0.0028,
+        "prob_mercado": 0.4947
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4724,
+        "cuota": 1.85,
+        "ve": -0.1261,
+        "prob_mercado": 0.5053
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Villarreal",
+      "visitante": "Rayo Vallecano",
+      "inicio": "2026-12-12T15:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Villarreal",
+        "prob": 0.6058,
+        "cuota": 1.63,
+        "ve": -0.0125,
+        "prob_mercado": 0.5757
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2181,
+        "cuota": 4.16,
+        "ve": -0.0927,
+        "prob_mercado": 0.2256
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Rayo Vallecano",
+        "prob": 0.1761,
+        "cuota": 4.72,
+        "ve": -0.1688,
+        "prob_mercado": 0.1988
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Villarreal o empate",
+        "prob": 0.8239,
+        "cuota": 1.17,
+        "ve": -0.0351,
+        "prob_mercado": 0.8012
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Rayo Vallecano o empate",
+        "prob": 0.3942,
+        "cuota": 2.21,
+        "ve": -0.1284,
+        "prob_mercado": 0.4243
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7819,
+        "cuota": 1.21,
+        "ve": -0.0527,
+        "prob_mercado": 0.7744
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.572,
+        "cuota": 1.53,
+        "ve": -0.1248,
+        "prob_mercado": 0.6097
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.428,
+        "cuota": 2.39,
+        "ve": 0.0229,
+        "prob_mercado": 0.3903
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Málaga",
+      "visitante": "Barcelona",
+      "inicio": "2026-12-12T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Málaga",
+        "prob": 0.0455,
+        "cuota": 16.94,
+        "ve": -0.2292,
+        "prob_mercado": 0.0558
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.0848,
+        "cuota": 10.13,
+        "ve": -0.141,
+        "prob_mercado": 0.0932
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Barcelona",
+        "prob": 0.8697,
+        "cuota": 1.11,
+        "ve": -0.0346,
+        "prob_mercado": 0.851
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Málaga o empate",
+        "prob": 0.1303,
+        "cuota": 6.34,
+        "ve": -0.174,
+        "prob_mercado": 0.149
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Barcelona o empate",
+        "prob": 0.9545,
+        "cuota": 1.0,
+        "ve": -0.0451,
+        "prob_mercado": 0.9442
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.9152,
+        "cuota": 1.04,
+        "ve": -0.0466,
+        "prob_mercado": 0.9068
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.83,
+        "cuota": 1.2,
+        "ve": -0.004,
+        "prob_mercado": 0.781
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.17,
+        "cuota": 4.28,
+        "ve": -0.2724,
+        "prob_mercado": 0.219
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Deportivo La Coruña",
+      "visitante": "Athletic Club",
+      "inicio": "2026-12-13T15:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Deportivo La Coruña",
+        "prob": 0.2964,
+        "cuota": 3.26,
+        "ve": -0.0337,
+        "prob_mercado": 0.2868
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2729,
+        "cuota": 3.36,
+        "ve": -0.0831,
+        "prob_mercado": 0.2783
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Athletic Club",
+        "prob": 0.4307,
+        "cuota": 2.15,
+        "ve": -0.074,
+        "prob_mercado": 0.4349
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Deportivo La Coruña o empate",
+        "prob": 0.5693,
+        "cuota": 1.65,
+        "ve": -0.058,
+        "prob_mercado": 0.5651
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Athletic Club o empate",
+        "prob": 0.7036,
+        "cuota": 1.31,
+        "ve": -0.0775,
+        "prob_mercado": 0.7132
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7271,
+        "cuota": 1.3,
+        "ve": -0.058,
+        "prob_mercado": 0.7217
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4646,
+        "cuota": 1.91,
+        "ve": -0.1126,
+        "prob_mercado": 0.4879
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5354,
+        "cuota": 1.82,
+        "ve": -0.0256,
+        "prob_mercado": 0.5121
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Atlético de Madrid",
+      "visitante": "Valencia",
+      "inicio": "2026-12-13T13:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Atlético de Madrid",
+        "prob": 0.648,
+        "cuota": 1.31,
+        "ve": -0.1511,
+        "prob_mercado": 0.7156
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2076,
+        "cuota": 5.23,
+        "ve": 0.0857,
+        "prob_mercado": 0.1793
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Valencia",
+        "prob": 0.1444,
+        "cuota": 8.92,
+        "ve": 0.288,
+        "prob_mercado": 0.1051
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Atlético de Madrid o empate",
+        "prob": 0.8556,
+        "cuota": 1.05,
+        "ve": -0.1037,
+        "prob_mercado": 0.8949
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Valencia o empate",
+        "prob": 0.352,
+        "cuota": 3.3,
+        "ve": 0.1605,
+        "prob_mercado": 0.2844
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7924,
+        "cuota": 1.14,
+        "ve": -0.0949,
+        "prob_mercado": 0.8207
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5585,
+        "cuota": 1.64,
+        "ve": -0.0841,
+        "prob_mercado": 0.5696
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4415,
+        "cuota": 2.17,
+        "ve": -0.0419,
+        "prob_mercado": 0.4304
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Real Madrid",
+      "visitante": "Osasuna",
+      "inicio": "2026-12-13T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Madrid",
+        "prob": 0.7669,
+        "cuota": 1.12,
+        "ve": -0.1411,
+        "prob_mercado": 0.838
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1527,
+        "cuota": 9.04,
+        "ve": 0.3804,
+        "prob_mercado": 0.1038
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Osasuna",
+        "prob": 0.0805,
+        "cuota": 16.13,
+        "ve": 0.2985,
+        "prob_mercado": 0.0582
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Osasuna o empate",
+        "prob": 0.2332,
+        "cuota": 5.79,
+        "ve": 0.351,
+        "prob_mercado": 0.162
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8474,
+        "cuota": 1.05,
+        "ve": -0.1125,
+        "prob_mercado": 0.8962
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6277,
+        "cuota": 1.27,
+        "ve": -0.2028,
+        "prob_mercado": 0.736
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3723,
+        "cuota": 3.54,
+        "ve": 0.3179,
+        "prob_mercado": 0.264
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Real Sociedad",
+      "visitante": "Getafe",
+      "inicio": "2026-12-13T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Sociedad",
+        "prob": 0.488,
+        "cuota": 1.53,
+        "ve": -0.2534,
+        "prob_mercado": 0.6134
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2839,
+        "cuota": 4.17,
+        "ve": 0.1839,
+        "prob_mercado": 0.2251
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Getafe",
+        "prob": 0.2281,
+        "cuota": 5.81,
+        "ve": 0.3253,
+        "prob_mercado": 0.1615
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Real Sociedad o empate",
+        "prob": 0.7719,
+        "cuota": 1.12,
+        "ve": -0.136,
+        "prob_mercado": 0.8385
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Getafe o empate",
+        "prob": 0.512,
+        "cuota": 2.43,
+        "ve": 0.2429,
+        "prob_mercado": 0.3866
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7161,
+        "cuota": 1.21,
+        "ve": -0.1327,
+        "prob_mercado": 0.7749
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3864,
+        "cuota": 1.75,
+        "ve": -0.3238,
+        "prob_mercado": 0.5321
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6136,
+        "cuota": 1.99,
+        "ve": 0.2211,
+        "prob_mercado": 0.4679
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Espanyol",
+      "visitante": "Celta de Vigo",
+      "inicio": "2026-12-14T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Espanyol",
+        "prob": 0.3465,
+        "cuota": 2.55,
+        "ve": -0.1164,
+        "prob_mercado": 0.3676
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2993,
+        "cuota": 3.15,
+        "ve": -0.0572,
+        "prob_mercado": 0.2976
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Celta de Vigo",
+        "prob": 0.3542,
+        "cuota": 2.8,
+        "ve": -0.0082,
+        "prob_mercado": 0.3348
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Espanyol o empate",
+        "prob": 0.6458,
+        "cuota": 1.41,
+        "ve": -0.0899,
+        "prob_mercado": 0.6652
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Celta de Vigo o empate",
+        "prob": 0.6535,
+        "cuota": 1.48,
+        "ve": -0.0313,
+        "prob_mercado": 0.6324
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7007,
+        "cuota": 1.33,
+        "ve": -0.0649,
+        "prob_mercado": 0.7024
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3795,
+        "cuota": 2.07,
+        "ve": -0.2144,
+        "prob_mercado": 0.4509
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6205,
+        "cuota": 1.7,
+        "ve": 0.0549,
+        "prob_mercado": 0.5491
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.4481,
+      "cuota": 2.0,
+      "ve": -0.1028,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Real Betis",
+        "visitante": "Racing de Santander",
+        "inicio": "2026-12-12T20:00:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Real Betis",
+        "prob": 0.6939,
+        "cuota": 1.42,
+        "ve": -0.0147,
+        "prob_mercado": 0.6602
+       },
+       {
+        "fecha": "2026-12-14",
+        "local": "Espanyol",
+        "visitante": "Celta de Vigo",
+        "inicio": "2026-12-14T20:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Espanyol o empate",
+        "prob": 0.6458,
+        "cuota": 1.41,
+        "ve": -0.0899,
+        "prob_mercado": 0.6652
+       }
+      ]
+     },
+     {
+      "prob": 0.2995,
+      "cuota": 2.92,
+      "ve": -0.1244,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Real Betis",
+        "visitante": "Racing de Santander",
+        "inicio": "2026-12-12T20:00:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Real Betis",
+        "prob": 0.6939,
+        "cuota": 1.42,
+        "ve": -0.0147,
+        "prob_mercado": 0.6602
+       },
+       {
+        "fecha": "2026-12-14",
+        "local": "Espanyol",
+        "visitante": "Celta de Vigo",
+        "inicio": "2026-12-14T20:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Espanyol o empate",
+        "prob": 0.6458,
+        "cuota": 1.41,
+        "ve": -0.0899,
+        "prob_mercado": 0.6652
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Levante",
+        "visitante": "Alavés",
+        "inicio": "2026-12-12T13:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Levante o empate",
+        "prob": 0.6684,
+        "cuota": 1.46,
+        "ve": -0.0212,
+        "prob_mercado": 0.6415
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 280,
       "aciertos": 0.6071428571428571,
       "cuota_media": 1.5565357142857141,
-      "roi": -0.05585714285714286,
-      "roi_min": -0.13127326760182445,
-      "roi_max": 0.019558981887538733
+      "roi": -0.055857142857142876,
+      "roi_min": -0.13127326760182448,
+      "roi_max": 0.01955898188753872
      },
      "valor": {
       "apuestas": 282,
       "aciertos": 0.3262411347517731,
       "cuota_media": 3.2814893617021275,
-      "roi": -0.07439716312056736,
-      "roi_min": -0.22053006577847323,
-      "roi_max": 0.07173573953733851
+      "roi": -0.07439716312056739,
+      "roi_min": -0.22053006577847328,
+      "roi_max": 0.07173573953733849
      },
      "doble": {
       "apuestas": 36,
@@ -2966,12 +4994,20 @@
    },
    "restantes": [
     [
+     "Elche",
+     "Sevilla"
+    ],
+    [
+     "Real Betis",
+     "Racing de Santander"
+    ],
+    [
      "Levante",
      "Alavés"
     ],
     [
-     "Espanyol",
-     "Celta de Vigo"
+     "Villarreal",
+     "Rayo Vallecano"
     ],
     [
      "Málaga",
@@ -2982,28 +5018,20 @@
      "Athletic Club"
     ],
     [
+     "Atlético de Madrid",
+     "Valencia"
+    ],
+    [
      "Real Madrid",
      "Osasuna"
-    ],
-    [
-     "Elche",
-     "Sevilla"
-    ],
-    [
-     "Villarreal",
-     "Rayo Vallecano"
-    ],
-    [
-     "Real Betis",
-     "Racing de Santander"
     ],
     [
      "Real Sociedad",
      "Getafe"
     ],
     [
-     "Atlético de Madrid",
-     "Valencia"
+     "Espanyol",
+     "Celta de Vigo"
     ],
     [
      "Sevilla",
@@ -3026,20 +5054,20 @@
      "Málaga"
     ],
     [
-     "Athletic Club",
-     "Real Betis"
-    ],
-    [
-     "Getafe",
-     "Levante"
-    ],
-    [
      "Osasuna",
      "Villarreal"
     ],
     [
      "Alavés",
      "Elche"
+    ],
+    [
+     "Getafe",
+     "Levante"
+    ],
+    [
+     "Athletic Club",
+     "Real Betis"
     ],
     [
      "Valencia",
@@ -3880,7 +5908,69 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-13",
+     "fecha": "2026-12-11",
+     "local": "Elche",
+     "visitante": "Sevilla",
+     "pendiente": false,
+     "córners": [
+      4.52,
+      3.73
+     ],
+     "tarjetas": [
+      2.27,
+      2.73
+     ],
+     "inicio": "2026-12-11T20:00:00Z",
+     "cuotas": {
+      "c1": 3.85,
+      "cx": 3.51,
+      "c2": 1.92,
+      "co25": 1.86,
+      "cu25": 1.87
+     },
+     "lh": 1.4408,
+     "la": 1.4128,
+     "p1": 0.3775,
+     "px": 0.2577,
+     "p2": 0.3649,
+     "o25": 0.5432,
+     "btts": 0.5813,
+     "marcador": "1-1",
+     "p_marcador": 0.1211
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Real Betis",
+     "visitante": "Racing de Santander",
+     "pendiente": false,
+     "córners": [
+      7.2,
+      4.5
+     ],
+     "tarjetas": [
+      2.14,
+      2.53
+     ],
+     "inicio": "2026-12-12T20:00:00Z",
+     "cuotas": {
+      "c1": 1.42,
+      "cx": 5.15,
+      "c2": 5.94,
+      "co25": 1.26,
+      "cu25": 3.64
+     },
+     "lh": 2.8119,
+     "la": 1.2641,
+     "p1": 0.6939,
+     "px": 0.1615,
+     "p2": 0.1446,
+     "o25": 0.7728,
+     "btts": 0.6763,
+     "marcador": "2-1",
+     "p_marcador": 0.0848
+    },
+    {
+     "fecha": "2026-12-12",
      "local": "Levante",
      "visitante": "Alavés",
      "pendiente": false,
@@ -3892,6 +5982,14 @@
       2.22,
       2.56
      ],
+     "inicio": "2026-12-12T13:00:00Z",
+     "cuotas": {
+      "c1": 2.62,
+      "cx": 3.32,
+      "c2": 2.62,
+      "co25": 1.89,
+      "cu25": 1.85
+     },
      "lh": 1.4783,
      "la": 1.3095,
      "p1": 0.4082,
@@ -3903,30 +6001,38 @@
      "p_marcador": 0.123
     },
     {
-     "fecha": "2026-12-13",
-     "local": "Espanyol",
-     "visitante": "Celta de Vigo",
+     "fecha": "2026-12-12",
+     "local": "Villarreal",
+     "visitante": "Rayo Vallecano",
      "pendiente": false,
      "córners": [
-      4.55,
-      3.82
+      6.11,
+      4.66
      ],
      "tarjetas": [
-      2.41,
-      2.35
+      2.23,
+      2.63
      ],
-     "lh": 1.0965,
-     "la": 1.1119,
-     "p1": 0.3465,
-     "px": 0.2993,
-     "p2": 0.3542,
-     "o25": 0.3795,
-     "btts": 0.4513,
+     "inicio": "2026-12-12T15:15:00Z",
+     "cuotas": {
+      "c1": 1.63,
+      "cx": 4.16,
+      "c2": 4.72,
+      "co25": 1.53,
+      "cu25": 2.39
+     },
+     "lh": 1.996,
+     "la": 0.9825,
+     "p1": 0.6058,
+     "px": 0.2181,
+     "p2": 0.1761,
+     "o25": 0.572,
+     "btts": 0.5438,
      "marcador": "1-1",
-     "p_marcador": 0.1383
+     "p_marcador": 0.103
     },
     {
-     "fecha": "2026-12-13",
+     "fecha": "2026-12-12",
      "local": "Málaga",
      "visitante": "Barcelona",
      "pendiente": false,
@@ -3938,6 +6044,14 @@
       2.27,
       2.11
      ],
+     "inicio": "2026-12-12T17:30:00Z",
+     "cuotas": {
+      "c1": 16.94,
+      "cx": 10.13,
+      "c2": 1.11,
+      "co25": 1.2,
+      "cu25": 4.28
+     },
      "lh": 0.8559,
      "la": 3.679,
      "p1": 0.0455,
@@ -3961,6 +6075,14 @@
       2.09,
       2.37
      ],
+     "inicio": "2026-12-13T15:15:00Z",
+     "cuotas": {
+      "c1": 3.26,
+      "cx": 3.36,
+      "c2": 2.15,
+      "co25": 1.91,
+      "cu25": 1.82
+     },
      "lh": 1.1243,
      "la": 1.4087,
      "p1": 0.2964,
@@ -3970,121 +6092,6 @@
      "btts": 0.5142,
      "marcador": "1-1",
      "p_marcador": 0.1299
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
-     "pendiente": false,
-     "córners": [
-      7.03,
-      3.23
-     ],
-     "tarjetas": [
-      2.03,
-      2.75
-     ],
-     "lh": 2.5291,
-     "la": 0.7077,
-     "p1": 0.7669,
-     "px": 0.1527,
-     "p2": 0.0805,
-     "o25": 0.6277,
-     "btts": 0.4691,
-     "marcador": "2-0",
-     "p_marcador": 0.1257
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Elche",
-     "visitante": "Sevilla",
-     "pendiente": false,
-     "córners": [
-      4.52,
-      3.73
-     ],
-     "tarjetas": [
-      2.27,
-      2.73
-     ],
-     "lh": 1.4408,
-     "la": 1.4128,
-     "p1": 0.3775,
-     "px": 0.2577,
-     "p2": 0.3649,
-     "o25": 0.5432,
-     "btts": 0.5813,
-     "marcador": "1-1",
-     "p_marcador": 0.1211
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Villarreal",
-     "visitante": "Rayo Vallecano",
-     "pendiente": false,
-     "córners": [
-      6.11,
-      4.66
-     ],
-     "tarjetas": [
-      2.23,
-      2.63
-     ],
-     "lh": 1.996,
-     "la": 0.9825,
-     "p1": 0.6058,
-     "px": 0.2181,
-     "p2": 0.1761,
-     "o25": 0.572,
-     "btts": 0.5438,
-     "marcador": "1-1",
-     "p_marcador": 0.103
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Real Betis",
-     "visitante": "Racing de Santander",
-     "pendiente": false,
-     "córners": [
-      7.2,
-      4.5
-     ],
-     "tarjetas": [
-      2.14,
-      2.53
-     ],
-     "lh": 2.8119,
-     "la": 1.2641,
-     "p1": 0.6939,
-     "px": 0.1615,
-     "p2": 0.1446,
-     "o25": 0.7728,
-     "btts": 0.6763,
-     "marcador": "2-1",
-     "p_marcador": 0.0848
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Real Sociedad",
-     "visitante": "Getafe",
-     "pendiente": false,
-     "córners": [
-      6.04,
-      3.79
-     ],
-     "tarjetas": [
-      2.32,
-      2.97
-     ],
-     "lh": 1.3801,
-     "la": 0.8538,
-     "p1": 0.488,
-     "px": 0.2839,
-     "p2": 0.2281,
-     "o25": 0.3864,
-     "btts": 0.4339,
-     "marcador": "1-0",
-     "p_marcador": 0.1437
     },
     {
      "fecha": "2026-12-13",
@@ -4099,6 +6106,14 @@
       2.23,
       2.15
      ],
+     "inicio": "2026-12-13T13:00:00Z",
+     "cuotas": {
+      "c1": 1.31,
+      "cx": 5.23,
+      "c2": 8.92,
+      "co25": 1.64,
+      "cu25": 2.17
+     },
      "lh": 2.058,
      "la": 0.8615,
      "p1": 0.648,
@@ -4108,6 +6123,99 @@
      "btts": 0.5068,
      "marcador": "2-0",
      "p_marcador": 0.1143
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "pendiente": false,
+     "córners": [
+      7.03,
+      3.23
+     ],
+     "tarjetas": [
+      2.03,
+      2.75
+     ],
+     "inicio": "2026-12-13T20:00:00Z",
+     "cuotas": {
+      "c1": 1.12,
+      "cx": 9.04,
+      "c2": 16.13,
+      "co25": 1.27,
+      "cu25": 3.54
+     },
+     "lh": 2.5291,
+     "la": 0.7077,
+     "p1": 0.7669,
+     "px": 0.1527,
+     "p2": 0.0805,
+     "o25": 0.6277,
+     "btts": 0.4691,
+     "marcador": "2-0",
+     "p_marcador": 0.1257
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Real Sociedad",
+     "visitante": "Getafe",
+     "pendiente": false,
+     "córners": [
+      6.04,
+      3.79
+     ],
+     "tarjetas": [
+      2.32,
+      2.97
+     ],
+     "inicio": "2026-12-13T17:30:00Z",
+     "cuotas": {
+      "c1": 1.53,
+      "cx": 4.17,
+      "c2": 5.81,
+      "co25": 1.75,
+      "cu25": 1.99
+     },
+     "lh": 1.3801,
+     "la": 0.8538,
+     "p1": 0.488,
+     "px": 0.2839,
+     "p2": 0.2281,
+     "o25": 0.3864,
+     "btts": 0.4339,
+     "marcador": "1-0",
+     "p_marcador": 0.1437
+    },
+    {
+     "fecha": "2026-12-14",
+     "local": "Espanyol",
+     "visitante": "Celta de Vigo",
+     "pendiente": false,
+     "córners": [
+      4.55,
+      3.82
+     ],
+     "tarjetas": [
+      2.41,
+      2.35
+     ],
+     "inicio": "2026-12-14T20:00:00Z",
+     "cuotas": {
+      "c1": 2.55,
+      "cx": 3.15,
+      "c2": 2.8,
+      "co25": 2.07,
+      "cu25": 1.7
+     },
+     "lh": 1.0965,
+     "la": 1.1119,
+     "p1": 0.3465,
+     "px": 0.2993,
+     "p2": 0.3542,
+     "o25": 0.3795,
+     "btts": 0.4513,
+     "marcador": "1-1",
+     "p_marcador": 0.1383
     },
     {
      "fecha": "2026-12-20",
@@ -4226,52 +6334,6 @@
     },
     {
      "fecha": "2026-12-20",
-     "local": "Athletic Club",
-     "visitante": "Real Betis",
-     "pendiente": false,
-     "córners": [
-      6.39,
-      3.9
-     ],
-     "tarjetas": [
-      2.24,
-      2.11
-     ],
-     "lh": 1.5173,
-     "la": 1.2901,
-     "p1": 0.4222,
-     "px": 0.2583,
-     "p2": 0.3195,
-     "o25": 0.5323,
-     "btts": 0.5696,
-     "marcador": "1-1",
-     "p_marcador": 0.122
-    },
-    {
-     "fecha": "2026-12-20",
-     "local": "Getafe",
-     "visitante": "Levante",
-     "pendiente": false,
-     "córners": [
-      5.17,
-      3.85
-     ],
-     "tarjetas": [
-      2.67,
-      2.38
-     ],
-     "lh": 1.0922,
-     "la": 0.8929,
-     "p1": 0.394,
-     "px": 0.3165,
-     "p2": 0.2895,
-     "o25": 0.3193,
-     "btts": 0.3968,
-     "marcador": "1-0",
-     "p_marcador": 0.1457
-    },
-    {
-     "fecha": "2026-12-20",
      "local": "Osasuna",
      "visitante": "Villarreal",
      "pendiente": false,
@@ -4315,6 +6377,52 @@
      "btts": 0.5247,
      "marcador": "1-1",
      "p_marcador": 0.1238
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Getafe",
+     "visitante": "Levante",
+     "pendiente": false,
+     "córners": [
+      5.17,
+      3.85
+     ],
+     "tarjetas": [
+      2.67,
+      2.38
+     ],
+     "lh": 1.0922,
+     "la": 0.8929,
+     "p1": 0.394,
+     "px": 0.3165,
+     "p2": 0.2895,
+     "o25": 0.3193,
+     "btts": 0.3968,
+     "marcador": "1-0",
+     "p_marcador": 0.1457
+    },
+    {
+     "fecha": "2026-12-20",
+     "local": "Athletic Club",
+     "visitante": "Real Betis",
+     "pendiente": false,
+     "córners": [
+      6.39,
+      3.9
+     ],
+     "tarjetas": [
+      2.24,
+      2.11
+     ],
+     "lh": 1.5173,
+     "la": 1.2901,
+     "p1": 0.4222,
+     "px": 0.2583,
+     "p2": 0.3195,
+     "o25": 0.5323,
+     "btts": 0.5696,
+     "marcador": "1-1",
+     "p_marcador": 0.122
     },
     {
      "fecha": "2026-12-20",
@@ -4576,47 +6684,47 @@
     "hasta": "2026-12-07",
     "mercados": {
      "1X2": {
-      "modelo": 0.5812286183453858,
-      "base": 0.6414603615336378,
-      "logloss_modelo": 0.9799751149531406,
+      "modelo": 0.581228618347278,
+      "base": 0.6414603615336377,
+      "logloss_modelo": 0.9799751149558035,
       "logloss_base": 1.062010091524198,
-      "mejora": 0.09389784123877398,
+      "mejora": 0.0938978412358239,
       "mercado": 0.5652180737108657
      },
      "Más de 2.5": {
-      "modelo": 0.24229980947720545,
+      "modelo": 0.24229980947771076,
       "base": 0.24944010051622645,
-      "mejora": 0.028625273258966244
+      "mejora": 0.02862527325694053
      },
      "Ambos anotan": {
-      "modelo": 0.2465979285606926,
-      "base": 0.24440910792906734,
-      "mejora": -0.008955560822473618
+      "modelo": 0.24659792856022256,
+      "base": 0.24440910792906737,
+      "mejora": -0.008955560820550268
      },
      "Córners más de 9.5": {
       "partidos": 382,
       "linea": 9.5,
-      "modelo": 0.23463718184103996,
-      "base": 0.25084286018854723,
-      "prob_media": 0.49655663365326236,
+      "modelo": 0.23463718184104007,
+      "base": 0.2508428601885473,
+      "prob_media": 0.4965566336532624,
       "frecuencia_real": 0.5130890052356021,
-      "mejora": 0.06460490179120981
+      "mejora": 0.06460490179120959
      },
      "Tarjetas más de 4.5": {
       "partidos": 382,
       "linea": 4.5,
-      "modelo": 0.2477486951266665,
+      "modelo": 0.24774869512666634,
       "base": 0.25096608750948407,
-      "prob_media": 0.4995921889496216,
+      "prob_media": 0.499592188949622,
       "frecuencia_real": 0.4869109947643979,
-      "mejora": 0.012820028453828347
+      "mejora": 0.012820028453829013
      }
     },
     "acierto_1x2": 0.5186170212765957,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 249,
-     "roi": -0.09811244979919678,
+     "roi": -0.09811244979919675,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -4662,25 +6770,908 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Paderborn",
+      "visitante": "Elversberg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "1X",
+      "etiqueta": "Paderborn o empate",
+      "prob": 0.7993,
+      "cuota": 1.41,
+      "ve": 0.1306,
+      "prob_mercado": 0.6636
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Mainz 05",
+      "visitante": "Freiburg",
+      "inicio": "2026-12-13T14:30:00Z",
+      "mercado": "1X",
+      "etiqueta": "Mainz 05 o empate",
+      "prob": 0.6734,
+      "cuota": 1.4,
+      "ve": -0.0554,
+      "prob_mercado": 0.667
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Borussia Dortmund",
+      "visitante": "Augsburg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Borussia Dortmund",
+      "prob": 0.6177,
+      "cuota": 1.53,
+      "ve": -0.0549,
+      "prob_mercado": 0.6136
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Hoffenheim",
+      "visitante": "Bayern Múnich",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Bayern Múnich",
+      "prob": 0.6593,
+      "cuota": 1.74,
+      "ve": 0.1472,
+      "prob_mercado": 0.5375
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Borussia Mönchengladbach",
+      "visitante": "Eintracht Frankfurt",
+      "inicio": "2026-12-12T17:30:00Z",
+      "mercado": "1X",
+      "etiqueta": "Borussia Mönchengladbach o empate",
+      "prob": 0.5797,
+      "cuota": 1.65,
+      "ve": -0.046,
+      "prob_mercado": 0.5698
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Paderborn",
+      "visitante": "Elversberg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Paderborn",
+      "prob": 0.5987,
+      "cuota": 2.29,
+      "ve": 0.371,
+      "prob_mercado": 0.4099
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "FC Köln",
+      "visitante": "RB Leipzig",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana FC Köln",
+      "prob": 0.3534,
+      "cuota": 3.54,
+      "ve": 0.251,
+      "prob_mercado": 0.2646
+     },
+     {
+      "fecha": "2026-12-11",
+      "local": "Hamburger SV",
+      "visitante": "Schalke 04",
+      "inicio": "2026-12-11T19:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Hamburger SV",
+      "prob": 0.5337,
+      "cuota": 2.22,
+      "ve": 0.1848,
+      "prob_mercado": 0.4218
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Hoffenheim",
+      "visitante": "Bayern Múnich",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Bayern Múnich",
+      "prob": 0.6593,
+      "cuota": 1.74,
+      "ve": 0.1472,
+      "prob_mercado": 0.5375
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Stuttgart",
+      "visitante": "Union Berlin",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.3789,
+      "cuota": 3.01,
+      "ve": 0.1405,
+      "prob_mercado": 0.3112
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Borussia Dortmund",
+      "visitante": "Augsburg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.3827,
+      "cuota": 2.95,
+      "ve": 0.129,
+      "prob_mercado": 0.3171
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Werder Bremen",
+      "visitante": "Bayer Leverkusen",
+      "inicio": "2026-12-13T18:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Werder Bremen",
+      "prob": 0.3085,
+      "cuota": 3.6,
+      "ve": 0.1106,
+      "prob_mercado": 0.2603
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Mainz 05",
+      "visitante": "Freiburg",
+      "inicio": "2026-12-13T14:30:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5028,
+      "cuota": 2.09,
+      "ve": 0.0509,
+      "prob_mercado": 0.4471
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2026-12-11",
+      "local": "Hamburger SV",
+      "visitante": "Schalke 04",
+      "inicio": "2026-12-11T19:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Hamburger SV",
+        "prob": 0.5337,
+        "cuota": 2.22,
+        "ve": 0.1848,
+        "prob_mercado": 0.4218
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2639,
+        "cuota": 3.48,
+        "ve": -0.0816,
+        "prob_mercado": 0.2691
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Schalke 04",
+        "prob": 0.2024,
+        "cuota": 3.03,
+        "ve": -0.3867,
+        "prob_mercado": 0.3091
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Hamburger SV o empate",
+        "prob": 0.7976,
+        "cuota": 1.36,
+        "ve": 0.081,
+        "prob_mercado": 0.6909
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Schalke 04 o empate",
+        "prob": 0.4663,
+        "cuota": 1.62,
+        "ve": -0.2447,
+        "prob_mercado": 0.5782
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7361,
+        "cuota": 1.28,
+        "ve": -0.0569,
+        "prob_mercado": 0.7309
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4429,
+        "cuota": 1.7,
+        "ve": -0.2471,
+        "prob_mercado": 0.5503
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5571,
+        "cuota": 2.08,
+        "ve": 0.1588,
+        "prob_mercado": 0.4497
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "FC Köln",
+      "visitante": "RB Leipzig",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana FC Köln",
+        "prob": 0.3534,
+        "cuota": 3.54,
+        "ve": 0.251,
+        "prob_mercado": 0.2646
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2415,
+        "cuota": 4.04,
+        "ve": -0.0243,
+        "prob_mercado": 0.2318
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana RB Leipzig",
+        "prob": 0.405,
+        "cuota": 1.86,
+        "ve": -0.2467,
+        "prob_mercado": 0.5036
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "FC Köln o empate",
+        "prob": 0.5949,
+        "cuota": 1.89,
+        "ve": 0.1224,
+        "prob_mercado": 0.4964
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "RB Leipzig o empate",
+        "prob": 0.6465,
+        "cuota": 1.27,
+        "ve": -0.1766,
+        "prob_mercado": 0.7354
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7584,
+        "cuota": 1.22,
+        "ve": -0.0753,
+        "prob_mercado": 0.7682
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6294,
+        "cuota": 1.37,
+        "ve": -0.1377,
+        "prob_mercado": 0.6851
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3706,
+        "cuota": 2.98,
+        "ve": 0.1044,
+        "prob_mercado": 0.3149
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Paderborn",
+      "visitante": "Elversberg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Paderborn",
+        "prob": 0.5987,
+        "cuota": 2.29,
+        "ve": 0.371,
+        "prob_mercado": 0.4099
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2006,
+        "cuota": 3.7,
+        "ve": -0.2578,
+        "prob_mercado": 0.2537
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Elversberg",
+        "prob": 0.2007,
+        "cuota": 2.79,
+        "ve": -0.44,
+        "prob_mercado": 0.3364
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Paderborn o empate",
+        "prob": 0.7993,
+        "cuota": 1.41,
+        "ve": 0.1306,
+        "prob_mercado": 0.6636
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Elversberg o empate",
+        "prob": 0.4013,
+        "cuota": 1.59,
+        "ve": -0.3617,
+        "prob_mercado": 0.5901
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7994,
+        "cuota": 1.26,
+        "ve": 0.0054,
+        "prob_mercado": 0.7463
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.7013,
+        "cuota": 1.49,
+        "ve": 0.0449,
+        "prob_mercado": 0.6294
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.2987,
+        "cuota": 2.53,
+        "ve": -0.2443,
+        "prob_mercado": 0.3706
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Stuttgart",
+      "visitante": "Union Berlin",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Stuttgart",
+        "prob": 0.6351,
+        "cuota": 1.38,
+        "ve": -0.1236,
+        "prob_mercado": 0.6781
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2039,
+        "cuota": 5.19,
+        "ve": 0.0582,
+        "prob_mercado": 0.1803
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Union Berlin",
+        "prob": 0.161,
+        "cuota": 6.61,
+        "ve": 0.0642,
+        "prob_mercado": 0.1416
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Stuttgart o empate",
+        "prob": 0.839,
+        "cuota": 1.09,
+        "ve": -0.0854,
+        "prob_mercado": 0.8584
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Union Berlin o empate",
+        "prob": 0.3649,
+        "cuota": 2.91,
+        "ve": 0.0609,
+        "prob_mercado": 0.3219
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7961,
+        "cuota": 1.14,
+        "ve": -0.0911,
+        "prob_mercado": 0.8197
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6211,
+        "cuota": 1.36,
+        "ve": -0.1553,
+        "prob_mercado": 0.6888
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3789,
+        "cuota": 3.01,
+        "ve": 0.1405,
+        "prob_mercado": 0.3112
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Borussia Dortmund",
+      "visitante": "Augsburg",
+      "inicio": "2026-12-12T14:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Borussia Dortmund",
+        "prob": 0.6177,
+        "cuota": 1.53,
+        "ve": -0.0549,
+        "prob_mercado": 0.6136
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2096,
+        "cuota": 4.69,
+        "ve": -0.017,
+        "prob_mercado": 0.2002
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Augsburg",
+        "prob": 0.1728,
+        "cuota": 5.04,
+        "ve": -0.1291,
+        "prob_mercado": 0.1863
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Borussia Dortmund o empate",
+        "prob": 0.8273,
+        "cuota": 1.15,
+        "ve": -0.0456,
+        "prob_mercado": 0.8137
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Augsburg o empate",
+        "prob": 0.3824,
+        "cuota": 2.43,
+        "ve": -0.071,
+        "prob_mercado": 0.3864
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7905,
+        "cuota": 1.17,
+        "ve": -0.0722,
+        "prob_mercado": 0.7998
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6173,
+        "cuota": 1.37,
+        "ve": -0.1543,
+        "prob_mercado": 0.6829
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3827,
+        "cuota": 2.95,
+        "ve": 0.129,
+        "prob_mercado": 0.3171
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Borussia Mönchengladbach",
+      "visitante": "Eintracht Frankfurt",
+      "inicio": "2026-12-12T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Borussia Mönchengladbach",
+        "prob": 0.3496,
+        "cuota": 2.88,
+        "ve": 0.0068,
+        "prob_mercado": 0.3256
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2301,
+        "cuota": 3.84,
+        "ve": -0.1164,
+        "prob_mercado": 0.2442
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Eintracht Frankfurt",
+        "prob": 0.4203,
+        "cuota": 2.18,
+        "ve": -0.0837,
+        "prob_mercado": 0.4302
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Borussia Mönchengladbach o empate",
+        "prob": 0.5797,
+        "cuota": 1.65,
+        "ve": -0.046,
+        "prob_mercado": 0.5698
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Eintracht Frankfurt o empate",
+        "prob": 0.6504,
+        "cuota": 1.39,
+        "ve": -0.0956,
+        "prob_mercado": 0.6744
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7699,
+        "cuota": 1.24,
+        "ve": -0.0447,
+        "prob_mercado": 0.7558
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6813,
+        "cuota": 1.36,
+        "ve": -0.0734,
+        "prob_mercado": 0.6859
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3187,
+        "cuota": 2.97,
+        "ve": -0.0535,
+        "prob_mercado": 0.3141
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Werder Bremen",
+      "visitante": "Bayer Leverkusen",
+      "inicio": "2026-12-13T18:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Werder Bremen",
+        "prob": 0.3085,
+        "cuota": 3.6,
+        "ve": 0.1106,
+        "prob_mercado": 0.2603
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2359,
+        "cuota": 4.17,
+        "ve": -0.0163,
+        "prob_mercado": 0.2247
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Bayer Leverkusen",
+        "prob": 0.4556,
+        "cuota": 1.82,
+        "ve": -0.1708,
+        "prob_mercado": 0.5149
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Werder Bremen o empate",
+        "prob": 0.5444,
+        "cuota": 1.93,
+        "ve": 0.0518,
+        "prob_mercado": 0.4851
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Bayer Leverkusen o empate",
+        "prob": 0.6915,
+        "cuota": 1.27,
+        "ve": -0.1239,
+        "prob_mercado": 0.7397
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7641,
+        "cuota": 1.21,
+        "ve": -0.0763,
+        "prob_mercado": 0.7753
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6407,
+        "cuota": 1.35,
+        "ve": -0.1351,
+        "prob_mercado": 0.6946
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3593,
+        "cuota": 3.07,
+        "ve": 0.1031,
+        "prob_mercado": 0.3054
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Mainz 05",
+      "visitante": "Freiburg",
+      "inicio": "2026-12-13T14:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Mainz 05",
+        "prob": 0.4027,
+        "cuota": 2.35,
+        "ve": -0.0537,
+        "prob_mercado": 0.3982
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2707,
+        "cuota": 3.48,
+        "ve": -0.058,
+        "prob_mercado": 0.2689
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Freiburg",
+        "prob": 0.3266,
+        "cuota": 2.81,
+        "ve": -0.0823,
+        "prob_mercado": 0.333
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Mainz 05 o empate",
+        "prob": 0.6734,
+        "cuota": 1.4,
+        "ve": -0.0554,
+        "prob_mercado": 0.667
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Freiburg o empate",
+        "prob": 0.5973,
+        "cuota": 1.55,
+        "ve": -0.0714,
+        "prob_mercado": 0.6018
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7293,
+        "cuota": 1.28,
+        "ve": -0.0667,
+        "prob_mercado": 0.7311
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4972,
+        "cuota": 1.69,
+        "ve": -0.1597,
+        "prob_mercado": 0.5529
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5028,
+        "cuota": 2.09,
+        "ve": 0.0509,
+        "prob_mercado": 0.4471
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Hoffenheim",
+      "visitante": "Bayern Múnich",
+      "inicio": "2026-12-13T16:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Hoffenheim",
+        "prob": 0.1623,
+        "cuota": 3.84,
+        "ve": -0.3768,
+        "prob_mercado": 0.2435
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1784,
+        "cuota": 4.27,
+        "ve": -0.2382,
+        "prob_mercado": 0.219
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Bayern Múnich",
+        "prob": 0.6593,
+        "cuota": 1.74,
+        "ve": 0.1472,
+        "prob_mercado": 0.5375
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Hoffenheim o empate",
+        "prob": 0.3407,
+        "cuota": 2.02,
+        "ve": -0.3112,
+        "prob_mercado": 0.4625
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Bayern Múnich o empate",
+        "prob": 0.8377,
+        "cuota": 1.24,
+        "ve": 0.0356,
+        "prob_mercado": 0.7565
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8216,
+        "cuota": 1.2,
+        "ve": -0.0162,
+        "prob_mercado": 0.781
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.7395,
+        "cuota": 1.28,
+        "ve": -0.0534,
+        "prob_mercado": 0.7305
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.2605,
+        "cuota": 3.47,
+        "ve": -0.0961,
+        "prob_mercado": 0.2695
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.5382,
+      "cuota": 1.97,
+      "ve": 0.0625,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Paderborn",
+        "visitante": "Elversberg",
+        "inicio": "2026-12-12T14:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Paderborn o empate",
+        "prob": 0.7993,
+        "cuota": 1.41,
+        "ve": 0.1306,
+        "prob_mercado": 0.6636
+       },
+       {
+        "fecha": "2026-12-13",
+        "local": "Mainz 05",
+        "visitante": "Freiburg",
+        "inicio": "2026-12-13T14:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Mainz 05 o empate",
+        "prob": 0.6734,
+        "cuota": 1.4,
+        "ve": -0.0554,
+        "prob_mercado": 0.667
+       }
+      ]
+     },
+     {
+      "prob": 0.3325,
+      "cuota": 3.02,
+      "ve": 0.0042,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Paderborn",
+        "visitante": "Elversberg",
+        "inicio": "2026-12-12T14:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Paderborn o empate",
+        "prob": 0.7993,
+        "cuota": 1.41,
+        "ve": 0.1306,
+        "prob_mercado": 0.6636
+       },
+       {
+        "fecha": "2026-12-13",
+        "local": "Mainz 05",
+        "visitante": "Freiburg",
+        "inicio": "2026-12-13T14:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Mainz 05 o empate",
+        "prob": 0.6734,
+        "cuota": 1.4,
+        "ve": -0.0554,
+        "prob_mercado": 0.667
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Borussia Dortmund",
+        "visitante": "Augsburg",
+        "inicio": "2026-12-12T14:30:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Borussia Dortmund",
+        "prob": 0.6177,
+        "cuota": 1.53,
+        "ve": -0.0549,
+        "prob_mercado": 0.6136
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 226,
       "aciertos": 0.6769911504424779,
       "cuota_media": 1.5421681415929203,
-      "roi": 0.04013274336283187,
-      "roi_min": -0.03944384583156036,
-      "roi_max": 0.1197093325572241
+      "roi": 0.04013274336283185,
+      "roi_min": -0.039443845831560374,
+      "roi_max": 0.11970933255722407
      },
      "valor": {
       "apuestas": 214,
       "aciertos": 0.3177570093457944,
       "cuota_media": 3.213785046728972,
-      "roi": -0.15336448598130845,
+      "roi": -0.1533644859813084,
       "roi_min": -0.30763141051637855,
-      "roi_max": 0.0009024385537616808
+      "roi_max": 0.0009024385537617363
      },
      "doble": {
       "apuestas": 33,
@@ -5118,8 +8109,8 @@
      "Schalke 04"
     ],
     [
-     "Werder Bremen",
-     "Bayer Leverkusen"
+     "FC Köln",
+     "RB Leipzig"
     ],
     [
      "Paderborn",
@@ -5134,20 +8125,20 @@
      "Augsburg"
     ],
     [
+     "Borussia Mönchengladbach",
+     "Eintracht Frankfurt"
+    ],
+    [
+     "Werder Bremen",
+     "Bayer Leverkusen"
+    ],
+    [
      "Mainz 05",
      "Freiburg"
     ],
     [
-     "FC Köln",
-     "RB Leipzig"
-    ],
-    [
      "Hoffenheim",
      "Bayern Múnich"
-    ],
-    [
-     "Borussia Mönchengladbach",
-     "Eintracht Frankfurt"
     ],
     [
      "Bayer Leverkusen",
@@ -5166,20 +8157,20 @@
      "Hamburger SV"
     ],
     [
-     "Union Berlin",
-     "Hoffenheim"
+     "Augsburg",
+     "Paderborn"
     ],
     [
      "RB Leipzig",
      "Borussia Dortmund"
     ],
     [
-     "Mainz 05",
-     "FC Köln"
+     "Union Berlin",
+     "Hoffenheim"
     ],
     [
-     "Augsburg",
-     "Paderborn"
+     "Mainz 05",
+     "FC Köln"
     ],
     [
      "Freiburg",
@@ -5908,7 +8899,7 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-12",
+     "fecha": "2026-12-11",
      "local": "Hamburger SV",
      "visitante": "Schalke 04",
      "pendiente": false,
@@ -5920,6 +8911,14 @@
       1.85,
       2.11
      ],
+     "inicio": "2026-12-11T19:30:00Z",
+     "cuotas": {
+      "c1": 2.22,
+      "cx": 3.48,
+      "c2": 3.03,
+      "co25": 1.7,
+      "cu25": 2.08
+     },
      "lh": 1.5763,
      "la": 0.8723,
      "p1": 0.5337,
@@ -5932,26 +8931,34 @@
     },
     {
      "fecha": "2026-12-12",
-     "local": "Werder Bremen",
-     "visitante": "Bayer Leverkusen",
+     "local": "FC Köln",
+     "visitante": "RB Leipzig",
      "pendiente": false,
      "córners": [
-      4.27,
-      5.42
+      5.35,
+      4.85
      ],
      "tarjetas": [
-      2.22,
-      1.98
+      1.82,
+      1.97
      ],
-     "lh": 1.475,
-     "la": 1.8256,
-     "p1": 0.3085,
-     "px": 0.2359,
-     "p2": 0.4556,
-     "o25": 0.6407,
-     "btts": 0.6516,
+     "inicio": "2026-12-12T14:30:00Z",
+     "cuotas": {
+      "c1": 3.54,
+      "cx": 4.04,
+      "c2": 1.86,
+      "co25": 1.37,
+      "cu25": 2.98
+     },
+     "lh": 1.5618,
+     "la": 1.6834,
+     "p1": 0.3534,
+     "px": 0.2415,
+     "p2": 0.405,
+     "o25": 0.6294,
+     "btts": 0.6482,
      "marcador": "1-1",
-     "p_marcador": 0.1039
+     "p_marcador": 0.1072
     },
     {
      "fecha": "2026-12-12",
@@ -5966,6 +8973,14 @@
       1.72,
       1.87
      ],
+     "inicio": "2026-12-12T14:30:00Z",
+     "cuotas": {
+      "c1": 2.29,
+      "cx": 3.7,
+      "c2": 2.79,
+      "co25": 1.49,
+      "cu25": 2.53
+     },
      "lh": 2.3222,
      "la": 1.3007,
      "p1": 0.5987,
@@ -5989,6 +9004,14 @@
       1.82,
       2.28
      ],
+     "inicio": "2026-12-12T14:30:00Z",
+     "cuotas": {
+      "c1": 1.38,
+      "cx": 5.19,
+      "c2": 6.61,
+      "co25": 1.36,
+      "cu25": 3.01
+     },
      "lh": 2.1862,
      "la": 1.0184,
      "p1": 0.6351,
@@ -6012,6 +9035,14 @@
       1.78,
       2.04
      ],
+     "inicio": "2026-12-12T14:30:00Z",
+     "cuotas": {
+      "c1": 1.53,
+      "cx": 4.69,
+      "c2": 5.04,
+      "co25": 1.37,
+      "cu25": 2.95
+     },
      "lh": 2.1363,
      "la": 1.0503,
      "p1": 0.6177,
@@ -6021,75 +9052,6 @@
      "btts": 0.5777,
      "marcador": "2-1",
      "p_marcador": 0.099
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Mainz 05",
-     "visitante": "Freiburg",
-     "pendiente": false,
-     "córners": [
-      4.98,
-      3.74
-     ],
-     "tarjetas": [
-      2.0,
-      1.94
-     ],
-     "lh": 1.4135,
-     "la": 1.2493,
-     "p1": 0.4027,
-     "px": 0.2707,
-     "p2": 0.3266,
-     "o25": 0.4972,
-     "btts": 0.5455,
-     "marcador": "1-1",
-     "p_marcador": 0.1289
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "FC Köln",
-     "visitante": "RB Leipzig",
-     "pendiente": false,
-     "córners": [
-      5.35,
-      4.85
-     ],
-     "tarjetas": [
-      1.82,
-      1.97
-     ],
-     "lh": 1.5618,
-     "la": 1.6834,
-     "p1": 0.3534,
-     "px": 0.2415,
-     "p2": 0.405,
-     "o25": 0.6294,
-     "btts": 0.6482,
-     "marcador": "1-1",
-     "p_marcador": 0.1072
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Hoffenheim",
-     "visitante": "Bayern Múnich",
-     "pendiente": false,
-     "córners": [
-      4.75,
-      5.51
-     ],
-     "tarjetas": [
-      1.87,
-      1.71
-     ],
-     "lh": 1.2551,
-     "la": 2.5979,
-     "p1": 0.1623,
-     "px": 0.1784,
-     "p2": 0.6593,
-     "o25": 0.7395,
-     "btts": 0.6649,
-     "marcador": "1-2",
-     "p_marcador": 0.0899
     },
     {
      "fecha": "2026-12-12",
@@ -6104,6 +9066,14 @@
       1.94,
       1.99
      ],
+     "inicio": "2026-12-12T17:30:00Z",
+     "cuotas": {
+      "c1": 2.88,
+      "cx": 3.84,
+      "c2": 2.18,
+      "co25": 1.36,
+      "cu25": 2.97
+     },
      "lh": 1.6696,
      "la": 1.8423,
      "p1": 0.3496,
@@ -6113,6 +9083,99 @@
      "btts": 0.6873,
      "marcador": "1-1",
      "p_marcador": 0.0961
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Werder Bremen",
+     "visitante": "Bayer Leverkusen",
+     "pendiente": false,
+     "córners": [
+      4.27,
+      5.42
+     ],
+     "tarjetas": [
+      2.22,
+      1.98
+     ],
+     "inicio": "2026-12-13T18:30:00Z",
+     "cuotas": {
+      "c1": 3.6,
+      "cx": 4.17,
+      "c2": 1.82,
+      "co25": 1.35,
+      "cu25": 3.07
+     },
+     "lh": 1.475,
+     "la": 1.8256,
+     "p1": 0.3085,
+     "px": 0.2359,
+     "p2": 0.4556,
+     "o25": 0.6407,
+     "btts": 0.6516,
+     "marcador": "1-1",
+     "p_marcador": 0.1039
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Mainz 05",
+     "visitante": "Freiburg",
+     "pendiente": false,
+     "córners": [
+      4.98,
+      3.74
+     ],
+     "tarjetas": [
+      2.0,
+      1.94
+     ],
+     "inicio": "2026-12-13T14:30:00Z",
+     "cuotas": {
+      "c1": 2.35,
+      "cx": 3.48,
+      "c2": 2.81,
+      "co25": 1.69,
+      "cu25": 2.09
+     },
+     "lh": 1.4135,
+     "la": 1.2493,
+     "p1": 0.4027,
+     "px": 0.2707,
+     "p2": 0.3266,
+     "o25": 0.4972,
+     "btts": 0.5455,
+     "marcador": "1-1",
+     "p_marcador": 0.1289
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Hoffenheim",
+     "visitante": "Bayern Múnich",
+     "pendiente": false,
+     "córners": [
+      4.75,
+      5.51
+     ],
+     "tarjetas": [
+      1.87,
+      1.71
+     ],
+     "inicio": "2026-12-13T16:30:00Z",
+     "cuotas": {
+      "c1": 3.84,
+      "cx": 4.27,
+      "c2": 1.74,
+      "co25": 1.28,
+      "cu25": 3.47
+     },
+     "lh": 1.2551,
+     "la": 2.5979,
+     "p1": 0.1623,
+     "px": 0.1784,
+     "p2": 0.6593,
+     "o25": 0.7395,
+     "btts": 0.6649,
+     "marcador": "1-2",
+     "p_marcador": 0.0899
     },
     {
      "fecha": "2026-12-19",
@@ -6208,26 +9271,26 @@
     },
     {
      "fecha": "2026-12-19",
-     "local": "Union Berlin",
-     "visitante": "Hoffenheim",
+     "local": "Augsburg",
+     "visitante": "Paderborn",
      "pendiente": false,
      "córners": [
-      5.15,
-      4.87
+      5.69,
+      4.25
      ],
      "tarjetas": [
       1.88,
-      2.05
+      1.78
      ],
-     "lh": 1.3872,
-     "la": 1.5906,
-     "p1": 0.3287,
-     "px": 0.2531,
-     "p2": 0.4182,
-     "o25": 0.5718,
-     "btts": 0.6026,
+     "lh": 1.6015,
+     "la": 1.1709,
+     "p1": 0.4681,
+     "px": 0.2585,
+     "p2": 0.2734,
+     "o25": 0.5239,
+     "btts": 0.5563,
      "marcador": "1-1",
-     "p_marcador": 0.1175
+     "p_marcador": 0.1227
     },
     {
      "fecha": "2026-12-19",
@@ -6254,6 +9317,29 @@
     },
     {
      "fecha": "2026-12-19",
+     "local": "Union Berlin",
+     "visitante": "Hoffenheim",
+     "pendiente": false,
+     "córners": [
+      5.15,
+      4.87
+     ],
+     "tarjetas": [
+      1.88,
+      2.05
+     ],
+     "lh": 1.3872,
+     "la": 1.5906,
+     "p1": 0.3287,
+     "px": 0.2531,
+     "p2": 0.4182,
+     "o25": 0.5718,
+     "btts": 0.6026,
+     "marcador": "1-1",
+     "p_marcador": 0.1175
+    },
+    {
+     "fecha": "2026-12-19",
      "local": "Mainz 05",
      "visitante": "FC Köln",
      "pendiente": false,
@@ -6274,29 +9360,6 @@
      "btts": 0.5581,
      "marcador": "1-1",
      "p_marcador": 0.1234
-    },
-    {
-     "fecha": "2026-12-19",
-     "local": "Augsburg",
-     "visitante": "Paderborn",
-     "pendiente": false,
-     "córners": [
-      5.69,
-      4.25
-     ],
-     "tarjetas": [
-      1.88,
-      1.78
-     ],
-     "lh": 1.6015,
-     "la": 1.1709,
-     "p1": 0.4681,
-     "px": 0.2585,
-     "p2": 0.2734,
-     "o25": 0.5239,
-     "btts": 0.5563,
-     "marcador": "1-1",
-     "p_marcador": 0.1227
     },
     {
      "fecha": "2026-12-19",
@@ -6604,47 +9667,47 @@
     "hasta": "2026-12-06",
     "mercados": {
      "1X2": {
-      "modelo": 0.5852089835351469,
-      "base": 0.6487571231455483,
-      "logloss_modelo": 0.9853030487002054,
+      "modelo": 0.5852089835344975,
+      "base": 0.6487571231455486,
+      "logloss_modelo": 0.9853030486993685,
       "logloss_base": 1.0725273813988128,
-      "mejora": 0.09795366762569546,
+      "mejora": 0.09795366762669688,
       "mercado": 0.5737135552005309
      },
      "Más de 2.5": {
-      "modelo": 0.22642650409202628,
+      "modelo": 0.22642650409211798,
       "base": 0.2264031208913371,
-      "mejora": -0.00010328126483916122
+      "mejora": -0.00010328126524417058
      },
      "Ambos anotan": {
-      "modelo": 0.23691223237895562,
+      "modelo": 0.23691223237907905,
       "base": 0.23533002259544594,
-      "mejora": -0.006723365621009725
+      "mejora": -0.006723365621534194
      },
      "Córners más de 9.5": {
       "partidos": 302,
       "linea": 9.5,
-      "modelo": 0.24317558566134215,
+      "modelo": 0.2431755856613421,
       "base": 0.250080258437043,
       "prob_media": 0.5014038066651889,
       "frecuencia_real": 0.5264900662251656,
-      "mejora": 0.027609827416421595
+      "mejora": 0.027609827416421817
      },
      "Tarjetas más de 4.5": {
       "partidos": 302,
       "linea": 4.5,
-      "modelo": 0.21699901792576654,
-      "base": 0.21548113430608026,
-      "prob_media": 0.3714354621228018,
+      "modelo": 0.21699901792576662,
+      "base": 0.21548113430608024,
+      "prob_media": 0.3714354621228017,
       "frecuencia_real": 0.31125827814569534,
-      "mejora": -0.007044160151534085
+      "mejora": -0.007044160151534751
      }
     },
     "acierto_1x2": 0.5405405405405406,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 180,
-     "roi": -0.1716111111111111,
+     "roi": -0.17161111111111108,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -6697,23 +9760,990 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2026-12-14",
+      "local": "Juventus",
+      "visitante": "Monza",
+      "inicio": "2026-12-14T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Juventus",
+      "prob": 0.7195,
+      "cuota": 1.41,
+      "ve": 0.0145,
+      "prob_mercado": 0.668
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Cagliari",
+      "visitante": "Venezia",
+      "inicio": "2026-12-12T14:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Cagliari o empate",
+      "prob": 0.6992,
+      "cuota": 1.43,
+      "ve": -0.0005,
+      "prob_mercado": 0.6572
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Lecce",
+      "visitante": "Sassuolo",
+      "inicio": "2026-12-12T17:00:00Z",
+      "mercado": "X2",
+      "etiqueta": "Sassuolo o empate",
+      "prob": 0.6627,
+      "cuota": 1.49,
+      "ve": -0.0152,
+      "prob_mercado": 0.6318
+     },
+     {
+      "fecha": "2026-12-11",
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "inicio": "2026-12-11T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6658,
+      "cuota": 1.55,
+      "ve": 0.032,
+      "prob_mercado": 0.6046
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Napoli",
+      "visitante": "Milan",
+      "inicio": "2026-12-13T19:45:00Z",
+      "mercado": "X2",
+      "etiqueta": "Milan o empate",
+      "prob": 0.562,
+      "cuota": 1.61,
+      "ve": -0.0925,
+      "prob_mercado": 0.5822
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lazio",
+      "visitante": "Roma",
+      "inicio": "2026-12-13T11:30:00Z",
+      "mercado": "1X",
+      "etiqueta": "Lazio o empate",
+      "prob": 0.5708,
+      "cuota": 1.75,
+      "ve": 0.0014,
+      "prob_mercado": 0.5352
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2026-12-13",
+      "local": "Parma",
+      "visitante": "Fiorentina",
+      "inicio": "2026-12-13T17:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Parma",
+      "prob": 0.2993,
+      "cuota": 5.45,
+      "ve": 0.6312,
+      "prob_mercado": 0.1722
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Como",
+      "visitante": "Bologna",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Bologna",
+      "prob": 0.2494,
+      "cuota": 5.54,
+      "ve": 0.3817,
+      "prob_mercado": 0.1699
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Lecce",
+      "visitante": "Sassuolo",
+      "inicio": "2026-12-12T17:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5694,
+      "cuota": 2.0,
+      "ve": 0.1388,
+      "prob_mercado": 0.4681
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Napoli",
+      "visitante": "Milan",
+      "inicio": "2026-12-13T19:45:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.575,
+      "cuota": 1.98,
+      "ve": 0.1385,
+      "prob_mercado": 0.4706
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lazio",
+      "visitante": "Roma",
+      "inicio": "2026-12-13T11:30:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.4949,
+      "cuota": 2.29,
+      "ve": 0.1333,
+      "prob_mercado": 0.4083
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Atalanta",
+      "visitante": "Genoa",
+      "inicio": "2026-12-14T17:30:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5041,
+      "cuota": 2.16,
+      "ve": 0.0889,
+      "prob_mercado": 0.4331
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Cagliari",
+      "visitante": "Venezia",
+      "inicio": "2026-12-12T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Cagliari",
+      "prob": 0.4184,
+      "cuota": 2.59,
+      "ve": 0.0837,
+      "prob_mercado": 0.3627
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Juventus",
+      "visitante": "Monza",
+      "inicio": "2026-12-14T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6258,
+      "cuota": 1.68,
+      "ve": 0.0513,
+      "prob_mercado": 0.5567
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2026-12-11",
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "inicio": "2026-12-11T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Udinese",
+        "prob": 0.314,
+        "cuota": 2.92,
+        "ve": -0.0831,
+        "prob_mercado": 0.3225
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2173,
+        "cuota": 3.69,
+        "ve": -0.1982,
+        "prob_mercado": 0.2552
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Frosinone",
+        "prob": 0.4687,
+        "cuota": 2.23,
+        "ve": 0.0452,
+        "prob_mercado": 0.4223
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Udinese o empate",
+        "prob": 0.5313,
+        "cuota": 1.63,
+        "ve": -0.1339,
+        "prob_mercado": 0.5777
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Frosinone o empate",
+        "prob": 0.686,
+        "cuota": 1.39,
+        "ve": -0.0465,
+        "prob_mercado": 0.6775
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7827,
+        "cuota": 1.26,
+        "ve": -0.0104,
+        "prob_mercado": 0.7448
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6658,
+        "cuota": 1.55,
+        "ve": 0.032,
+        "prob_mercado": 0.6046
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3342,
+        "cuota": 2.37,
+        "ve": -0.2079,
+        "prob_mercado": 0.3954
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Cagliari",
+      "visitante": "Venezia",
+      "inicio": "2026-12-12T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Cagliari",
+        "prob": 0.4184,
+        "cuota": 2.59,
+        "ve": 0.0837,
+        "prob_mercado": 0.3627
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2808,
+        "cuota": 3.19,
+        "ve": -0.1042,
+        "prob_mercado": 0.2945
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Venezia",
+        "prob": 0.3008,
+        "cuota": 2.74,
+        "ve": -0.1758,
+        "prob_mercado": 0.3428
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6992,
+        "cuota": 1.43,
+        "ve": -0.0005,
+        "prob_mercado": 0.6572
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Venezia o empate",
+        "prob": 0.5816,
+        "cuota": 1.47,
+        "ve": -0.1427,
+        "prob_mercado": 0.6373
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7192,
+        "cuota": 1.33,
+        "ve": -0.0424,
+        "prob_mercado": 0.7055
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3841,
+        "cuota": 2.03,
+        "ve": -0.2203,
+        "prob_mercado": 0.4615
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6159,
+        "cuota": 1.74,
+        "ve": 0.0717,
+        "prob_mercado": 0.5385
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Lecce",
+      "visitante": "Sassuolo",
+      "inicio": "2026-12-12T17:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lecce",
+        "prob": 0.3373,
+        "cuota": 2.55,
+        "ve": -0.1399,
+        "prob_mercado": 0.3682
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2701,
+        "cuota": 3.4,
+        "ve": -0.0817,
+        "prob_mercado": 0.2762
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Sassuolo",
+        "prob": 0.3926,
+        "cuota": 2.64,
+        "ve": 0.0365,
+        "prob_mercado": 0.3556
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lecce o empate",
+        "prob": 0.6074,
+        "cuota": 1.46,
+        "ve": -0.1149,
+        "prob_mercado": 0.6444
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Sassuolo o empate",
+        "prob": 0.6627,
+        "cuota": 1.49,
+        "ve": -0.0152,
+        "prob_mercado": 0.6318
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7299,
+        "cuota": 1.3,
+        "ve": -0.0532,
+        "prob_mercado": 0.7238
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4306,
+        "cuota": 1.76,
+        "ve": -0.2421,
+        "prob_mercado": 0.5319
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5694,
+        "cuota": 2.0,
+        "ve": 0.1388,
+        "prob_mercado": 0.4681
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Como",
+      "visitante": "Bologna",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Como",
+        "prob": 0.5005,
+        "cuota": 1.59,
+        "ve": -0.2042,
+        "prob_mercado": 0.5919
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2501,
+        "cuota": 3.95,
+        "ve": -0.0121,
+        "prob_mercado": 0.2382
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Bologna",
+        "prob": 0.2494,
+        "cuota": 5.54,
+        "ve": 0.3817,
+        "prob_mercado": 0.1699
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Como o empate",
+        "prob": 0.7506,
+        "cuota": 1.13,
+        "ve": -0.1491,
+        "prob_mercado": 0.8301
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Bologna o empate",
+        "prob": 0.4995,
+        "cuota": 2.31,
+        "ve": 0.1518,
+        "prob_mercado": 0.4081
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7499,
+        "cuota": 1.24,
+        "ve": -0.0736,
+        "prob_mercado": 0.7618
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4684,
+        "cuota": 1.76,
+        "ve": -0.1756,
+        "prob_mercado": 0.5319
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5316,
+        "cuota": 2.0,
+        "ve": 0.0632,
+        "prob_mercado": 0.4681
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lazio",
+      "visitante": "Roma",
+      "inicio": "2026-12-13T11:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lazio",
+        "prob": 0.3199,
+        "cuota": 3.44,
+        "ve": 0.1005,
+        "prob_mercado": 0.2729
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2509,
+        "cuota": 3.58,
+        "ve": -0.1018,
+        "prob_mercado": 0.2623
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Roma",
+        "prob": 0.4292,
+        "cuota": 2.02,
+        "ve": -0.133,
+        "prob_mercado": 0.4648
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lazio o empate",
+        "prob": 0.5708,
+        "cuota": 1.75,
+        "ve": 0.0014,
+        "prob_mercado": 0.5352
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Roma o empate",
+        "prob": 0.6801,
+        "cuota": 1.29,
+        "ve": -0.1217,
+        "prob_mercado": 0.7271
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7491,
+        "cuota": 1.27,
+        "ve": -0.0466,
+        "prob_mercado": 0.7377
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5051,
+        "cuota": 1.58,
+        "ve": -0.2019,
+        "prob_mercado": 0.5917
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4949,
+        "cuota": 2.29,
+        "ve": 0.1333,
+        "prob_mercado": 0.4083
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Napoli",
+      "visitante": "Milan",
+      "inicio": "2026-12-13T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Napoli",
+        "prob": 0.438,
+        "cuota": 2.25,
+        "ve": -0.0145,
+        "prob_mercado": 0.4178
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2684,
+        "cuota": 3.37,
+        "ve": -0.0955,
+        "prob_mercado": 0.2789
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Milan",
+        "prob": 0.2936,
+        "cuota": 3.1,
+        "ve": -0.0898,
+        "prob_mercado": 0.3032
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Napoli o empate",
+        "prob": 0.7064,
+        "cuota": 1.35,
+        "ve": -0.0469,
+        "prob_mercado": 0.6968
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Milan o empate",
+        "prob": 0.562,
+        "cuota": 1.61,
+        "ve": -0.0925,
+        "prob_mercado": 0.5822
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7316,
+        "cuota": 1.3,
+        "ve": -0.0462,
+        "prob_mercado": 0.7211
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.425,
+        "cuota": 1.76,
+        "ve": -0.252,
+        "prob_mercado": 0.5294
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.575,
+        "cuota": 1.98,
+        "ve": 0.1385,
+        "prob_mercado": 0.4706
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Inter",
+      "visitante": "Torino",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Inter",
+        "prob": 0.7597,
+        "cuota": 1.23,
+        "ve": -0.0656,
+        "prob_mercado": 0.7638
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1406,
+        "cuota": 6.56,
+        "ve": -0.0777,
+        "prob_mercado": 0.1432
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Torino",
+        "prob": 0.0996,
+        "cuota": 10.11,
+        "ve": 0.007,
+        "prob_mercado": 0.0929
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Inter o empate",
+        "prob": 0.9003,
+        "cuota": 1.04,
+        "ve": -0.0675,
+        "prob_mercado": 0.9071
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Torino o empate",
+        "prob": 0.2402,
+        "cuota": 3.98,
+        "ve": -0.0444,
+        "prob_mercado": 0.2362
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8593,
+        "cuota": 1.1,
+        "ve": -0.0577,
+        "prob_mercado": 0.8568
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.7089,
+        "cuota": 1.37,
+        "ve": -0.0288,
+        "prob_mercado": 0.6836
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.2911,
+        "cuota": 2.96,
+        "ve": -0.1383,
+        "prob_mercado": 0.3164
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Parma",
+      "visitante": "Fiorentina",
+      "inicio": "2026-12-13T17:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Parma",
+        "prob": 0.2993,
+        "cuota": 5.45,
+        "ve": 0.6312,
+        "prob_mercado": 0.1722
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.273,
+        "cuota": 4.15,
+        "ve": 0.133,
+        "prob_mercado": 0.2262
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Fiorentina",
+        "prob": 0.4277,
+        "cuota": 1.56,
+        "ve": -0.3328,
+        "prob_mercado": 0.6016
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Parma o empate",
+        "prob": 0.5723,
+        "cuota": 2.36,
+        "ve": 0.3483,
+        "prob_mercado": 0.3984
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Fiorentina o empate",
+        "prob": 0.7007,
+        "cuota": 1.13,
+        "ve": -0.2055,
+        "prob_mercado": 0.8278
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.727,
+        "cuota": 1.21,
+        "ve": -0.1183,
+        "prob_mercado": 0.7738
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4106,
+        "cuota": 1.7,
+        "ve": -0.302,
+        "prob_mercado": 0.5515
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5894,
+        "cuota": 2.09,
+        "ve": 0.2318,
+        "prob_mercado": 0.4485
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Atalanta",
+      "visitante": "Genoa",
+      "inicio": "2026-12-14T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Atalanta",
+        "prob": 0.5436,
+        "cuota": 1.79,
+        "ve": -0.027,
+        "prob_mercado": 0.5243
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2365,
+        "cuota": 3.81,
+        "ve": -0.0989,
+        "prob_mercado": 0.2463
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Genoa",
+        "prob": 0.2199,
+        "cuota": 4.09,
+        "ve": -0.1006,
+        "prob_mercado": 0.2294
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Atalanta o empate",
+        "prob": 0.7801,
+        "cuota": 1.22,
+        "ve": -0.05,
+        "prob_mercado": 0.7706
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Genoa o empate",
+        "prob": 0.4564,
+        "cuota": 1.97,
+        "ve": -0.0997,
+        "prob_mercado": 0.4757
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7635,
+        "cuota": 1.25,
+        "ve": -0.0494,
+        "prob_mercado": 0.7537
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4959,
+        "cuota": 1.65,
+        "ve": -0.1818,
+        "prob_mercado": 0.5669
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5041,
+        "cuota": 2.16,
+        "ve": 0.0889,
+        "prob_mercado": 0.4331
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-14",
+      "local": "Juventus",
+      "visitante": "Monza",
+      "inicio": "2026-12-14T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Juventus",
+        "prob": 0.7195,
+        "cuota": 1.41,
+        "ve": 0.0145,
+        "prob_mercado": 0.668
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1654,
+        "cuota": 4.73,
+        "ve": -0.2177,
+        "prob_mercado": 0.1991
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Monza",
+        "prob": 0.1151,
+        "cuota": 7.09,
+        "ve": -0.1839,
+        "prob_mercado": 0.1328
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Juventus o empate",
+        "prob": 0.8849,
+        "cuota": 1.09,
+        "ve": -0.0388,
+        "prob_mercado": 0.8672
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Monza o empate",
+        "prob": 0.2805,
+        "cuota": 2.84,
+        "ve": -0.2042,
+        "prob_mercado": 0.332
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8346,
+        "cuota": 1.18,
+        "ve": -0.0184,
+        "prob_mercado": 0.8009
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6258,
+        "cuota": 1.68,
+        "ve": 0.0513,
+        "prob_mercado": 0.5567
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3742,
+        "cuota": 2.11,
+        "ve": -0.2104,
+        "prob_mercado": 0.4433
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.5031,
+      "cuota": 2.02,
+      "ve": 0.0143,
+      "patas": [
+       {
+        "fecha": "2026-12-14",
+        "local": "Juventus",
+        "visitante": "Monza",
+        "inicio": "2026-12-14T19:45:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Juventus",
+        "prob": 0.7195,
+        "cuota": 1.41,
+        "ve": 0.0145,
+        "prob_mercado": 0.668
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Cagliari",
+        "visitante": "Venezia",
+        "inicio": "2026-12-12T14:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6992,
+        "cuota": 1.43,
+        "ve": -0.0005,
+        "prob_mercado": 0.6572
+       }
+      ]
+     },
+     {
+      "prob": 0.3334,
+      "cuota": 3.0,
+      "ve": 0.0016,
+      "patas": [
+       {
+        "fecha": "2026-12-14",
+        "local": "Juventus",
+        "visitante": "Monza",
+        "inicio": "2026-12-14T19:45:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Juventus",
+        "prob": 0.7195,
+        "cuota": 1.41,
+        "ve": 0.0145,
+        "prob_mercado": 0.668
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Cagliari",
+        "visitante": "Venezia",
+        "inicio": "2026-12-12T14:00:00Z",
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6992,
+        "cuota": 1.43,
+        "ve": -0.0005,
+        "prob_mercado": 0.6572
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Lecce",
+        "visitante": "Sassuolo",
+        "inicio": "2026-12-12T17:00:00Z",
+        "mercado": "X2",
+        "etiqueta": "Sassuolo o empate",
+        "prob": 0.6627,
+        "cuota": 1.49,
+        "ve": -0.0152,
+        "prob_mercado": 0.6318
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 284,
       "aciertos": 0.5809859154929577,
-      "cuota_media": 1.5535915492957748,
-      "roi": -0.10528169014084507,
-      "roi_min": -0.18002780696431497,
-      "roi_max": -0.03053557331737515
+      "cuota_media": 1.5535915492957746,
+      "roi": -0.10528169014084508,
+      "roi_min": -0.180027806964315,
+      "roi_max": -0.030535573317375164
      },
      "valor": {
       "apuestas": 312,
       "aciertos": 0.3269230769230769,
       "cuota_media": 3.464967948717949,
-      "roi": -0.013878205128205133,
+      "roi": -0.01387820512820514,
       "roi_min": -0.16084976724286307,
       "roi_max": 0.13309335698645278
      },
@@ -7193,48 +11223,48 @@
    },
    "restantes": [
     [
-     "Napoli",
-     "Milan"
-    ],
-    [
-     "Como",
-     "Bologna"
-    ],
-    [
-     "Lecce",
-     "Sassuolo"
-    ],
-    [
-     "Parma",
-     "Fiorentina"
-    ],
-    [
      "Udinese",
      "Frosinone"
-    ],
-    [
-     "Inter",
-     "Torino"
-    ],
-    [
-     "Juventus",
-     "Monza"
-    ],
-    [
-     "Atalanta",
-     "Genoa"
-    ],
-    [
-     "Lazio",
-     "Roma"
     ],
     [
      "Cagliari",
      "Venezia"
     ],
     [
-     "Fiorentina",
+     "Lecce",
+     "Sassuolo"
+    ],
+    [
+     "Como",
      "Bologna"
+    ],
+    [
+     "Lazio",
+     "Roma"
+    ],
+    [
+     "Napoli",
+     "Milan"
+    ],
+    [
+     "Inter",
+     "Torino"
+    ],
+    [
+     "Parma",
+     "Fiorentina"
+    ],
+    [
+     "Atalanta",
+     "Genoa"
+    ],
+    [
+     "Juventus",
+     "Monza"
+    ],
+    [
+     "Venezia",
+     "Monza"
     ],
     [
      "Torino",
@@ -7249,8 +11279,8 @@
      "Udinese"
     ],
     [
-     "Venezia",
-     "Monza"
+     "Fiorentina",
+     "Bologna"
     ],
     [
      "Milan",
@@ -8155,99 +12185,7 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-13",
-     "local": "Napoli",
-     "visitante": "Milan",
-     "pendiente": false,
-     "córners": [
-      5.52,
-      3.5
-     ],
-     "tarjetas": [
-      1.54,
-      1.95
-     ],
-     "lh": 1.3386,
-     "la": 1.041,
-     "p1": 0.438,
-     "px": 0.2684,
-     "p2": 0.2936,
-     "o25": 0.425,
-     "btts": 0.4744,
-     "marcador": "1-0",
-     "p_marcador": 0.1268
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Como",
-     "visitante": "Bologna",
-     "pendiente": false,
-     "córners": [
-      5.07,
-      3.59
-     ],
-     "tarjetas": [
-      1.89,
-      2.17
-     ],
-     "lh": 1.5429,
-     "la": 1.0051,
-     "p1": 0.5005,
-     "px": 0.2501,
-     "p2": 0.2494,
-     "o25": 0.4684,
-     "btts": 0.4958,
-     "marcador": "1-0",
-     "p_marcador": 0.1234
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Lecce",
-     "visitante": "Sassuolo",
-     "pendiente": false,
-     "córners": [
-      5.47,
-      4.09
-     ],
-     "tarjetas": [
-      1.84,
-      1.93
-     ],
-     "lh": 1.1435,
-     "la": 1.2576,
-     "p1": 0.3373,
-     "px": 0.2701,
-     "p2": 0.3926,
-     "o25": 0.4306,
-     "btts": 0.4847,
-     "marcador": "1-1",
-     "p_marcador": 0.1274
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Parma",
-     "visitante": "Fiorentina",
-     "pendiente": false,
-     "córners": [
-      4.34,
-      4.81
-     ],
-     "tarjetas": [
-      1.84,
-      2.09
-     ],
-     "lh": 1.0315,
-     "la": 1.2934,
-     "p1": 0.2993,
-     "px": 0.273,
-     "p2": 0.4277,
-     "o25": 0.4106,
-     "btts": 0.4641,
-     "marcador": "0-1",
-     "p_marcador": 0.1294
-    },
-    {
-     "fecha": "2026-12-13",
+     "fecha": "2026-12-11",
      "local": "Udinese",
      "visitante": "Frosinone",
      "pendiente": false,
@@ -8259,6 +12197,14 @@
       1.82,
       1.78
      ],
+     "inicio": "2026-12-11T19:45:00Z",
+     "cuotas": {
+      "c1": 2.92,
+      "cx": 3.69,
+      "c2": 2.23,
+      "co25": 1.55,
+      "cu25": 2.37
+     },
      "lh": 1.5267,
      "la": 1.9022,
      "p1": 0.314,
@@ -8270,73 +12216,97 @@
      "p_marcador": 0.092
     },
     {
-     "fecha": "2026-12-13",
-     "local": "Inter",
-     "visitante": "Torino",
+     "fecha": "2026-12-12",
+     "local": "Cagliari",
+     "visitante": "Venezia",
      "pendiente": false,
      "córners": [
-      6.35,
-      3.08
+      5.07,
+      4.3
      ],
      "tarjetas": [
-      1.45,
+      1.69,
       1.86
      ],
-     "lh": 2.7534,
-     "la": 0.9133,
-     "p1": 0.7597,
-     "px": 0.1406,
-     "p2": 0.0996,
-     "o25": 0.7089,
-     "btts": 0.5592,
-     "marcador": "2-0",
-     "p_marcador": 0.0969
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Juventus",
-     "visitante": "Monza",
-     "pendiente": false,
-     "córners": [
-      6.17,
-      3.46
-     ],
-     "tarjetas": [
-      1.52,
-      2.08
-     ],
-     "lh": 2.3891,
-     "la": 0.8383,
-     "p1": 0.7195,
-     "px": 0.1654,
-     "p2": 0.1151,
-     "o25": 0.6258,
-     "btts": 0.5137,
-     "marcador": "2-0",
-     "p_marcador": 0.1132
-    },
-    {
-     "fecha": "2026-12-13",
-     "local": "Atalanta",
-     "visitante": "Genoa",
-     "pendiente": false,
-     "córners": [
-      5.58,
-      3.77
-     ],
-     "tarjetas": [
-      1.79,
-      1.77
-     ],
-     "lh": 1.6849,
-     "la": 0.9725,
-     "p1": 0.5436,
-     "px": 0.2365,
-     "p2": 0.2199,
-     "o25": 0.4959,
-     "btts": 0.5039,
+     "inicio": "2026-12-12T14:00:00Z",
+     "cuotas": {
+      "c1": 2.59,
+      "cx": 3.19,
+      "c2": 2.74,
+      "co25": 2.03,
+      "cu25": 1.74
+     },
+     "lh": 1.2303,
+     "la": 0.995,
+     "p1": 0.4184,
+     "px": 0.2808,
+     "p2": 0.3008,
+     "o25": 0.3841,
+     "btts": 0.4431,
      "marcador": "1-0",
-     "p_marcador": 0.1207
+     "p_marcador": 0.1359
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Lecce",
+     "visitante": "Sassuolo",
+     "pendiente": false,
+     "córners": [
+      5.47,
+      4.09
+     ],
+     "tarjetas": [
+      1.84,
+      1.93
+     ],
+     "inicio": "2026-12-12T17:00:00Z",
+     "cuotas": {
+      "c1": 2.55,
+      "cx": 3.4,
+      "c2": 2.64,
+      "co25": 1.76,
+      "cu25": 2.0
+     },
+     "lh": 1.1435,
+     "la": 1.2576,
+     "p1": 0.3373,
+     "px": 0.2701,
+     "p2": 0.3926,
+     "o25": 0.4306,
+     "btts": 0.4847,
+     "marcador": "1-1",
+     "p_marcador": 0.1274
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Como",
+     "visitante": "Bologna",
+     "pendiente": false,
+     "córners": [
+      5.07,
+      3.59
+     ],
+     "tarjetas": [
+      1.89,
+      2.17
+     ],
+     "inicio": "2026-12-12T19:45:00Z",
+     "cuotas": {
+      "c1": 1.59,
+      "cx": 3.95,
+      "c2": 5.54,
+      "co25": 1.76,
+      "cu25": 2.0
+     },
+     "lh": 1.5429,
+     "la": 1.0051,
+     "p1": 0.5005,
+     "px": 0.2501,
+     "p2": 0.2494,
+     "o25": 0.4684,
+     "btts": 0.4958,
+     "marcador": "1-0",
+     "p_marcador": 0.1234
     },
     {
      "fecha": "2026-12-13",
@@ -8351,6 +12321,14 @@
       1.93,
       2.47
      ],
+     "inicio": "2026-12-13T11:30:00Z",
+     "cuotas": {
+      "c1": 3.44,
+      "cx": 3.58,
+      "c2": 2.02,
+      "co25": 1.58,
+      "cu25": 2.29
+     },
      "lh": 1.2286,
      "la": 1.4661,
      "p1": 0.3199,
@@ -8363,49 +12341,181 @@
     },
     {
      "fecha": "2026-12-13",
-     "local": "Cagliari",
-     "visitante": "Venezia",
+     "local": "Napoli",
+     "visitante": "Milan",
      "pendiente": false,
      "córners": [
-      5.07,
-      4.3
+      5.52,
+      3.5
      ],
      "tarjetas": [
-      1.69,
+      1.54,
+      1.95
+     ],
+     "inicio": "2026-12-13T19:45:00Z",
+     "cuotas": {
+      "c1": 2.25,
+      "cx": 3.37,
+      "c2": 3.1,
+      "co25": 1.76,
+      "cu25": 1.98
+     },
+     "lh": 1.3386,
+     "la": 1.041,
+     "p1": 0.438,
+     "px": 0.2684,
+     "p2": 0.2936,
+     "o25": 0.425,
+     "btts": 0.4744,
+     "marcador": "1-0",
+     "p_marcador": 0.1268
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Inter",
+     "visitante": "Torino",
+     "pendiente": false,
+     "córners": [
+      6.35,
+      3.08
+     ],
+     "tarjetas": [
+      1.45,
       1.86
      ],
-     "lh": 1.2303,
-     "la": 0.995,
-     "p1": 0.4184,
-     "px": 0.2808,
-     "p2": 0.3008,
-     "o25": 0.3841,
-     "btts": 0.4431,
+     "inicio": "2026-12-13T14:00:00Z",
+     "cuotas": {
+      "c1": 1.23,
+      "cx": 6.56,
+      "c2": 10.11,
+      "co25": 1.37,
+      "cu25": 2.96
+     },
+     "lh": 2.7534,
+     "la": 0.9133,
+     "p1": 0.7597,
+     "px": 0.1406,
+     "p2": 0.0996,
+     "o25": 0.7089,
+     "btts": 0.5592,
+     "marcador": "2-0",
+     "p_marcador": 0.0969
+    },
+    {
+     "fecha": "2026-12-13",
+     "local": "Parma",
+     "visitante": "Fiorentina",
+     "pendiente": false,
+     "córners": [
+      4.34,
+      4.81
+     ],
+     "tarjetas": [
+      1.84,
+      2.09
+     ],
+     "inicio": "2026-12-13T17:00:00Z",
+     "cuotas": {
+      "c1": 5.45,
+      "cx": 4.15,
+      "c2": 1.56,
+      "co25": 1.7,
+      "cu25": 2.09
+     },
+     "lh": 1.0315,
+     "la": 1.2934,
+     "p1": 0.2993,
+     "px": 0.273,
+     "p2": 0.4277,
+     "o25": 0.4106,
+     "btts": 0.4641,
+     "marcador": "0-1",
+     "p_marcador": 0.1294
+    },
+    {
+     "fecha": "2026-12-14",
+     "local": "Atalanta",
+     "visitante": "Genoa",
+     "pendiente": false,
+     "córners": [
+      5.58,
+      3.77
+     ],
+     "tarjetas": [
+      1.79,
+      1.77
+     ],
+     "inicio": "2026-12-14T17:30:00Z",
+     "cuotas": {
+      "c1": 1.79,
+      "cx": 3.81,
+      "c2": 4.09,
+      "co25": 1.65,
+      "cu25": 2.16
+     },
+     "lh": 1.6849,
+     "la": 0.9725,
+     "p1": 0.5436,
+     "px": 0.2365,
+     "p2": 0.2199,
+     "o25": 0.4959,
+     "btts": 0.5039,
      "marcador": "1-0",
-     "p_marcador": 0.1359
+     "p_marcador": 0.1207
+    },
+    {
+     "fecha": "2026-12-14",
+     "local": "Juventus",
+     "visitante": "Monza",
+     "pendiente": false,
+     "córners": [
+      6.17,
+      3.46
+     ],
+     "tarjetas": [
+      1.52,
+      2.08
+     ],
+     "inicio": "2026-12-14T19:45:00Z",
+     "cuotas": {
+      "c1": 1.41,
+      "cx": 4.73,
+      "c2": 7.09,
+      "co25": 1.68,
+      "cu25": 2.11
+     },
+     "lh": 2.3891,
+     "la": 0.8383,
+     "p1": 0.7195,
+     "px": 0.1654,
+     "p2": 0.1151,
+     "o25": 0.6258,
+     "btts": 0.5137,
+     "marcador": "2-0",
+     "p_marcador": 0.1132
     },
     {
      "fecha": "2026-12-20",
-     "local": "Fiorentina",
-     "visitante": "Bologna",
+     "local": "Venezia",
+     "visitante": "Monza",
      "pendiente": false,
      "córners": [
-      4.7,
-      4.11
+      4.76,
+      4.09
      ],
      "tarjetas": [
-      2.0,
-      2.17
+      1.75,
+      1.94
      ],
-     "lh": 1.2679,
-     "la": 1.4382,
-     "p1": 0.3352,
-     "px": 0.2513,
-     "p2": 0.4135,
-     "o25": 0.5079,
-     "btts": 0.5453,
+     "lh": 1.4325,
+     "la": 1.3065,
+     "p1": 0.4038,
+     "px": 0.25,
+     "p2": 0.3461,
+     "o25": 0.5159,
+     "btts": 0.5524,
      "marcador": "1-1",
-     "p_marcador": 0.1191
+     "p_marcador": 0.1183
     },
     {
      "fecha": "2026-12-20",
@@ -8478,26 +12588,26 @@
     },
     {
      "fecha": "2026-12-20",
-     "local": "Venezia",
-     "visitante": "Monza",
+     "local": "Fiorentina",
+     "visitante": "Bologna",
      "pendiente": false,
      "córners": [
-      4.76,
-      4.09
+      4.7,
+      4.11
      ],
      "tarjetas": [
-      1.75,
-      1.94
+      2.0,
+      2.17
      ],
-     "lh": 1.4325,
-     "la": 1.3065,
-     "p1": 0.4038,
-     "px": 0.25,
-     "p2": 0.3461,
-     "o25": 0.5159,
-     "btts": 0.5524,
+     "lh": 1.2679,
+     "la": 1.4382,
+     "p1": 0.3352,
+     "px": 0.2513,
+     "p2": 0.4135,
+     "o25": 0.5079,
+     "btts": 0.5453,
      "marcador": "1-1",
-     "p_marcador": 0.1183
+     "p_marcador": 0.1191
     },
     {
      "fecha": "2026-12-20",
@@ -8851,47 +12961,47 @@
     "hasta": "2026-12-07",
     "mercados": {
      "1X2": {
-      "modelo": 0.5639112204309941,
+      "modelo": 0.5639112204305948,
       "base": 0.6486827471367619,
-      "logloss_modelo": 0.9542512975334141,
+      "logloss_modelo": 0.9542512975328554,
       "logloss_base": 1.070579644473472,
-      "mejora": 0.13068256721786287,
+      "mejora": 0.13068256721847826,
       "mercado": 0.5548104466093855
      },
      "Más de 2.5": {
-      "modelo": 0.2533306731114739,
+      "modelo": 0.25333067311140667,
       "base": 0.250969582122454,
-      "mejora": -0.009407877118223107
+      "mejora": -0.009407877117955321
      },
      "Ambos anotan": {
-      "modelo": 0.24722364857954252,
+      "modelo": 0.24722364857937137,
       "base": 0.25042573029249904,
-      "mejora": 0.01278655236111903
+      "mejora": 0.012786552361802483
      },
      "Córners más de 9.5": {
       "partidos": 385,
       "linea": 9.5,
       "modelo": 0.2399370918462838,
       "base": 0.24614657509778584,
-      "prob_media": 0.4224289719325759,
+      "prob_media": 0.42242897193257617,
       "frecuencia_real": 0.43116883116883115,
       "mejora": 0.025226770874367088
      },
      "Tarjetas más de 4.5": {
       "partidos": 385,
       "linea": 4.5,
-      "modelo": 0.2043044274327333,
+      "modelo": 0.20430442743272903,
       "base": 0.216023503206359,
-      "prob_media": 0.3563561800559954,
+      "prob_media": 0.35635618005600694,
       "frecuencia_real": 0.3116883116883117,
-      "mejora": 0.054249077529452405
+      "mejora": 0.05424907752947228
      }
     },
     "acierto_1x2": 0.5691906005221932,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 278,
-     "roi": -0.01474820143884892,
+     "roi": -0.014748201438848923,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -8939,25 +13049,908 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Le Havre",
+      "visitante": "Le Mans",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "X2",
+      "etiqueta": "Le Mans o empate",
+      "prob": 0.6855,
+      "cuota": 1.42,
+      "ve": -0.0277,
+      "prob_mercado": 0.6597
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Rennes",
+      "visitante": "Monaco",
+      "inicio": "2026-12-13T16:15:00Z",
+      "mercado": "1X",
+      "etiqueta": "Rennes o empate",
+      "prob": 0.6417,
+      "cuota": 1.41,
+      "ve": -0.0926,
+      "prob_mercado": 0.6612
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Paris Saint-Germain",
+      "visitante": "Paris FC",
+      "inicio": "2026-12-12T16:15:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Paris Saint-Germain",
+      "prob": 0.6334,
+      "cuota": 1.42,
+      "ve": -0.1006,
+      "prob_mercado": 0.6596
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Nice",
+      "visitante": "Lens",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "X2",
+      "etiqueta": "Lens o empate",
+      "prob": 0.6685,
+      "cuota": 1.58,
+      "ve": 0.0537,
+      "prob_mercado": 0.5944
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lorient",
+      "visitante": "Lille",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Lorient o empate",
+      "prob": 0.634,
+      "cuota": 1.51,
+      "ve": -0.0402,
+      "prob_mercado": 0.6181
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lyon",
+      "visitante": "Marseille",
+      "inicio": "2026-12-13T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6158,
+      "cuota": 1.68,
+      "ve": 0.0345,
+      "prob_mercado": 0.5556
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Brest",
+      "visitante": "Troyes",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Brest",
+      "prob": 0.6182,
+      "cuota": 1.75,
+      "ve": 0.0818,
+      "prob_mercado": 0.5352
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Angers",
+      "visitante": "Strasbourg",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5508,
+      "cuota": 1.64,
+      "ve": -0.0967,
+      "prob_mercado": 0.5707
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2026-12-12",
+      "local": "Paris Saint-Germain",
+      "visitante": "Paris FC",
+      "inicio": "2026-12-12T16:15:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.4738,
+      "cuota": 2.63,
+      "ve": 0.2461,
+      "prob_mercado": 0.3554
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Nice",
+      "visitante": "Lens",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Lens",
+      "prob": 0.4268,
+      "cuota": 2.81,
+      "ve": 0.1993,
+      "prob_mercado": 0.3334
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Brest",
+      "visitante": "Troyes",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Brest",
+      "prob": 0.6182,
+      "cuota": 1.75,
+      "ve": 0.0818,
+      "prob_mercado": 0.5352
+     },
+     {
+      "fecha": "2026-12-11",
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "inicio": "2026-12-11T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Auxerre",
+      "prob": 0.2755,
+      "cuota": 3.92,
+      "ve": 0.08,
+      "prob_mercado": 0.2388
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Rennes",
+      "visitante": "Monaco",
+      "inicio": "2026-12-13T16:15:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.671,
+      "cuota": 1.59,
+      "ve": 0.0669,
+      "prob_mercado": 0.5881
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2026-12-11",
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "inicio": "2026-12-11T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Auxerre",
+        "prob": 0.2755,
+        "cuota": 3.92,
+        "ve": 0.08,
+        "prob_mercado": 0.2388
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2652,
+        "cuota": 3.67,
+        "ve": -0.0267,
+        "prob_mercado": 0.2551
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Toulouse",
+        "prob": 0.4593,
+        "cuota": 1.85,
+        "ve": -0.1503,
+        "prob_mercado": 0.5061
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Auxerre o empate",
+        "prob": 0.5407,
+        "cuota": 1.9,
+        "ve": 0.0249,
+        "prob_mercado": 0.4939
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Toulouse o empate",
+        "prob": 0.7245,
+        "cuota": 1.23,
+        "ve": -0.1089,
+        "prob_mercado": 0.7612
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7348,
+        "cuota": 1.26,
+        "ve": -0.0765,
+        "prob_mercado": 0.7449
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4756,
+        "cuota": 1.72,
+        "ve": -0.182,
+        "prob_mercado": 0.5438
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5244,
+        "cuota": 2.05,
+        "ve": 0.075,
+        "prob_mercado": 0.4562
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Nice",
+      "visitante": "Lens",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Nice",
+        "prob": 0.3315,
+        "cuota": 2.31,
+        "ve": -0.2342,
+        "prob_mercado": 0.4056
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2417,
+        "cuota": 3.59,
+        "ve": -0.1323,
+        "prob_mercado": 0.261
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Lens",
+        "prob": 0.4268,
+        "cuota": 2.81,
+        "ve": 0.1993,
+        "prob_mercado": 0.3334
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Nice o empate",
+        "prob": 0.5732,
+        "cuota": 1.41,
+        "ve": -0.1943,
+        "prob_mercado": 0.6666
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Lens o empate",
+        "prob": 0.6685,
+        "cuota": 1.58,
+        "ve": 0.0537,
+        "prob_mercado": 0.5944
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7583,
+        "cuota": 1.27,
+        "ve": -0.0386,
+        "prob_mercado": 0.739
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6012,
+        "cuota": 1.59,
+        "ve": -0.0441,
+        "prob_mercado": 0.5881
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3988,
+        "cuota": 2.27,
+        "ve": -0.0947,
+        "prob_mercado": 0.4119
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Angers",
+      "visitante": "Strasbourg",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Angers",
+        "prob": 0.2463,
+        "cuota": 3.74,
+        "ve": -0.0788,
+        "prob_mercado": 0.2505
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2415,
+        "cuota": 3.69,
+        "ve": -0.1089,
+        "prob_mercado": 0.2539
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Strasbourg",
+        "prob": 0.5122,
+        "cuota": 1.89,
+        "ve": -0.0319,
+        "prob_mercado": 0.4957
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Angers o empate",
+        "prob": 0.4878,
+        "cuota": 1.86,
+        "ve": -0.094,
+        "prob_mercado": 0.5043
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Strasbourg o empate",
+        "prob": 0.7537,
+        "cuota": 1.25,
+        "ve": -0.058,
+        "prob_mercado": 0.7495
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7585,
+        "cuota": 1.26,
+        "ve": -0.0477,
+        "prob_mercado": 0.7461
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5508,
+        "cuota": 1.64,
+        "ve": -0.0967,
+        "prob_mercado": 0.5707
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4492,
+        "cuota": 2.18,
+        "ve": -0.0207,
+        "prob_mercado": 0.4293
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Brest",
+      "visitante": "Troyes",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Brest",
+        "prob": 0.6182,
+        "cuota": 1.75,
+        "ve": 0.0818,
+        "prob_mercado": 0.5352
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2112,
+        "cuota": 3.74,
+        "ve": -0.2101,
+        "prob_mercado": 0.2504
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Troyes",
+        "prob": 0.1706,
+        "cuota": 4.37,
+        "ve": -0.2545,
+        "prob_mercado": 0.2143
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Brest o empate",
+        "prob": 0.8294,
+        "cuota": 1.19,
+        "ve": -0.0112,
+        "prob_mercado": 0.7857
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Troyes o empate",
+        "prob": 0.3818,
+        "cuota": 2.02,
+        "ve": -0.2306,
+        "prob_mercado": 0.4648
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7888,
+        "cuota": 1.25,
+        "ve": -0.0143,
+        "prob_mercado": 0.7496
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5845,
+        "cuota": 1.77,
+        "ve": 0.0346,
+        "prob_mercado": 0.528
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4155,
+        "cuota": 1.98,
+        "ve": -0.1773,
+        "prob_mercado": 0.472
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Le Havre",
+      "visitante": "Le Mans",
+      "inicio": "2026-12-12T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Le Havre",
+        "prob": 0.3146,
+        "cuota": 2.75,
+        "ve": -0.1349,
+        "prob_mercado": 0.3403
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2654,
+        "cuota": 3.35,
+        "ve": -0.1109,
+        "prob_mercado": 0.2793
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Le Mans",
+        "prob": 0.4201,
+        "cuota": 2.46,
+        "ve": 0.0334,
+        "prob_mercado": 0.3804
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Le Havre o empate",
+        "prob": 0.58,
+        "cuota": 1.51,
+        "ve": -0.1241,
+        "prob_mercado": 0.6196
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Le Mans o empate",
+        "prob": 0.6855,
+        "cuota": 1.42,
+        "ve": -0.0277,
+        "prob_mercado": 0.6597
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7347,
+        "cuota": 1.3,
+        "ve": -0.046,
+        "prob_mercado": 0.7207
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4925,
+        "cuota": 1.82,
+        "ve": -0.1037,
+        "prob_mercado": 0.5121
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5075,
+        "cuota": 1.91,
+        "ve": -0.0307,
+        "prob_mercado": 0.4879
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-12",
+      "local": "Paris Saint-Germain",
+      "visitante": "Paris FC",
+      "inicio": "2026-12-12T16:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Paris Saint-Germain",
+        "prob": 0.6334,
+        "cuota": 1.42,
+        "ve": -0.1006,
+        "prob_mercado": 0.6596
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2162,
+        "cuota": 4.89,
+        "ve": 0.0572,
+        "prob_mercado": 0.1915
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Paris FC",
+        "prob": 0.1504,
+        "cuota": 6.29,
+        "ve": -0.054,
+        "prob_mercado": 0.1489
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Paris Saint-Germain o empate",
+        "prob": 0.8496,
+        "cuota": 1.1,
+        "ve": -0.0651,
+        "prob_mercado": 0.8511
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Paris FC o empate",
+        "prob": 0.3666,
+        "cuota": 2.75,
+        "ve": 0.0086,
+        "prob_mercado": 0.3404
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7838,
+        "cuota": 1.16,
+        "ve": -0.092,
+        "prob_mercado": 0.8085
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5262,
+        "cuota": 1.45,
+        "ve": -0.237,
+        "prob_mercado": 0.6446
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4738,
+        "cuota": 2.63,
+        "ve": 0.2461,
+        "prob_mercado": 0.3554
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Rennes",
+      "visitante": "Monaco",
+      "inicio": "2026-12-13T16:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Rennes",
+        "prob": 0.4132,
+        "cuota": 2.35,
+        "ve": -0.029,
+        "prob_mercado": 0.3979
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2285,
+        "cuota": 3.55,
+        "ve": -0.1888,
+        "prob_mercado": 0.2634
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Monaco",
+        "prob": 0.3584,
+        "cuota": 2.76,
+        "ve": -0.0108,
+        "prob_mercado": 0.3388
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Rennes o empate",
+        "prob": 0.6417,
+        "cuota": 1.41,
+        "ve": -0.0926,
+        "prob_mercado": 0.6612
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Monaco o empate",
+        "prob": 0.5869,
+        "cuota": 1.55,
+        "ve": -0.0887,
+        "prob_mercado": 0.6021
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7716,
+        "cuota": 1.27,
+        "ve": -0.0206,
+        "prob_mercado": 0.7366
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.671,
+        "cuota": 1.59,
+        "ve": 0.0669,
+        "prob_mercado": 0.5881
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.329,
+        "cuota": 2.27,
+        "ve": -0.2532,
+        "prob_mercado": 0.4119
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lorient",
+      "visitante": "Lille",
+      "inicio": "2026-12-13T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lorient",
+        "prob": 0.3317,
+        "cuota": 2.95,
+        "ve": -0.0215,
+        "prob_mercado": 0.3172
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.3023,
+        "cuota": 3.11,
+        "ve": -0.0598,
+        "prob_mercado": 0.3009
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Lille",
+        "prob": 0.366,
+        "cuota": 2.45,
+        "ve": -0.1033,
+        "prob_mercado": 0.3819
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lorient o empate",
+        "prob": 0.634,
+        "cuota": 1.51,
+        "ve": -0.0402,
+        "prob_mercado": 0.6181
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Lille o empate",
+        "prob": 0.6683,
+        "cuota": 1.37,
+        "ve": -0.0842,
+        "prob_mercado": 0.6828
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.6977,
+        "cuota": 1.34,
+        "ve": -0.0662,
+        "prob_mercado": 0.6991
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3616,
+        "cuota": 2.29,
+        "ve": -0.1719,
+        "prob_mercado": 0.4067
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6384,
+        "cuota": 1.57,
+        "ve": 0.0023,
+        "prob_mercado": 0.5933
+       }
+      ]
+     },
+     {
+      "fecha": "2026-12-13",
+      "local": "Lyon",
+      "visitante": "Marseille",
+      "inicio": "2026-12-13T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lyon",
+        "prob": 0.4705,
+        "cuota": 2.15,
+        "ve": 0.0116,
+        "prob_mercado": 0.4346
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.235,
+        "cuota": 3.54,
+        "ve": -0.1681,
+        "prob_mercado": 0.264
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Marseille",
+        "prob": 0.2946,
+        "cuota": 3.1,
+        "ve": -0.0867,
+        "prob_mercado": 0.3014
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lyon o empate",
+        "prob": 0.7055,
+        "cuota": 1.34,
+        "ve": -0.0563,
+        "prob_mercado": 0.6986
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Marseille o empate",
+        "prob": 0.5296,
+        "cuota": 1.65,
+        "ve": -0.1247,
+        "prob_mercado": 0.5654
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7651,
+        "cuota": 1.27,
+        "ve": -0.0287,
+        "prob_mercado": 0.736
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6158,
+        "cuota": 1.68,
+        "ve": 0.0345,
+        "prob_mercado": 0.5556
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3842,
+        "cuota": 2.1,
+        "ve": -0.1932,
+        "prob_mercado": 0.4444
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.4399,
+      "cuota": 2.0,
+      "ve": -0.1193,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Le Havre",
+        "visitante": "Le Mans",
+        "inicio": "2026-12-12T19:45:00Z",
+        "mercado": "X2",
+        "etiqueta": "Le Mans o empate",
+        "prob": 0.6855,
+        "cuota": 1.42,
+        "ve": -0.0277,
+        "prob_mercado": 0.6597
+       },
+       {
+        "fecha": "2026-12-13",
+        "local": "Rennes",
+        "visitante": "Monaco",
+        "inicio": "2026-12-13T16:15:00Z",
+        "mercado": "1X",
+        "etiqueta": "Rennes o empate",
+        "prob": 0.6417,
+        "cuota": 1.41,
+        "ve": -0.0926,
+        "prob_mercado": 0.6612
+       }
+      ]
+     },
+     {
+      "prob": 0.2786,
+      "cuota": 2.84,
+      "ve": -0.2078,
+      "patas": [
+       {
+        "fecha": "2026-12-12",
+        "local": "Le Havre",
+        "visitante": "Le Mans",
+        "inicio": "2026-12-12T19:45:00Z",
+        "mercado": "X2",
+        "etiqueta": "Le Mans o empate",
+        "prob": 0.6855,
+        "cuota": 1.42,
+        "ve": -0.0277,
+        "prob_mercado": 0.6597
+       },
+       {
+        "fecha": "2026-12-13",
+        "local": "Rennes",
+        "visitante": "Monaco",
+        "inicio": "2026-12-13T16:15:00Z",
+        "mercado": "1X",
+        "etiqueta": "Rennes o empate",
+        "prob": 0.6417,
+        "cuota": 1.41,
+        "ve": -0.0926,
+        "prob_mercado": 0.6612
+       },
+       {
+        "fecha": "2026-12-12",
+        "local": "Paris Saint-Germain",
+        "visitante": "Paris FC",
+        "inicio": "2026-12-12T16:15:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Paris Saint-Germain",
+        "prob": 0.6334,
+        "cuota": 1.42,
+        "ve": -0.1006,
+        "prob_mercado": 0.6596
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 221,
       "aciertos": 0.5882352941176471,
       "cuota_media": 1.5675113122171944,
-      "roi": -0.09018099547511314,
-      "roi_min": -0.17511442747164171,
-      "roi_max": -0.0052475634785845715
+      "roi": -0.09018099547511312,
+      "roi_min": -0.1751144274716417,
+      "roi_max": -0.005247563478584558
      },
      "valor": {
       "apuestas": 226,
       "aciertos": 0.33185840707964603,
       "cuota_media": 3.131637168141593,
-      "roi": -0.09500000000000001,
-      "roi_min": -0.24619943177391956,
-      "roi_max": 0.05619943177391952
+      "roi": -0.095,
+      "roi_min": -0.24619943177391954,
+      "roi_max": 0.056199431773919534
      },
      "doble": {
       "apuestas": 33,
@@ -9391,16 +14384,20 @@
    },
    "restantes": [
     [
-     "Lorient",
-     "Lille"
-    ],
-    [
      "Auxerre",
      "Toulouse"
     ],
     [
-     "Rennes",
-     "Monaco"
+     "Nice",
+     "Lens"
+    ],
+    [
+     "Angers",
+     "Strasbourg"
+    ],
+    [
+     "Brest",
+     "Troyes"
     ],
     [
      "Le Havre",
@@ -9411,16 +14408,12 @@
      "Paris FC"
     ],
     [
-     "Angers",
-     "Strasbourg"
+     "Rennes",
+     "Monaco"
     ],
     [
-     "Nice",
-     "Lens"
-    ],
-    [
-     "Brest",
-     "Troyes"
+     "Lorient",
+     "Lille"
     ],
     [
      "Lyon",
@@ -10149,30 +15142,7 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-12",
-     "local": "Lorient",
-     "visitante": "Lille",
-     "pendiente": false,
-     "córners": [
-      4.17,
-      4.97
-     ],
-     "tarjetas": [
-      1.7,
-      2.29
-     ],
-     "lh": 1.0372,
-     "la": 1.1046,
-     "p1": 0.3317,
-     "px": 0.3023,
-     "p2": 0.366,
-     "o25": 0.3616,
-     "btts": 0.4349,
-     "marcador": "1-1",
-     "p_marcador": 0.1378
-    },
-    {
-     "fecha": "2026-12-12",
+     "fecha": "2026-12-11",
      "local": "Auxerre",
      "visitante": "Toulouse",
      "pendiente": false,
@@ -10184,6 +15154,14 @@
       1.99,
       2.17
      ],
+     "inicio": "2026-12-11T19:45:00Z",
+     "cuotas": {
+      "c1": 3.92,
+      "cx": 3.67,
+      "c2": 1.85,
+      "co25": 1.72,
+      "cu25": 2.05
+     },
      "lh": 1.0915,
      "la": 1.4848,
      "p1": 0.2755,
@@ -10196,26 +15174,96 @@
     },
     {
      "fecha": "2026-12-12",
-     "local": "Rennes",
-     "visitante": "Monaco",
+     "local": "Nice",
+     "visitante": "Lens",
      "pendiente": false,
      "córners": [
-      5.27,
-      4.31
+      5.04,
+      5.34
      ],
      "tarjetas": [
-      1.82,
-      2.21
+      1.86,
+      2.16
      ],
-     "lh": 1.7947,
-     "la": 1.6617,
-     "p1": 0.4132,
-     "px": 0.2285,
-     "p2": 0.3584,
-     "o25": 0.671,
-     "btts": 0.6778,
+     "inicio": "2026-12-12T19:45:00Z",
+     "cuotas": {
+      "c1": 2.31,
+      "cx": 3.59,
+      "c2": 2.81,
+      "co25": 1.59,
+      "cu25": 2.27
+     },
+     "lh": 1.445,
+     "la": 1.6657,
+     "p1": 0.3315,
+     "px": 0.2417,
+     "p2": 0.4268,
+     "o25": 0.6012,
+     "btts": 0.6224,
      "marcador": "1-1",
-     "p_marcador": 0.0964
+     "p_marcador": 0.1099
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Angers",
+     "visitante": "Strasbourg",
+     "pendiente": false,
+     "córners": [
+      4.53,
+      4.16
+     ],
+     "tarjetas": [
+      1.64,
+      1.85
+     ],
+     "inicio": "2026-12-12T19:45:00Z",
+     "cuotas": {
+      "c1": 3.74,
+      "cx": 3.69,
+      "c2": 1.89,
+      "co25": 1.64,
+      "cu25": 2.18
+     },
+     "lh": 1.1416,
+     "la": 1.7443,
+     "p1": 0.2463,
+     "px": 0.2415,
+     "p2": 0.5122,
+     "o25": 0.5508,
+     "btts": 0.5644,
+     "marcador": "1-1",
+     "p_marcador": 0.1138
+    },
+    {
+     "fecha": "2026-12-12",
+     "local": "Brest",
+     "visitante": "Troyes",
+     "pendiente": false,
+     "córners": [
+      3.79,
+      5.22
+     ],
+     "tarjetas": [
+      1.81,
+      1.96
+     ],
+     "inicio": "2026-12-12T19:45:00Z",
+     "cuotas": {
+      "c1": 1.75,
+      "cx": 3.74,
+      "c2": 4.37,
+      "co25": 1.77,
+      "cu25": 1.98
+     },
+     "lh": 2.0515,
+     "la": 0.9829,
+     "p1": 0.6182,
+     "px": 0.2112,
+     "p2": 0.1706,
+     "o25": 0.5845,
+     "btts": 0.5477,
+     "marcador": "2-0",
+     "p_marcador": 0.1012
     },
     {
      "fecha": "2026-12-12",
@@ -10230,6 +15278,14 @@
       1.9,
       2.21
      ],
+     "inicio": "2026-12-12T19:45:00Z",
+     "cuotas": {
+      "c1": 2.75,
+      "cx": 3.35,
+      "c2": 2.46,
+      "co25": 1.82,
+      "cu25": 1.91
+     },
      "lh": 1.2083,
      "la": 1.4356,
      "p1": 0.3146,
@@ -10253,6 +15309,14 @@
       1.44,
       2.02
      ],
+     "inicio": "2026-12-12T16:15:00Z",
+     "cuotas": {
+      "c1": 1.42,
+      "cx": 4.89,
+      "c2": 6.29,
+      "co25": 1.45,
+      "cu25": 2.63
+     },
      "lh": 1.9494,
      "la": 0.8323,
      "p1": 0.6334,
@@ -10264,73 +15328,66 @@
      "p_marcador": 0.1183
     },
     {
-     "fecha": "2026-12-12",
-     "local": "Angers",
-     "visitante": "Strasbourg",
+     "fecha": "2026-12-13",
+     "local": "Rennes",
+     "visitante": "Monaco",
      "pendiente": false,
      "córners": [
-      4.53,
-      4.16
+      5.27,
+      4.31
      ],
      "tarjetas": [
-      1.64,
-      1.85
+      1.82,
+      2.21
      ],
-     "lh": 1.1416,
-     "la": 1.7443,
-     "p1": 0.2463,
-     "px": 0.2415,
-     "p2": 0.5122,
-     "o25": 0.5508,
-     "btts": 0.5644,
+     "inicio": "2026-12-13T16:15:00Z",
+     "cuotas": {
+      "c1": 2.35,
+      "cx": 3.55,
+      "c2": 2.76,
+      "co25": 1.59,
+      "cu25": 2.27
+     },
+     "lh": 1.7947,
+     "la": 1.6617,
+     "p1": 0.4132,
+     "px": 0.2285,
+     "p2": 0.3584,
+     "o25": 0.671,
+     "btts": 0.6778,
      "marcador": "1-1",
-     "p_marcador": 0.1138
+     "p_marcador": 0.0964
     },
     {
-     "fecha": "2026-12-12",
-     "local": "Nice",
-     "visitante": "Lens",
+     "fecha": "2026-12-13",
+     "local": "Lorient",
+     "visitante": "Lille",
      "pendiente": false,
      "córners": [
-      5.04,
-      5.34
+      4.17,
+      4.97
      ],
      "tarjetas": [
-      1.86,
-      2.16
+      1.7,
+      2.29
      ],
-     "lh": 1.445,
-     "la": 1.6657,
-     "p1": 0.3315,
-     "px": 0.2417,
-     "p2": 0.4268,
-     "o25": 0.6012,
-     "btts": 0.6224,
+     "inicio": "2026-12-13T14:00:00Z",
+     "cuotas": {
+      "c1": 2.95,
+      "cx": 3.11,
+      "c2": 2.45,
+      "co25": 2.29,
+      "cu25": 1.57
+     },
+     "lh": 1.0372,
+     "la": 1.1046,
+     "p1": 0.3317,
+     "px": 0.3023,
+     "p2": 0.366,
+     "o25": 0.3616,
+     "btts": 0.4349,
      "marcador": "1-1",
-     "p_marcador": 0.1099
-    },
-    {
-     "fecha": "2026-12-12",
-     "local": "Brest",
-     "visitante": "Troyes",
-     "pendiente": false,
-     "córners": [
-      3.79,
-      5.22
-     ],
-     "tarjetas": [
-      1.81,
-      1.96
-     ],
-     "lh": 2.0515,
-     "la": 0.9829,
-     "p1": 0.6182,
-     "px": 0.2112,
-     "p2": 0.1706,
-     "o25": 0.5845,
-     "btts": 0.5477,
-     "marcador": "2-0",
-     "p_marcador": 0.1012
+     "p_marcador": 0.1378
     },
     {
      "fecha": "2026-12-13",
@@ -10345,6 +15402,14 @@
       1.77,
       2.28
      ],
+     "inicio": "2026-12-13T19:45:00Z",
+     "cuotas": {
+      "c1": 2.15,
+      "cx": 3.54,
+      "c2": 3.1,
+      "co25": 1.68,
+      "cu25": 2.1
+     },
      "lh": 1.7964,
      "la": 1.3832,
      "p1": 0.4705,
@@ -10845,40 +15910,40 @@
     "hasta": "2026-12-06",
     "mercados": {
      "1X2": {
-      "modelo": 0.5935942090061753,
+      "modelo": 0.5935942090062587,
       "base": 0.6521711183970579,
-      "logloss_modelo": 0.9944085643984371,
-      "logloss_base": 1.0769452816800897,
-      "mejora": 0.08981831261533957,
+      "logloss_modelo": 0.9944085643985858,
+      "logloss_base": 1.0769452816800895,
+      "mejora": 0.08981831261521167,
       "mercado": 0.5821950104164068
      },
      "Más de 2.5": {
-      "modelo": 0.24649174094076967,
+      "modelo": 0.246491740940756,
       "base": 0.24909748471557047,
-      "mejora": 0.010460739006562636
+      "mejora": 0.010460739006617592
      },
      "Ambos anotan": {
-      "modelo": 0.24706078619682428,
+      "modelo": 0.24706078619679875,
       "base": 0.2495033519994194,
-      "mejora": 0.009789711372698462
+      "mejora": 0.009789711372800824
      },
      "Córners más de 9.5": {
       "partidos": 293,
       "linea": 9.5,
-      "modelo": 0.24856299360128048,
+      "modelo": 0.24856299360128062,
       "base": 0.25116042450990267,
       "prob_media": 0.4621538074346797,
       "frecuencia_real": 0.4778156996587031,
-      "mejora": 0.010341720490760542
+      "mejora": 0.010341720490759987
      },
      "Tarjetas más de 4.5": {
       "partidos": 293,
       "linea": 4.5,
-      "modelo": 0.21794613178872482,
+      "modelo": 0.2179461317887248,
       "base": 0.2236763923693131,
       "prob_media": 0.36111991281934885,
       "frecuencia_real": 0.33447098976109213,
-      "mejora": 0.025618530949511276
+      "mejora": 0.025618530949511498
      }
     },
     "acierto_1x2": 0.5432525951557093,
