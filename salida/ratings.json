@@ -111,7 +111,7 @@
   "desde": "2025-12-13",
   "hasta": "2026-12-14"
  },
- "generado": "2026-12-18T16:23:41+00:00",
+ "generado": "2026-12-19T01:25:41+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -6832,93 +6832,9 @@
       "cuota": 2.38,
       "ve": 0.1188,
       "prob_mercado": 0.3929
-     },
-     {
-      "fecha": "2026-12-18",
-      "local": "Bayern Múnich",
-      "visitante": "Werder Bremen",
-      "inicio": "2026-12-18T19:30:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Bayern Múnich",
-      "prob": 0.8439,
-      "cuota": 1.32,
-      "ve": 0.1139,
-      "prob_mercado": 0.7108
      }
     ],
     "partidos": [
-     {
-      "fecha": "2026-12-18",
-      "local": "Bayern Múnich",
-      "visitante": "Werder Bremen",
-      "inicio": "2026-12-18T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Bayern Múnich",
-        "prob": 0.8439,
-        "cuota": 1.32,
-        "ve": 0.1139,
-        "prob_mercado": 0.7108
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.0987,
-        "cuota": 5.85,
-        "ve": -0.4226,
-        "prob_mercado": 0.1604
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Werder Bremen",
-        "prob": 0.0574,
-        "cuota": 7.28,
-        "ve": -0.5821,
-        "prob_mercado": 0.1289
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Bayern Múnich o empate",
-        "prob": 0.9426,
-        "cuota": 1.08,
-        "ve": 0.0152,
-        "prob_mercado": 0.8711
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Werder Bremen o empate",
-        "prob": 0.1561,
-        "cuota": 3.24,
-        "ve": -0.4937,
-        "prob_mercado": 0.2892
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.9013,
-        "cuota": 1.12,
-        "ve": 0.0071,
-        "prob_mercado": 0.8396
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.8227,
-        "cuota": 1.24,
-        "ve": 0.0201,
-        "prob_mercado": 0.7549
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.1773,
-        "cuota": 3.82,
-        "ve": -0.3227,
-        "prob_mercado": 0.2451
-       }
-      ]
-     },
      {
       "fecha": "2026-12-19",
       "local": "RB Leipzig",
@@ -8779,37 +8695,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-18",
-     "local": "Bayern Múnich",
-     "visitante": "Werder Bremen",
-     "pendiente": false,
-     "córners": [
-      7.08,
-      3.18
-     ],
-     "tarjetas": [
-      1.6,
-      2.11
-     ],
-     "inicio": "2026-12-18T19:30:00Z",
-     "cuotas": {
-      "c1": 1.32,
-      "cx": 5.85,
-      "c2": 7.28,
-      "co25": 1.24,
-      "cu25": 3.82
-     },
-     "lh": 3.5327,
-     "la": 0.9365,
-     "p1": 0.8439,
-     "px": 0.0987,
-     "p2": 0.0574,
-     "o25": 0.8227,
-     "btts": 0.592,
-     "marcador": "3-0",
-     "p_marcador": 0.0843
-    },
-    {
      "fecha": "2026-12-19",
      "local": "RB Leipzig",
      "visitante": "Borussia Dortmund",
@@ -9539,6 +9424,29 @@
      "btts": 0.5387,
      "marcador": "2-0",
      "p_marcador": 0.1067
+    },
+    {
+     "fecha": "2027-01-16",
+     "local": "Stuttgart",
+     "visitante": "Mainz 05",
+     "pendiente": false,
+     "córners": [
+      6.0,
+      4.41
+     ],
+     "tarjetas": [
+      1.85,
+      2.39
+     ],
+     "lh": 2.0096,
+     "la": 1.535,
+     "p1": 0.4841,
+     "px": 0.2239,
+     "p2": 0.292,
+     "o25": 0.6873,
+     "btts": 0.6837,
+     "marcador": "1-1",
+     "p_marcador": 0.0934
     }
    ],
    "validacion": {
@@ -9678,18 +9586,6 @@
       "prob_mercado": 0.5781
      },
      {
-      "fecha": "2026-12-18",
-      "local": "Lecce",
-      "visitante": "Inter",
-      "inicio": "2026-12-18T19:45:00Z",
-      "mercado": "o25",
-      "etiqueta": "Más de 2.5 goles",
-      "prob": 0.5882,
-      "cuota": 1.43,
-      "ve": -0.1589,
-      "prob_mercado": 0.6554
-     },
-     {
       "fecha": "2026-12-20",
       "local": "Venezia",
       "visitante": "Monza",
@@ -9712,18 +9608,6 @@
       "cuota": 1.6,
       "ve": -0.0479,
       "prob_mercado": 0.5859
-     },
-     {
-      "fecha": "2026-12-18",
-      "local": "Frosinone",
-      "visitante": "Lazio",
-      "inicio": "2026-12-18T17:30:00Z",
-      "mercado": "1X",
-      "etiqueta": "Frosinone o empate",
-      "prob": 0.63,
-      "cuota": 1.74,
-      "ve": 0.0991,
-      "prob_mercado": 0.539
      },
      {
       "fecha": "2026-12-20",
@@ -9750,18 +9634,6 @@
       "cuota": 2.65,
       "ve": 0.44,
       "prob_mercado": 0.3537
-     },
-     {
-      "fecha": "2026-12-18",
-      "local": "Frosinone",
-      "visitante": "Lazio",
-      "inicio": "2026-12-18T17:30:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Frosinone",
-      "prob": 0.4264,
-      "cuota": 3.15,
-      "ve": 0.3432,
-      "prob_mercado": 0.2985
      },
      {
       "fecha": "2026-12-20",
@@ -9812,18 +9684,6 @@
       "prob_mercado": 0.2797
      },
      {
-      "fecha": "2026-12-18",
-      "local": "Lecce",
-      "visitante": "Inter",
-      "inicio": "2026-12-18T19:45:00Z",
-      "mercado": "u25",
-      "etiqueta": "Menos de 2.5 goles",
-      "prob": 0.4118,
-      "cuota": 2.72,
-      "ve": 0.1201,
-      "prob_mercado": 0.3446
-     },
-     {
       "fecha": "2026-12-19",
       "local": "Sassuolo",
       "visitante": "Parma",
@@ -9861,150 +9721,6 @@
      }
     ],
     "partidos": [
-     {
-      "fecha": "2026-12-18",
-      "local": "Lecce",
-      "visitante": "Inter",
-      "inicio": "2026-12-18T19:45:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Lecce",
-        "prob": 0.1115,
-        "cuota": 9.28,
-        "ve": 0.0347,
-        "prob_mercado": 0.102
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.1704,
-        "cuota": 5.96,
-        "ve": 0.0156,
-        "prob_mercado": 0.1588
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Inter",
-        "prob": 0.7181,
-        "cuota": 1.28,
-        "ve": -0.0808,
-        "prob_mercado": 0.7393
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Lecce o empate",
-        "prob": 0.2819,
-        "cuota": 3.63,
-        "ve": 0.0231,
-        "prob_mercado": 0.2607
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Inter o empate",
-        "prob": 0.8885,
-        "cuota": 1.05,
-        "ve": -0.0638,
-        "prob_mercado": 0.898
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.8296,
-        "cuota": 1.12,
-        "ve": -0.0668,
-        "prob_mercado": 0.8412
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.5882,
-        "cuota": 1.43,
-        "ve": -0.1589,
-        "prob_mercado": 0.6554
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.4118,
-        "cuota": 2.72,
-        "ve": 0.1201,
-        "prob_mercado": 0.3446
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-18",
-      "local": "Frosinone",
-      "visitante": "Lazio",
-      "inicio": "2026-12-18T17:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Frosinone",
-        "prob": 0.4264,
-        "cuota": 3.15,
-        "ve": 0.3432,
-        "prob_mercado": 0.2985
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2036,
-        "cuota": 3.91,
-        "ve": -0.2039,
-        "prob_mercado": 0.2405
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Lazio",
-        "prob": 0.37,
-        "cuota": 2.04,
-        "ve": -0.2452,
-        "prob_mercado": 0.461
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Frosinone o empate",
-        "prob": 0.63,
-        "cuota": 1.74,
-        "ve": 0.0991,
-        "prob_mercado": 0.539
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Lazio o empate",
-        "prob": 0.5736,
-        "cuota": 1.34,
-        "ve": -0.231,
-        "prob_mercado": 0.7015
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7964,
-        "cuota": 1.24,
-        "ve": -0.0139,
-        "prob_mercado": 0.7595
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.7584,
-        "cuota": 1.36,
-        "ve": 0.0314,
-        "prob_mercado": 0.6895
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.2416,
-        "cuota": 3.02,
-        "ve": -0.2704,
-        "prob_mercado": 0.3105
-       }
-      ]
-     },
      {
       "fecha": "2026-12-19",
       "local": "Milan",
@@ -12073,68 +11789,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-18",
-     "local": "Lecce",
-     "visitante": "Inter",
-     "pendiente": false,
-     "córners": [
-      4.11,
-      5.55
-     ],
-     "tarjetas": [
-      1.69,
-      1.75
-     ],
-     "inicio": "2026-12-18T19:45:00Z",
-     "cuotas": {
-      "c1": 9.28,
-      "cx": 5.96,
-      "c2": 1.28,
-      "co25": 1.43,
-      "cu25": 2.72
-     },
-     "lh": 0.7672,
-     "la": 2.284,
-     "p1": 0.1115,
-     "px": 0.1704,
-     "p2": 0.7181,
-     "o25": 0.5882,
-     "btts": 0.4791,
-     "marcador": "0-2",
-     "p_marcador": 0.1234
-    },
-    {
-     "fecha": "2026-12-18",
-     "local": "Frosinone",
-     "visitante": "Lazio",
-     "pendiente": false,
-     "córners": [
-      5.94,
-      4.7
-     ],
-     "tarjetas": [
-      2.18,
-      2.22
-     ],
-     "inicio": "2026-12-18T17:30:00Z",
-     "cuotas": {
-      "c1": 3.15,
-      "cx": 3.91,
-      "c2": 2.04,
-      "co25": 1.36,
-      "cu25": 3.02
-     },
-     "lh": 2.061,
-     "la": 1.915,
-     "p1": 0.4264,
-     "px": 0.2036,
-     "p2": 0.37,
-     "o25": 0.7584,
-     "btts": 0.7423,
-     "marcador": "2-1",
-     "p_marcador": 0.0763
-    },
-    {
      "fecha": "2026-12-19",
      "local": "Milan",
      "visitante": "Como",
@@ -12841,6 +12495,52 @@
      "btts": 0.7416,
      "marcador": "2-1",
      "p_marcador": 0.0785
+    },
+    {
+     "fecha": "2027-01-10",
+     "local": "Bologna",
+     "visitante": "Genoa",
+     "pendiente": false,
+     "córners": [
+      5.36,
+      3.6
+     ],
+     "tarjetas": [
+      1.91,
+      2.07
+     ],
+     "lh": 1.3605,
+     "la": 0.8875,
+     "p1": 0.4813,
+     "px": 0.271,
+     "p2": 0.2477,
+     "o25": 0.3901,
+     "btts": 0.4343,
+     "marcador": "1-0",
+     "p_marcador": 0.1468
+    },
+    {
+     "fecha": "2027-01-10",
+     "local": "Como",
+     "visitante": "Lazio",
+     "pendiente": false,
+     "córners": [
+      5.26,
+      3.59
+     ],
+     "tarjetas": [
+      2.16,
+      2.33
+     ],
+     "lh": 1.4987,
+     "la": 1.0544,
+     "p1": 0.4776,
+     "px": 0.2529,
+     "p2": 0.2695,
+     "o25": 0.4697,
+     "btts": 0.503,
+     "marcador": "1-1",
+     "p_marcador": 0.12
     }
    ],
    "validacion": {
