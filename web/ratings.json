@@ -111,7 +111,7 @@
   "desde": "2025-12-13",
   "hasta": "2026-12-27"
  },
- "generado": "2026-12-29T21:21:58+00:00",
+ "generado": "2026-12-30T02:48:37+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -284,18 +284,6 @@
       "prob_mercado": 0.5943
      },
      {
-      "fecha": "2026-12-29",
-      "local": "Hull",
-      "visitante": "Leeds",
-      "inicio": "2026-12-29T19:30:00Z",
-      "mercado": "1X",
-      "etiqueta": "Hull o empate",
-      "prob": 0.7088,
-      "cuota": 1.99,
-      "ve": 0.4126,
-      "prob_mercado": 0.4732
-     },
-     {
       "fecha": "2026-12-30",
       "local": "Fulham",
       "visitante": "Arsenal",
@@ -320,18 +308,6 @@
       "prob_mercado": 0.5733
      },
      {
-      "fecha": "2026-12-29",
-      "local": "Tottenham",
-      "visitante": "Brighton",
-      "inicio": "2026-12-29T19:30:00Z",
-      "mercado": "1X",
-      "etiqueta": "Tottenham o empate",
-      "prob": 0.5644,
-      "cuota": 1.63,
-      "ve": -0.0774,
-      "prob_mercado": 0.577
-     },
-     {
       "fecha": "2026-12-30",
       "local": "Manchester United",
       "visitante": "Sunderland",
@@ -354,33 +330,9 @@
       "cuota": 1.72,
       "ve": -0.0144,
       "prob_mercado": 0.5466
-     },
-     {
-      "fecha": "2026-12-29",
-      "local": "Everton",
-      "visitante": "Manchester City",
-      "inicio": "2026-12-29T20:15:00Z",
-      "mercado": "o25",
-      "etiqueta": "Más de 2.5 goles",
-      "prob": 0.5056,
-      "cuota": 1.55,
-      "ve": -0.2163,
-      "prob_mercado": 0.6036
      }
     ],
     "valor": [
-     {
-      "fecha": "2026-12-29",
-      "local": "Hull",
-      "visitante": "Leeds",
-      "inicio": "2026-12-29T19:30:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Hull",
-      "prob": 0.3875,
-      "cuota": 4.56,
-      "ve": 0.767,
-      "prob_mercado": 0.2068
-     },
      {
       "fecha": "2026-12-30",
       "local": "Manchester United",
@@ -406,18 +358,6 @@
       "prob_mercado": 0.2148
      },
      {
-      "fecha": "2026-12-29",
-      "local": "Everton",
-      "visitante": "Manchester City",
-      "inicio": "2026-12-29T20:15:00Z",
-      "mercado": "1",
-      "etiqueta": "Gana Everton",
-      "prob": 0.2317,
-      "cuota": 5.04,
-      "ve": 0.1678,
-      "prob_mercado": 0.1866
-     },
-     {
       "fecha": "2026-12-30",
       "local": "Aston Villa",
       "visitante": "Liverpool",
@@ -431,222 +371,6 @@
      }
     ],
     "partidos": [
-     {
-      "fecha": "2026-12-29",
-      "local": "Hull",
-      "visitante": "Leeds",
-      "inicio": "2026-12-29T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Hull",
-        "prob": 0.3875,
-        "cuota": 4.56,
-        "ve": 0.767,
-        "prob_mercado": 0.2068
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.3213,
-        "cuota": 3.54,
-        "ve": 0.1374,
-        "prob_mercado": 0.2664
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Leeds",
-        "prob": 0.2912,
-        "cuota": 1.79,
-        "ve": -0.4788,
-        "prob_mercado": 0.5268
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Hull o empate",
-        "prob": 0.7088,
-        "cuota": 1.99,
-        "ve": 0.4126,
-        "prob_mercado": 0.4732
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Leeds o empate",
-        "prob": 0.6125,
-        "cuota": 1.19,
-        "ve": -0.2718,
-        "prob_mercado": 0.7932
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.6787,
-        "cuota": 1.29,
-        "ve": -0.1276,
-        "prob_mercado": 0.7336
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.3669,
-        "cuota": 2.01,
-        "ve": -0.2625,
-        "prob_mercado": 0.4654
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.6331,
-        "cuota": 1.75,
-        "ve": 0.1079,
-        "prob_mercado": 0.5346
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-29",
-      "local": "Tottenham",
-      "visitante": "Brighton",
-      "inicio": "2026-12-29T19:30:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Tottenham",
-        "prob": 0.2788,
-        "cuota": 3.14,
-        "ve": -0.1246,
-        "prob_mercado": 0.3004
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2856,
-        "cuota": 3.41,
-        "ve": -0.0261,
-        "prob_mercado": 0.2766
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Brighton",
-        "prob": 0.4357,
-        "cuota": 2.23,
-        "ve": -0.0284,
-        "prob_mercado": 0.423
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Tottenham o empate",
-        "prob": 0.5644,
-        "cuota": 1.63,
-        "ve": -0.0774,
-        "prob_mercado": 0.577
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Brighton o empate",
-        "prob": 0.7213,
-        "cuota": 1.35,
-        "ve": -0.0275,
-        "prob_mercado": 0.6996
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7145,
-        "cuota": 1.3,
-        "ve": -0.0683,
-        "prob_mercado": 0.7234
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.483,
-        "cuota": 1.75,
-        "ve": -0.1548,
-        "prob_mercado": 0.5346
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.517,
-        "cuota": 2.01,
-        "ve": 0.0392,
-        "prob_mercado": 0.4654
-       }
-      ]
-     },
-     {
-      "fecha": "2026-12-29",
-      "local": "Everton",
-      "visitante": "Manchester City",
-      "inicio": "2026-12-29T20:15:00Z",
-      "mercados": [
-       {
-        "mercado": "1",
-        "etiqueta": "Gana Everton",
-        "prob": 0.2317,
-        "cuota": 5.04,
-        "ve": 0.1678,
-        "prob_mercado": 0.1866
-       },
-       {
-        "mercado": "X",
-        "etiqueta": "Empate",
-        "prob": 0.2707,
-        "cuota": 4.24,
-        "ve": 0.1478,
-        "prob_mercado": 0.2218
-       },
-       {
-        "mercado": "2",
-        "etiqueta": "Gana Manchester City",
-        "prob": 0.4976,
-        "cuota": 1.59,
-        "ve": -0.2088,
-        "prob_mercado": 0.5915
-       },
-       {
-        "mercado": "1X",
-        "etiqueta": "Everton o empate",
-        "prob": 0.5024,
-        "cuota": 2.3,
-        "ve": 0.1569,
-        "prob_mercado": 0.4085
-       },
-       {
-        "mercado": "X2",
-        "etiqueta": "Manchester City o empate",
-        "prob": 0.7683,
-        "cuota": 1.16,
-        "ve": -0.1116,
-        "prob_mercado": 0.8134
-       },
-       {
-        "mercado": "12",
-        "etiqueta": "No hay empate",
-        "prob": 0.7293,
-        "cuota": 1.21,
-        "ve": -0.1185,
-        "prob_mercado": 0.7782
-       },
-       {
-        "mercado": "o25",
-        "etiqueta": "Más de 2.5 goles",
-        "prob": 0.5056,
-        "cuota": 1.55,
-        "ve": -0.2163,
-        "prob_mercado": 0.6036
-       },
-       {
-        "mercado": "u25",
-        "etiqueta": "Menos de 2.5 goles",
-        "prob": 0.4944,
-        "cuota": 2.36,
-        "ve": 0.1668,
-        "prob_mercado": 0.3964
-       }
-      ]
-     },
      {
       "fecha": "2026-12-30",
       "local": "Newcastle",
@@ -2563,102 +2287,6 @@
    ],
    "proximos": [
     {
-     "fecha": "2026-12-29",
-     "local": "Hull",
-     "visitante": "Leeds",
-     "pendiente": false,
-     "córners": [
-      4.81,
-      4.8
-     ],
-     "tarjetas": [
-      1.96,
-      1.97
-     ],
-     "inicio": "2026-12-29T19:30:00Z",
-     "arbitro": "T Bramall",
-     "cuotas": {
-      "c1": 4.56,
-      "cx": 3.54,
-      "c2": 1.79,
-      "co25": 2.01,
-      "cu25": 1.75
-     },
-     "lh": 1.1757,
-     "la": 0.9856,
-     "p1": 0.3875,
-     "px": 0.3213,
-     "p2": 0.2912,
-     "o25": 0.3669,
-     "btts": 0.4477,
-     "marcador": "1-1",
-     "p_marcador": 0.1478
-    },
-    {
-     "fecha": "2026-12-29",
-     "local": "Tottenham",
-     "visitante": "Brighton",
-     "pendiente": false,
-     "córners": [
-      5.94,
-      4.39
-     ],
-     "tarjetas": [
-      1.91,
-      2.41
-     ],
-     "inicio": "2026-12-29T19:30:00Z",
-     "arbitro": "J Gillett",
-     "cuotas": {
-      "c1": 3.14,
-      "cx": 3.41,
-      "c2": 2.23,
-      "co25": 1.75,
-      "cu25": 2.01
-     },
-     "lh": 1.1345,
-     "la": 1.4713,
-     "p1": 0.2788,
-     "px": 0.2856,
-     "p2": 0.4357,
-     "o25": 0.483,
-     "btts": 0.5358,
-     "marcador": "1-1",
-     "p_marcador": 0.1365
-    },
-    {
-     "fecha": "2026-12-29",
-     "local": "Everton",
-     "visitante": "Manchester City",
-     "pendiente": false,
-     "córners": [
-      4.46,
-      5.74
-     ],
-     "tarjetas": [
-      1.89,
-      1.86
-     ],
-     "inicio": "2026-12-29T20:15:00Z",
-     "arbitro": "C Kavanagh",
-     "cuotas": {
-      "c1": 5.04,
-      "cx": 4.24,
-      "c2": 1.59,
-      "co25": 1.55,
-      "cu25": 2.36
-     },
-     "lh": 1.0559,
-     "la": 1.6409,
-     "p1": 0.2317,
-     "px": 0.2707,
-     "p2": 0.4976,
-     "o25": 0.5056,
-     "btts": 0.5383,
-     "marcador": "1-1",
-     "p_marcador": 0.1293
-    },
-    {
      "fecha": "2026-12-30",
      "local": "Newcastle",
      "visitante": "Nottingham Forest",
@@ -3341,6 +2969,75 @@
      "btts": 0.6442,
      "marcador": "1-1",
      "p_marcador": 0.1134
+    },
+    {
+     "fecha": "2027-01-16",
+     "local": "Aston Villa",
+     "visitante": "Manchester United",
+     "pendiente": false,
+     "córners": [
+      5.32,
+      4.69
+     ],
+     "tarjetas": [
+      1.81,
+      2.54
+     ],
+     "lh": 1.8353,
+     "la": 1.3433,
+     "p1": 0.4795,
+     "px": 0.2499,
+     "p2": 0.2706,
+     "o25": 0.6156,
+     "btts": 0.6321,
+     "marcador": "1-1",
+     "p_marcador": 0.1137
+    },
+    {
+     "fecha": "2027-01-16",
+     "local": "Manchester City",
+     "visitante": "Nottingham Forest",
+     "pendiente": false,
+     "córners": [
+      6.46,
+      3.7
+     ],
+     "tarjetas": [
+      1.64,
+      2.21
+     ],
+     "lh": 1.9969,
+     "la": 1.0721,
+     "p1": 0.5773,
+     "px": 0.235,
+     "p2": 0.1877,
+     "o25": 0.5921,
+     "btts": 0.5791,
+     "marcador": "1-1",
+     "p_marcador": 0.1101
+    },
+    {
+     "fecha": "2027-01-16",
+     "local": "Bournemouth",
+     "visitante": "Ipswich",
+     "pendiente": false,
+     "córners": [
+      6.45,
+      3.68
+     ],
+     "tarjetas": [
+      1.96,
+      2.24
+     ],
+     "lh": 2.1017,
+     "la": 0.99,
+     "p1": 0.619,
+     "px": 0.2223,
+     "p2": 0.1587,
+     "o25": 0.597,
+     "btts": 0.5617,
+     "marcador": "1-1",
+     "p_marcador": 0.1046
     }
    ],
    "validacion": {
