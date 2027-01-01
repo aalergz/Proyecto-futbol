@@ -111,7 +111,7 @@
   "desde": "2025-12-13",
   "hasta": "2026-12-30"
  },
- "generado": "2026-12-31T23:44:36+00:00",
+ "generado": "2027-01-01T07:17:15+00:00",
  "modelo": "Dixon-Coles con decaimiento temporal",
  "parametros": {
   "xi": 0.0019,
@@ -246,25 +246,968 @@
     }
    },
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Arsenal",
+      "visitante": "Ipswich",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6643,
+      "cuota": 1.41,
+      "ve": -0.0633,
+      "prob_mercado": 0.6643
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6253,
+      "cuota": 1.54,
+      "ve": -0.037,
+      "prob_mercado": 0.6051
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Brighton",
+      "visitante": "Manchester United",
+      "inicio": "2027-01-02T12:30:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6029,
+      "cuota": 1.5,
+      "ve": -0.0957,
+      "prob_mercado": 0.6241
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Chelsea",
+      "visitante": "Newcastle",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5906,
+      "cuota": 1.54,
+      "ve": -0.0905,
+      "prob_mercado": 0.6071
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "inicio": "2027-01-02T17:30:00Z",
+      "mercado": "X2",
+      "etiqueta": "Aston Villa o empate",
+      "prob": 0.6086,
+      "cuota": 1.61,
+      "ve": -0.0227,
+      "prob_mercado": 0.5846
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Sunderland",
+      "visitante": "Hull",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.6163,
+      "cuota": 1.64,
+      "ve": 0.0107,
+      "prob_mercado": 0.5707
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Manchester City",
+      "visitante": "Tottenham",
+      "inicio": "2027-01-03T16:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Manchester City",
+      "prob": 0.6108,
+      "cuota": 1.65,
+      "ve": 0.0078,
+      "prob_mercado": 0.5688
+     },
+     {
+      "fecha": "2027-01-01",
+      "local": "Leeds",
+      "visitante": "Everton",
+      "inicio": "2027-01-01T20:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.573,
+      "cuota": 1.75,
+      "ve": 0.0027,
+      "prob_mercado": 0.5346
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Nottingham Forest",
+      "visitante": "Fulham",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5844,
+      "cuota": 1.79,
+      "ve": 0.0461,
+      "prob_mercado": 0.5214
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Sunderland",
+      "visitante": "Hull",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Hull",
+      "prob": 0.3268,
+      "cuota": 3.84,
+      "ve": 0.2549,
+      "prob_mercado": 0.2439
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Chelsea",
+      "visitante": "Newcastle",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Newcastle",
+      "prob": 0.2848,
+      "cuota": 4.11,
+      "ve": 0.1705,
+      "prob_mercado": 0.2287
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Nottingham Forest",
+      "visitante": "Fulham",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Fulham",
+      "prob": 0.2677,
+      "cuota": 4.06,
+      "ve": 0.0869,
+      "prob_mercado": 0.2313
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2027-01-01",
+      "local": "Leeds",
+      "visitante": "Everton",
+      "inicio": "2027-01-01T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Leeds",
+        "prob": 0.4973,
+        "cuota": 1.79,
+        "ve": -0.1098,
+        "prob_mercado": 0.5238
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2908,
+        "cuota": 3.5,
+        "ve": 0.0178,
+        "prob_mercado": 0.2679
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Everton",
+        "prob": 0.2119,
+        "cuota": 4.5,
+        "ve": -0.0464,
+        "prob_mercado": 0.2083
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Leeds o empate",
+        "prob": 0.7881,
+        "cuota": 1.18,
+        "ve": -0.0666,
+        "prob_mercado": 0.7917
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Everton o empate",
+        "prob": 0.5027,
+        "cuota": 1.97,
+        "ve": -0.0103,
+        "prob_mercado": 0.4762
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7092,
+        "cuota": 1.28,
+        "ve": -0.0918,
+        "prob_mercado": 0.7321
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.427,
+        "cuota": 2.01,
+        "ve": -0.1417,
+        "prob_mercado": 0.4654
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.573,
+        "cuota": 1.75,
+        "ve": 0.0027,
+        "prob_mercado": 0.5346
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Bournemouth",
+      "visitante": "Aston Villa",
+      "inicio": "2027-01-02T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Bournemouth",
+        "prob": 0.3914,
+        "cuota": 2.26,
+        "ve": -0.1154,
+        "prob_mercado": 0.4154
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2731,
+        "cuota": 3.63,
+        "ve": -0.0086,
+        "prob_mercado": 0.2586
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Aston Villa",
+        "prob": 0.3355,
+        "cuota": 2.88,
+        "ve": -0.0338,
+        "prob_mercado": 0.326
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Bournemouth o empate",
+        "prob": 0.6645,
+        "cuota": 1.39,
+        "ve": -0.0745,
+        "prob_mercado": 0.674
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Aston Villa o empate",
+        "prob": 0.6086,
+        "cuota": 1.61,
+        "ve": -0.0227,
+        "prob_mercado": 0.5846
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7269,
+        "cuota": 1.27,
+        "ve": -0.0795,
+        "prob_mercado": 0.7414
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5583,
+        "cuota": 1.58,
+        "ve": -0.1179,
+        "prob_mercado": 0.5928
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4417,
+        "cuota": 2.3,
+        "ve": 0.0159,
+        "prob_mercado": 0.4072
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Brighton",
+      "visitante": "Manchester United",
+      "inicio": "2027-01-02T12:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Brighton",
+        "prob": 0.5529,
+        "cuota": 1.8,
+        "ve": -0.0048,
+        "prob_mercado": 0.5212
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2406,
+        "cuota": 3.97,
+        "ve": -0.0448,
+        "prob_mercado": 0.2363
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Manchester United",
+        "prob": 0.2065,
+        "cuota": 3.87,
+        "ve": -0.2008,
+        "prob_mercado": 0.2424
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Brighton o empate",
+        "prob": 0.7935,
+        "cuota": 1.24,
+        "ve": -0.0173,
+        "prob_mercado": 0.7576
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Manchester United o empate",
+        "prob": 0.4471,
+        "cuota": 1.96,
+        "ve": -0.1238,
+        "prob_mercado": 0.4788
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7594,
+        "cuota": 1.23,
+        "ve": -0.067,
+        "prob_mercado": 0.7637
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6029,
+        "cuota": 1.5,
+        "ve": -0.0957,
+        "prob_mercado": 0.6241
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3971,
+        "cuota": 2.49,
+        "ve": -0.0112,
+        "prob_mercado": 0.3759
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Arsenal",
+      "visitante": "Ipswich",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Arsenal",
+        "prob": 0.8072,
+        "cuota": 1.16,
+        "ve": -0.0636,
+        "prob_mercado": 0.8103
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1377,
+        "cuota": 7.61,
+        "ve": 0.0479,
+        "prob_mercado": 0.1235
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Ipswich",
+        "prob": 0.055,
+        "cuota": 14.19,
+        "ve": -0.2196,
+        "prob_mercado": 0.0662
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Arsenal o empate",
+        "prob": 0.9449,
+        "cuota": 1.01,
+        "ve": -0.0489,
+        "prob_mercado": 0.9338
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Ipswich o empate",
+        "prob": 0.1927,
+        "cuota": 4.95,
+        "ve": -0.0455,
+        "prob_mercado": 0.1897
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8622,
+        "cuota": 1.07,
+        "ve": -0.0754,
+        "prob_mercado": 0.8765
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6643,
+        "cuota": 1.41,
+        "ve": -0.0633,
+        "prob_mercado": 0.6643
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3357,
+        "cuota": 2.79,
+        "ve": -0.0634,
+        "prob_mercado": 0.3357
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Brentford",
+        "prob": 0.5723,
+        "cuota": 1.58,
+        "ve": -0.0958,
+        "prob_mercado": 0.595
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2316,
+        "cuota": 4.29,
+        "ve": -0.0064,
+        "prob_mercado": 0.2192
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Crystal Palace",
+        "prob": 0.1961,
+        "cuota": 5.06,
+        "ve": -0.0077,
+        "prob_mercado": 0.1858
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Brentford o empate",
+        "prob": 0.8039,
+        "cuota": 1.15,
+        "ve": -0.0717,
+        "prob_mercado": 0.8142
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Crystal Palace o empate",
+        "prob": 0.4277,
+        "cuota": 2.32,
+        "ve": -0.007,
+        "prob_mercado": 0.405
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7684,
+        "cuota": 1.2,
+        "ve": -0.0748,
+        "prob_mercado": 0.7808
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6253,
+        "cuota": 1.54,
+        "ve": -0.037,
+        "prob_mercado": 0.6051
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3747,
+        "cuota": 2.36,
+        "ve": -0.1157,
+        "prob_mercado": 0.3949
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Liverpool",
+      "visitante": "Coventry",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Liverpool",
+        "prob": 0.7477,
+        "cuota": 1.22,
+        "ve": -0.0878,
+        "prob_mercado": 0.7668
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1617,
+        "cuota": 6.6,
+        "ve": 0.0672,
+        "prob_mercado": 0.1417
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Coventry",
+        "prob": 0.0906,
+        "cuota": 10.23,
+        "ve": -0.0732,
+        "prob_mercado": 0.0914
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Liverpool o empate",
+        "prob": 0.9094,
+        "cuota": 1.03,
+        "ve": -0.0636,
+        "prob_mercado": 0.9086
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Coventry o empate",
+        "prob": 0.2523,
+        "cuota": 4.01,
+        "ve": 0.0122,
+        "prob_mercado": 0.2332
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8383,
+        "cuota": 1.09,
+        "ve": -0.0862,
+        "prob_mercado": 0.8583
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.695,
+        "cuota": 1.33,
+        "ve": -0.0756,
+        "prob_mercado": 0.707
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.305,
+        "cuota": 3.21,
+        "ve": -0.0209,
+        "prob_mercado": 0.293
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Nottingham Forest",
+      "visitante": "Fulham",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Nottingham Forest",
+        "prob": 0.4264,
+        "cuota": 1.88,
+        "ve": -0.1984,
+        "prob_mercado": 0.4996
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.306,
+        "cuota": 3.49,
+        "ve": 0.0679,
+        "prob_mercado": 0.2691
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Fulham",
+        "prob": 0.2677,
+        "cuota": 4.06,
+        "ve": 0.0869,
+        "prob_mercado": 0.2313
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Nottingham Forest o empate",
+        "prob": 0.7324,
+        "cuota": 1.22,
+        "ve": -0.1051,
+        "prob_mercado": 0.7687
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Fulham o empate",
+        "prob": 0.5737,
+        "cuota": 1.88,
+        "ve": 0.0767,
+        "prob_mercado": 0.5004
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.6941,
+        "cuota": 1.28,
+        "ve": -0.1081,
+        "prob_mercado": 0.7309
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4156,
+        "cuota": 1.95,
+        "ve": -0.1896,
+        "prob_mercado": 0.4786
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5844,
+        "cuota": 1.79,
+        "ve": 0.0461,
+        "prob_mercado": 0.5214
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Sunderland",
+      "visitante": "Hull",
+      "inicio": "2027-01-02T15:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Sunderland",
+        "prob": 0.3528,
+        "cuota": 1.99,
+        "ve": -0.2979,
+        "prob_mercado": 0.4706
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.3205,
+        "cuota": 3.28,
+        "ve": 0.0512,
+        "prob_mercado": 0.2855
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Hull",
+        "prob": 0.3268,
+        "cuota": 3.84,
+        "ve": 0.2549,
+        "prob_mercado": 0.2439
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Sunderland o empate",
+        "prob": 0.6733,
+        "cuota": 1.24,
+        "ve": -0.1661,
+        "prob_mercado": 0.7561
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Hull o empate",
+        "prob": 0.6473,
+        "cuota": 1.77,
+        "ve": 0.1451,
+        "prob_mercado": 0.5294
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.6796,
+        "cuota": 1.31,
+        "ve": -0.1092,
+        "prob_mercado": 0.7145
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3837,
+        "cuota": 2.18,
+        "ve": -0.1635,
+        "prob_mercado": 0.4293
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6163,
+        "cuota": 1.64,
+        "ve": 0.0107,
+        "prob_mercado": 0.5707
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Chelsea",
+      "visitante": "Newcastle",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Chelsea",
+        "prob": 0.4548,
+        "cuota": 1.76,
+        "ve": -0.1996,
+        "prob_mercado": 0.534
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2604,
+        "cuota": 3.96,
+        "ve": 0.0312,
+        "prob_mercado": 0.2373
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Newcastle",
+        "prob": 0.2848,
+        "cuota": 4.11,
+        "ve": 0.1705,
+        "prob_mercado": 0.2287
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Chelsea o empate",
+        "prob": 0.7152,
+        "cuota": 1.22,
+        "ve": -0.1286,
+        "prob_mercado": 0.7713
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Newcastle o empate",
+        "prob": 0.5452,
+        "cuota": 2.02,
+        "ve": 0.0996,
+        "prob_mercado": 0.466
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7396,
+        "cuota": 1.23,
+        "ve": -0.0886,
+        "prob_mercado": 0.7627
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5906,
+        "cuota": 1.54,
+        "ve": -0.0905,
+        "prob_mercado": 0.6071
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4094,
+        "cuota": 2.38,
+        "ve": -0.0256,
+        "prob_mercado": 0.3929
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Manchester City",
+      "visitante": "Tottenham",
+      "inicio": "2027-01-03T16:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Manchester City",
+        "prob": 0.6108,
+        "cuota": 1.65,
+        "ve": 0.0078,
+        "prob_mercado": 0.5688
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2311,
+        "cuota": 4.14,
+        "ve": -0.0432,
+        "prob_mercado": 0.2267
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Tottenham",
+        "prob": 0.1582,
+        "cuota": 4.59,
+        "ve": -0.2739,
+        "prob_mercado": 0.2045
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Manchester City o empate",
+        "prob": 0.8419,
+        "cuota": 1.18,
+        "ve": -0.0067,
+        "prob_mercado": 0.7955
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Tottenham o empate",
+        "prob": 0.3893,
+        "cuota": 2.18,
+        "ve": -0.1526,
+        "prob_mercado": 0.4312
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.769,
+        "cuota": 1.21,
+        "ve": -0.0667,
+        "prob_mercado": 0.7733
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5709,
+        "cuota": 1.55,
+        "ve": -0.1151,
+        "prob_mercado": 0.6036
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4291,
+        "cuota": 2.36,
+        "ve": 0.0127,
+        "prob_mercado": 0.3964
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.4154,
+      "cuota": 2.17,
+      "ve": -0.098,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Arsenal",
+        "visitante": "Ipswich",
+        "inicio": "2027-01-02T15:00:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6643,
+        "cuota": 1.41,
+        "ve": -0.0633,
+        "prob_mercado": 0.6643
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Brentford",
+        "visitante": "Crystal Palace",
+        "inicio": "2027-01-02T15:00:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6253,
+        "cuota": 1.54,
+        "ve": -0.037,
+        "prob_mercado": 0.6051
+       }
+      ]
+     },
+     {
+      "prob": 0.2504,
+      "cuota": 3.26,
+      "ve": -0.1843,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Arsenal",
+        "visitante": "Ipswich",
+        "inicio": "2027-01-02T15:00:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6643,
+        "cuota": 1.41,
+        "ve": -0.0633,
+        "prob_mercado": 0.6643
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Brentford",
+        "visitante": "Crystal Palace",
+        "inicio": "2027-01-02T15:00:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6253,
+        "cuota": 1.54,
+        "ve": -0.037,
+        "prob_mercado": 0.6051
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Brighton",
+        "visitante": "Manchester United",
+        "inicio": "2027-01-02T12:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6029,
+        "cuota": 1.5,
+        "ve": -0.0957,
+        "prob_mercado": 0.6241
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 302,
       "aciertos": 0.5993377483443708,
       "cuota_media": 1.5761258278145696,
-      "roi": -0.061192052980132465,
+      "roi": -0.06119205298013245,
       "roi_min": -0.13458399187372294,
-      "roi_max": 0.012199885913458018
+      "roi_max": 0.012199885913458032
      },
      "valor": {
       "apuestas": 280,
       "aciertos": 0.275,
-      "cuota_media": 3.578928571428571,
+      "cuota_media": 3.5789285714285715,
       "roi": -0.1532857142857143,
       "roi_min": -0.30468979941434615,
-      "roi_max": -0.0018816291570824817
+      "roi_max": -0.001881629157082454
      },
      "doble": {
       "apuestas": 36,
@@ -754,16 +1697,12 @@
      "Manchester United"
     ],
     [
-     "Brentford",
-     "Crystal Palace"
-    ],
-    [
      "Arsenal",
      "Ipswich"
     ],
     [
-     "Sunderland",
-     "Hull"
+     "Brentford",
+     "Crystal Palace"
     ],
     [
      "Liverpool",
@@ -774,12 +1713,16 @@
      "Fulham"
     ],
     [
-     "Manchester City",
-     "Tottenham"
+     "Sunderland",
+     "Hull"
     ],
     [
      "Chelsea",
      "Newcastle"
+    ],
+    [
+     "Manchester City",
+     "Tottenham"
     ],
     [
      "Everton",
@@ -1556,6 +2499,15 @@
       1.56,
       2.18
      ],
+     "inicio": "2027-01-01T20:00:00Z",
+     "arbitro": "F Hallam",
+     "cuotas": {
+      "c1": 1.79,
+      "cx": 3.5,
+      "c2": 4.5,
+      "co25": 2.01,
+      "cu25": 1.75
+     },
      "lh": 1.492,
      "la": 0.8955,
      "p1": 0.4973,
@@ -1579,6 +2531,15 @@
       2.25,
       2.21
      ],
+     "inicio": "2027-01-02T17:30:00Z",
+     "arbitro": "S Hooper",
+     "cuotas": {
+      "c1": 2.26,
+      "cx": 3.63,
+      "c2": 2.88,
+      "co25": 1.58,
+      "cu25": 2.3
+     },
      "lh": 1.522,
      "la": 1.3963,
      "p1": 0.3914,
@@ -1602,6 +2563,15 @@
       1.94,
       2.26
      ],
+     "inicio": "2027-01-02T12:30:00Z",
+     "arbitro": "P Tierney",
+     "cuotas": {
+      "c1": 1.8,
+      "cx": 3.97,
+      "c2": 3.87,
+      "co25": 1.5,
+      "cu25": 2.49
+     },
      "lh": 1.9705,
      "la": 1.1485,
      "p1": 0.5529,
@@ -1611,29 +2581,6 @@
      "btts": 0.5994,
      "marcador": "1-1",
      "p_marcador": 0.1117
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Brentford",
-     "visitante": "Crystal Palace",
-     "pendiente": false,
-     "córners": [
-      5.87,
-      4.09
-     ],
-     "tarjetas": [
-      1.65,
-      2.25
-     ],
-     "lh": 2.0681,
-     "la": 1.1569,
-     "p1": 0.5723,
-     "px": 0.2316,
-     "p2": 0.1961,
-     "o25": 0.6253,
-     "btts": 0.61,
-     "marcador": "1-1",
-     "p_marcador": 0.1062
     },
     {
      "fecha": "2027-01-02",
@@ -1648,6 +2595,15 @@
       1.64,
       2.37
      ],
+     "inicio": "2027-01-02T15:00:00Z",
+     "arbitro": "R Jones",
+     "cuotas": {
+      "c1": 1.16,
+      "cx": 7.61,
+      "c2": 14.19,
+      "co25": 1.41,
+      "cu25": 2.79
+     },
      "lh": 2.7712,
      "la": 0.6502,
      "p1": 0.8072,
@@ -1660,26 +2616,35 @@
     },
     {
      "fecha": "2027-01-02",
-     "local": "Sunderland",
-     "visitante": "Hull",
+     "local": "Brentford",
+     "visitante": "Crystal Palace",
      "pendiente": false,
      "córners": [
-      5.15,
-      4.31
+      5.87,
+      4.09
      ],
      "tarjetas": [
-      1.78,
-      2.5
+      1.65,
+      2.25
      ],
-     "lh": 1.1378,
-     "la": 1.086,
-     "p1": 0.3528,
-     "px": 0.3205,
-     "p2": 0.3268,
-     "o25": 0.3837,
-     "btts": 0.4657,
+     "inicio": "2027-01-02T15:00:00Z",
+     "arbitro": "L Smith",
+     "cuotas": {
+      "c1": 1.58,
+      "cx": 4.29,
+      "c2": 5.06,
+      "co25": 1.54,
+      "cu25": 2.36
+     },
+     "lh": 2.0681,
+     "la": 1.1569,
+     "p1": 0.5723,
+     "px": 0.2316,
+     "p2": 0.1961,
+     "o25": 0.6253,
+     "btts": 0.61,
      "marcador": "1-1",
-     "p_marcador": 0.1493
+     "p_marcador": 0.1062
     },
     {
      "fecha": "2027-01-02",
@@ -1694,6 +2659,15 @@
       1.69,
       2.15
      ],
+     "inicio": "2027-01-02T15:00:00Z",
+     "arbitro": "T Harrington",
+     "cuotas": {
+      "c1": 1.22,
+      "cx": 6.6,
+      "c2": 10.23,
+      "co25": 1.33,
+      "cu25": 3.21
+     },
      "lh": 2.6987,
      "la": 0.8889,
      "p1": 0.7477,
@@ -1717,6 +2691,15 @@
       1.65,
       2.23
      ],
+     "inicio": "2027-01-02T15:00:00Z",
+     "arbitro": "J Gillett",
+     "cuotas": {
+      "c1": 1.88,
+      "cx": 3.49,
+      "c2": 4.06,
+      "co25": 1.95,
+      "cu25": 1.79
+     },
      "lh": 1.3347,
      "la": 1.0093,
      "p1": 0.4264,
@@ -1728,27 +2711,36 @@
      "p_marcador": 0.1443
     },
     {
-     "fecha": "2027-01-03",
-     "local": "Manchester City",
-     "visitante": "Tottenham",
+     "fecha": "2027-01-02",
+     "local": "Sunderland",
+     "visitante": "Hull",
      "pendiente": false,
      "córners": [
-      6.02,
-      4.54
+      5.15,
+      4.31
      ],
      "tarjetas": [
-      1.74,
-      2.42
+      1.78,
+      2.5
      ],
-     "lh": 2.0228,
-     "la": 0.9509,
-     "p1": 0.6108,
-     "px": 0.2311,
-     "p2": 0.1582,
-     "o25": 0.5709,
-     "btts": 0.5439,
+     "inicio": "2027-01-02T15:00:00Z",
+     "arbitro": "S Barrott",
+     "cuotas": {
+      "c1": 1.99,
+      "cx": 3.28,
+      "c2": 3.84,
+      "co25": 2.18,
+      "cu25": 1.64
+     },
+     "lh": 1.1378,
+     "la": 1.086,
+     "p1": 0.3528,
+     "px": 0.3205,
+     "p2": 0.3268,
+     "o25": 0.3837,
+     "btts": 0.4657,
      "marcador": "1-1",
-     "p_marcador": 0.1098
+     "p_marcador": 0.1493
     },
     {
      "fecha": "2027-01-03",
@@ -1763,6 +2755,15 @@
       2.21,
       2.69
      ],
+     "inicio": "2027-01-03T14:00:00Z",
+     "arbitro": "C Kavanagh",
+     "cuotas": {
+      "c1": 1.76,
+      "cx": 3.96,
+      "c2": 4.11,
+      "co25": 1.54,
+      "cu25": 2.38
+     },
      "lh": 1.7274,
      "la": 1.3349,
      "p1": 0.4548,
@@ -1772,6 +2773,38 @@
      "btts": 0.6184,
      "marcador": "1-1",
      "p_marcador": 0.1205
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Manchester City",
+     "visitante": "Tottenham",
+     "pendiente": false,
+     "córners": [
+      6.02,
+      4.54
+     ],
+     "tarjetas": [
+      1.74,
+      2.42
+     ],
+     "inicio": "2027-01-03T16:30:00Z",
+     "arbitro": "A Madley",
+     "cuotas": {
+      "c1": 1.65,
+      "cx": 4.14,
+      "c2": 4.59,
+      "co25": 1.55,
+      "cu25": 2.36
+     },
+     "lh": 2.0228,
+     "la": 0.9509,
+     "p1": 0.6108,
+     "px": 0.2311,
+     "p2": 0.1582,
+     "o25": 0.5709,
+     "btts": 0.5439,
+     "marcador": "1-1",
+     "p_marcador": 0.1098
     },
     {
      "fecha": "2027-01-05",
@@ -2240,40 +3273,40 @@
     "hasta": "2026-12-30",
     "mercados": {
      "1X2": {
-      "modelo": 0.6323360940343156,
-      "base": 0.6699172549715343,
-      "logloss_modelo": 1.0490150199504442,
+      "modelo": 0.6323360940137809,
+      "base": 0.6699172549715342,
+      "logloss_modelo": 1.0490150199237864,
       "logloss_base": 1.104906284810459,
-      "mejora": 0.056098213112626305,
-      "mercado": 0.6280686722780177
+      "mejora": 0.056098213143278675,
+      "mercado": 0.6280686722780178
      },
      "Más de 2.5": {
-      "modelo": 0.2526166878028555,
+      "modelo": 0.25261668779365287,
       "base": 0.25069882854099496,
-      "mejora": -0.00765005274664432
+      "mejora": -0.00765005270993635
      },
      "Ambos anotan": {
-      "modelo": 0.2504927339799427,
+      "modelo": 0.25049273398226934,
       "base": 0.24702465510985294,
-      "mejora": -0.01403940375323054
+      "mejora": -0.014039403762649227
      },
      "Córners más de 9.5": {
       "partidos": 378,
       "linea": 9.5,
-      "modelo": 0.2486448312988701,
-      "base": 0.24871747344851208,
-      "prob_media": 0.5348154506994718,
+      "modelo": 0.24864483129887896,
+      "base": 0.24871747344851206,
+      "prob_media": 0.5348154506995259,
       "frecuencia_real": 0.544973544973545,
-      "mejora": 0.0002920669329532499
+      "mejora": 0.00029206693291750074
      },
      "Tarjetas más de 4.5": {
       "partidos": 378,
       "linea": 4.5,
-      "modelo": 0.23825186008164045,
+      "modelo": 0.23825186008164054,
       "base": 0.24404273058368187,
       "prob_media": 0.36653832270890857,
       "frecuencia_real": 0.4126984126984127,
-      "mejora": 0.023728920292734323
+      "mejora": 0.02372892029273388
      }
     },
     "acierto_1x2": 0.4533333333333333,
@@ -2315,17 +3348,988 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2027-01-03",
+      "local": "Málaga",
+      "visitante": "Elche",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercado": "X2",
+      "etiqueta": "Elche o empate",
+      "prob": 0.7303,
+      "cuota": 1.5,
+      "ve": 0.0963,
+      "prob_mercado": 0.6229
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Racing de Santander",
+      "visitante": "Athletic Club",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6896,
+      "cuota": 1.42,
+      "ve": -0.0208,
+      "prob_mercado": 0.6545
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "inicio": "2027-01-02T15:15:00Z",
+      "mercado": "1X",
+      "etiqueta": "Levante o empate",
+      "prob": 0.6846,
+      "cuota": 1.44,
+      "ve": -0.0135,
+      "prob_mercado": 0.6512
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Villarreal",
+      "visitante": "Sevilla",
+      "inicio": "2027-01-03T13:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.617,
+      "cuota": 1.57,
+      "ve": -0.0313,
+      "prob_mercado": 0.5933
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
+      "inicio": "2027-01-02T17:30:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5508,
+      "cuota": 1.59,
+      "ve": -0.1242,
+      "prob_mercado": 0.5859
+     },
+     {
+      "fecha": "2027-01-04",
+      "local": "Real Betis",
+      "visitante": "Alavés",
+      "inicio": "2027-01-04T20:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.539,
+      "cuota": 1.6,
+      "ve": -0.1376,
+      "prob_mercado": 0.5833
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2027-01-03",
+      "local": "Real Madrid",
+      "visitante": "Getafe",
+      "inicio": "2027-01-03T15:15:00Z",
+      "mercado": "X2",
+      "etiqueta": "Getafe o empate",
+      "prob": 0.2388,
+      "cuota": 7.26,
+      "ve": 0.7328,
+      "prob_mercado": 0.1296
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Espanyol",
+      "visitante": "Barcelona",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Espanyol o empate",
+      "prob": 0.2978,
+      "cuota": 4.87,
+      "ve": 0.4507,
+      "prob_mercado": 0.1923
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Rayo Vallecano",
+      "visitante": "Atlético de Madrid",
+      "inicio": "2027-01-02T13:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Rayo Vallecano",
+      "prob": 0.2837,
+      "cuota": 4.7,
+      "ve": 0.3334,
+      "prob_mercado": 0.1996
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Málaga",
+      "visitante": "Elche",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Elche",
+      "prob": 0.4784,
+      "cuota": 2.64,
+      "ve": 0.263,
+      "prob_mercado": 0.3542
+     },
+     {
+      "fecha": "2027-01-04",
+      "local": "Real Betis",
+      "visitante": "Alavés",
+      "inicio": "2027-01-04T20:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Alavés",
+      "prob": 0.2638,
+      "cuota": 4.59,
+      "ve": 0.2108,
+      "prob_mercado": 0.2045
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
+      "inicio": "2027-01-02T17:30:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Osasuna",
+      "prob": 0.2455,
+      "cuota": 4.87,
+      "ve": 0.1956,
+      "prob_mercado": 0.1929
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Racing de Santander",
+      "visitante": "Athletic Club",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Racing de Santander",
+      "prob": 0.2653,
+      "cuota": 4.23,
+      "ve": 0.1222,
+      "prob_mercado": 0.2218
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Villarreal",
+      "visitante": "Sevilla",
+      "inicio": "2027-01-03T13:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Villarreal",
+      "prob": 0.5809,
+      "cuota": 1.9,
+      "ve": 0.1037,
+      "prob_mercado": 0.4936
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "inicio": "2027-01-02T15:15:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Levante",
+      "prob": 0.4238,
+      "cuota": 2.57,
+      "ve": 0.0892,
+      "prob_mercado": 0.3651
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Rayo Vallecano",
+      "visitante": "Atlético de Madrid",
+      "inicio": "2027-01-02T13:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Rayo Vallecano",
+        "prob": 0.2837,
+        "cuota": 4.7,
+        "ve": 0.3334,
+        "prob_mercado": 0.1996
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2675,
+        "cuota": 3.93,
+        "ve": 0.0513,
+        "prob_mercado": 0.2387
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Atlético de Madrid",
+        "prob": 0.4488,
+        "cuota": 1.67,
+        "ve": -0.2505,
+        "prob_mercado": 0.5617
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Rayo Vallecano o empate",
+        "prob": 0.5512,
+        "cuota": 2.14,
+        "ve": 0.1797,
+        "prob_mercado": 0.4383
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Atlético de Madrid o empate",
+        "prob": 0.7163,
+        "cuota": 1.17,
+        "ve": -0.1605,
+        "prob_mercado": 0.8004
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7325,
+        "cuota": 1.23,
+        "ve": -0.0974,
+        "prob_mercado": 0.7613
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4953,
+        "cuota": 1.68,
+        "ve": -0.1679,
+        "prob_mercado": 0.5556
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5047,
+        "cuota": 2.1,
+        "ve": 0.0599,
+        "prob_mercado": 0.4444
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "inicio": "2027-01-02T15:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Levante",
+        "prob": 0.4238,
+        "cuota": 2.57,
+        "ve": 0.0892,
+        "prob_mercado": 0.3651
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2608,
+        "cuota": 3.28,
+        "ve": -0.1446,
+        "prob_mercado": 0.2861
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Valencia",
+        "prob": 0.3154,
+        "cuota": 2.69,
+        "ve": -0.1516,
+        "prob_mercado": 0.3488
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Levante o empate",
+        "prob": 0.6846,
+        "cuota": 1.44,
+        "ve": -0.0135,
+        "prob_mercado": 0.6512
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Valencia o empate",
+        "prob": 0.5762,
+        "cuota": 1.48,
+        "ve": -0.1484,
+        "prob_mercado": 0.6349
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7392,
+        "cuota": 1.31,
+        "ve": -0.0285,
+        "prob_mercado": 0.7139
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5361,
+        "cuota": 1.94,
+        "ve": 0.04,
+        "prob_mercado": 0.4813
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4639,
+        "cuota": 1.8,
+        "ve": -0.165,
+        "prob_mercado": 0.5187
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
+      "inicio": "2027-01-02T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Sociedad",
+        "prob": 0.5073,
+        "cuota": 1.62,
+        "ve": -0.1782,
+        "prob_mercado": 0.5797
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2472,
+        "cuota": 4.13,
+        "ve": 0.0209,
+        "prob_mercado": 0.2274
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Osasuna",
+        "prob": 0.2455,
+        "cuota": 4.87,
+        "ve": 0.1956,
+        "prob_mercado": 0.1929
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Real Sociedad o empate",
+        "prob": 0.7545,
+        "cuota": 1.16,
+        "ve": -0.1221,
+        "prob_mercado": 0.8071
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Osasuna o empate",
+        "prob": 0.4927,
+        "cuota": 2.23,
+        "ve": 0.1011,
+        "prob_mercado": 0.4203
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7528,
+        "cuota": 1.22,
+        "ve": -0.0849,
+        "prob_mercado": 0.7726
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5508,
+        "cuota": 1.59,
+        "ve": -0.1242,
+        "prob_mercado": 0.5859
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4492,
+        "cuota": 2.25,
+        "ve": 0.0107,
+        "prob_mercado": 0.4141
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Espanyol",
+      "visitante": "Barcelona",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Espanyol",
+        "prob": 0.1193,
+        "cuota": 12.63,
+        "ve": 0.5068,
+        "prob_mercado": 0.0742
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1785,
+        "cuota": 7.93,
+        "ve": 0.4155,
+        "prob_mercado": 0.1181
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Barcelona",
+        "prob": 0.7022,
+        "cuota": 1.16,
+        "ve": -0.1854,
+        "prob_mercado": 0.8077
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Espanyol o empate",
+        "prob": 0.2978,
+        "cuota": 4.87,
+        "ve": 0.4507,
+        "prob_mercado": 0.1923
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Barcelona o empate",
+        "prob": 0.8807,
+        "cuota": 1.01,
+        "ve": -0.1088,
+        "prob_mercado": 0.9258
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8215,
+        "cuota": 1.06,
+        "ve": -0.1272,
+        "prob_mercado": 0.8819
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6435,
+        "cuota": 1.26,
+        "ve": -0.1892,
+        "prob_mercado": 0.7444
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3565,
+        "cuota": 3.67,
+        "ve": 0.3084,
+        "prob_mercado": 0.2556
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Real Madrid",
+      "visitante": "Getafe",
+      "inicio": "2027-01-03T15:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Madrid",
+        "prob": 0.7612,
+        "cuota": 1.08,
+        "ve": -0.1779,
+        "prob_mercado": 0.8704
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1723,
+        "cuota": 11.25,
+        "ve": 0.9384,
+        "prob_mercado": 0.0836
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Getafe",
+        "prob": 0.0665,
+        "cuota": 20.44,
+        "ve": 0.3593,
+        "prob_mercado": 0.046
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Getafe o empate",
+        "prob": 0.2388,
+        "cuota": 7.26,
+        "ve": 0.7328,
+        "prob_mercado": 0.1296
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8277,
+        "cuota": 1.03,
+        "ve": -0.1509,
+        "prob_mercado": 0.9164
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5026,
+        "cuota": 1.3,
+        "ve": -0.3466,
+        "prob_mercado": 0.721
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4974,
+        "cuota": 3.36,
+        "ve": 0.6713,
+        "prob_mercado": 0.279
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Villarreal",
+      "visitante": "Sevilla",
+      "inicio": "2027-01-03T13:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Villarreal",
+        "prob": 0.5809,
+        "cuota": 1.9,
+        "ve": 0.1037,
+        "prob_mercado": 0.4936
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2194,
+        "cuota": 3.78,
+        "ve": -0.1707,
+        "prob_mercado": 0.2481
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Sevilla",
+        "prob": 0.1996,
+        "cuota": 3.63,
+        "ve": -0.2755,
+        "prob_mercado": 0.2583
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Villarreal o empate",
+        "prob": 0.8003,
+        "cuota": 1.26,
+        "ve": 0.0119,
+        "prob_mercado": 0.7417
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Sevilla o empate",
+        "prob": 0.419,
+        "cuota": 1.85,
+        "ve": -0.2241,
+        "prob_mercado": 0.5064
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7805,
+        "cuota": 1.25,
+        "ve": -0.0266,
+        "prob_mercado": 0.7519
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.617,
+        "cuota": 1.57,
+        "ve": -0.0313,
+        "prob_mercado": 0.5933
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.383,
+        "cuota": 2.29,
+        "ve": -0.1229,
+        "prob_mercado": 0.4067
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Celta de Vigo",
+      "visitante": "Deportivo La Coruña",
+      "inicio": "2027-01-03T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Celta de Vigo",
+        "prob": 0.5086,
+        "cuota": 1.9,
+        "ve": -0.0337,
+        "prob_mercado": 0.4921
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2671,
+        "cuota": 3.44,
+        "ve": -0.0812,
+        "prob_mercado": 0.2718
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Deportivo La Coruña",
+        "prob": 0.2243,
+        "cuota": 3.96,
+        "ve": -0.1118,
+        "prob_mercado": 0.2361
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Celta de Vigo o empate",
+        "prob": 0.7757,
+        "cuota": 1.22,
+        "ve": -0.0506,
+        "prob_mercado": 0.7639
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Deportivo La Coruña o empate",
+        "prob": 0.4914,
+        "cuota": 1.84,
+        "ve": -0.0954,
+        "prob_mercado": 0.5079
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7329,
+        "cuota": 1.28,
+        "ve": -0.059,
+        "prob_mercado": 0.7282
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4546,
+        "cuota": 2.0,
+        "ve": -0.0908,
+        "prob_mercado": 0.4667
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5454,
+        "cuota": 1.75,
+        "ve": -0.0455,
+        "prob_mercado": 0.5333
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Málaga",
+      "visitante": "Elche",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Málaga",
+        "prob": 0.2696,
+        "cuota": 2.48,
+        "ve": -0.3314,
+        "prob_mercado": 0.3771
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2519,
+        "cuota": 3.48,
+        "ve": -0.1234,
+        "prob_mercado": 0.2687
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Elche",
+        "prob": 0.4784,
+        "cuota": 2.64,
+        "ve": 0.263,
+        "prob_mercado": 0.3542
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Málaga o empate",
+        "prob": 0.5215,
+        "cuota": 1.45,
+        "ve": -0.2448,
+        "prob_mercado": 0.6458
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Elche o empate",
+        "prob": 0.7303,
+        "cuota": 1.5,
+        "ve": 0.0963,
+        "prob_mercado": 0.6229
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.748,
+        "cuota": 1.28,
+        "ve": -0.0435,
+        "prob_mercado": 0.7313
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5498,
+        "cuota": 1.69,
+        "ve": -0.0708,
+        "prob_mercado": 0.5517
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4502,
+        "cuota": 2.08,
+        "ve": -0.0636,
+        "prob_mercado": 0.4483
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Racing de Santander",
+      "visitante": "Athletic Club",
+      "inicio": "2027-01-03T17:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Racing de Santander",
+        "prob": 0.2653,
+        "cuota": 4.23,
+        "ve": 0.1222,
+        "prob_mercado": 0.2218
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2192,
+        "cuota": 4.21,
+        "ve": -0.0772,
+        "prob_mercado": 0.2229
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Athletic Club",
+        "prob": 0.5155,
+        "cuota": 1.69,
+        "ve": -0.1288,
+        "prob_mercado": 0.5553
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Racing de Santander o empate",
+        "prob": 0.4845,
+        "cuota": 2.11,
+        "ve": 0.0223,
+        "prob_mercado": 0.4447
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Athletic Club o empate",
+        "prob": 0.7347,
+        "cuota": 1.21,
+        "ve": -0.114,
+        "prob_mercado": 0.7782
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7808,
+        "cuota": 1.21,
+        "ve": -0.0571,
+        "prob_mercado": 0.7771
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6896,
+        "cuota": 1.42,
+        "ve": -0.0208,
+        "prob_mercado": 0.6545
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3104,
+        "cuota": 2.69,
+        "ve": -0.165,
+        "prob_mercado": 0.3455
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-04",
+      "local": "Real Betis",
+      "visitante": "Alavés",
+      "inicio": "2027-01-04T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Real Betis",
+        "prob": 0.4826,
+        "cuota": 1.67,
+        "ve": -0.1941,
+        "prob_mercado": 0.562
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2536,
+        "cuota": 4.02,
+        "ve": 0.0195,
+        "prob_mercado": 0.2335
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Alavés",
+        "prob": 0.2638,
+        "cuota": 4.59,
+        "ve": 0.2108,
+        "prob_mercado": 0.2045
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Real Betis o empate",
+        "prob": 0.7362,
+        "cuota": 1.18,
+        "ve": -0.1314,
+        "prob_mercado": 0.7955
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Alavés o empate",
+        "prob": 0.5174,
+        "cuota": 2.14,
+        "ve": 0.1088,
+        "prob_mercado": 0.438
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7464,
+        "cuota": 1.22,
+        "ve": -0.086,
+        "prob_mercado": 0.7665
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.539,
+        "cuota": 1.6,
+        "ve": -0.1376,
+        "prob_mercado": 0.5833
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.461,
+        "cuota": 2.24,
+        "ve": 0.0326,
+        "prob_mercado": 0.4167
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.5036,
+      "cuota": 2.13,
+      "ve": 0.0727,
+      "patas": [
+       {
+        "fecha": "2027-01-03",
+        "local": "Málaga",
+        "visitante": "Elche",
+        "inicio": "2027-01-03T17:30:00Z",
+        "mercado": "X2",
+        "etiqueta": "Elche o empate",
+        "prob": 0.7303,
+        "cuota": 1.5,
+        "ve": 0.0963,
+        "prob_mercado": 0.6229
+       },
+       {
+        "fecha": "2027-01-03",
+        "local": "Racing de Santander",
+        "visitante": "Athletic Club",
+        "inicio": "2027-01-03T17:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6896,
+        "cuota": 1.42,
+        "ve": -0.0208,
+        "prob_mercado": 0.6545
+       }
+      ]
+     },
+     {
+      "prob": 0.3448,
+      "cuota": 3.07,
+      "ve": 0.0575,
+      "patas": [
+       {
+        "fecha": "2027-01-03",
+        "local": "Málaga",
+        "visitante": "Elche",
+        "inicio": "2027-01-03T17:30:00Z",
+        "mercado": "X2",
+        "etiqueta": "Elche o empate",
+        "prob": 0.7303,
+        "cuota": 1.5,
+        "ve": 0.0963,
+        "prob_mercado": 0.6229
+       },
+       {
+        "fecha": "2027-01-03",
+        "local": "Racing de Santander",
+        "visitante": "Athletic Club",
+        "inicio": "2027-01-03T17:30:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6896,
+        "cuota": 1.42,
+        "ve": -0.0208,
+        "prob_mercado": 0.6545
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Levante",
+        "visitante": "Valencia",
+        "inicio": "2027-01-02T15:15:00Z",
+        "mercado": "1X",
+        "etiqueta": "Levante o empate",
+        "prob": 0.6846,
+        "cuota": 1.44,
+        "ve": -0.0135,
+        "prob_mercado": 0.6512
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 276,
       "aciertos": 0.5978260869565217,
       "cuota_media": 1.5595652173913044,
       "roi": -0.0682608695652174,
-      "roi_min": -0.14467077789397306,
-      "roi_max": 0.008149038763538258
+      "roi_min": -0.1446707778939731,
+      "roi_max": 0.008149038763538272
      },
      "valor": {
       "apuestas": 279,
@@ -2811,44 +4815,48 @@
    },
    "restantes": [
     [
-     "Real Madrid",
-     "Getafe"
-    ],
-    [
-     "Racing de Santander",
-     "Athletic Club"
-    ],
-    [
-     "Real Sociedad",
-     "Osasuna"
-    ],
-    [
-     "Málaga",
-     "Elche"
+     "Rayo Vallecano",
+     "Atlético de Madrid"
     ],
     [
      "Levante",
      "Valencia"
     ],
     [
-     "Celta de Vigo",
-     "Deportivo La Coruña"
+     "Real Sociedad",
+     "Osasuna"
     ],
     [
      "Espanyol",
      "Barcelona"
     ],
     [
+     "Real Madrid",
+     "Getafe"
+    ],
+    [
      "Villarreal",
      "Sevilla"
     ],
     [
-     "Rayo Vallecano",
-     "Atlético de Madrid"
+     "Celta de Vigo",
+     "Deportivo La Coruña"
+    ],
+    [
+     "Málaga",
+     "Elche"
+    ],
+    [
+     "Racing de Santander",
+     "Athletic Club"
     ],
     [
      "Real Betis",
      "Alavés"
+    ],
+    [
+     "Deportivo La Coruña",
+     "Rayo Vallecano"
     ],
     [
      "Athletic Club",
@@ -2867,28 +4875,24 @@
      "Barcelona"
     ],
     [
-     "Valencia",
-     "Málaga"
+     "Espanyol",
+     "Real Betis"
     ],
     [
-     "Alavés",
-     "Real Sociedad"
+     "Atlético de Madrid",
+     "Racing de Santander"
     ],
     [
      "Sevilla",
      "Celta de Vigo"
     ],
     [
-     "Espanyol",
-     "Real Betis"
+     "Alavés",
+     "Real Sociedad"
     ],
     [
-     "Deportivo La Coruña",
-     "Rayo Vallecano"
-    ],
-    [
-     "Atlético de Madrid",
-     "Racing de Santander"
+     "Valencia",
+     "Málaga"
     ],
     [
      "Real Betis",
@@ -3645,6 +5649,130 @@
    ],
    "proximos": [
     {
+     "fecha": "2027-01-02",
+     "local": "Rayo Vallecano",
+     "visitante": "Atlético de Madrid",
+     "pendiente": false,
+     "córners": [
+      5.25,
+      5.41
+     ],
+     "tarjetas": [
+      2.25,
+      2.32
+     ],
+     "inicio": "2027-01-02T13:00:00Z",
+     "cuotas": {
+      "c1": 4.7,
+      "cx": 3.93,
+      "c2": 1.67,
+      "co25": 1.68,
+      "cu25": 2.1
+     },
+     "lh": 1.1488,
+     "la": 1.5063,
+     "p1": 0.2837,
+     "px": 0.2675,
+     "p2": 0.4488,
+     "o25": 0.4953,
+     "btts": 0.5374,
+     "marcador": "1-1",
+     "p_marcador": 0.1275
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Levante",
+     "visitante": "Valencia",
+     "pendiente": false,
+     "córners": [
+      5.09,
+      4.35
+     ],
+     "tarjetas": [
+      2.29,
+      2.37
+     ],
+     "inicio": "2027-01-02T15:15:00Z",
+     "cuotas": {
+      "c1": 2.57,
+      "cx": 3.28,
+      "c2": 2.69,
+      "co25": 1.94,
+      "cu25": 1.8
+     },
+     "lh": 1.5319,
+     "la": 1.2914,
+     "p1": 0.4238,
+     "px": 0.2608,
+     "p2": 0.3154,
+     "o25": 0.5361,
+     "btts": 0.574,
+     "marcador": "1-1",
+     "p_marcador": 0.1232
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Real Sociedad",
+     "visitante": "Osasuna",
+     "pendiente": false,
+     "córners": [
+      6.54,
+      3.67
+     ],
+     "tarjetas": [
+      2.21,
+      2.58
+     ],
+     "inicio": "2027-01-02T17:30:00Z",
+     "cuotas": {
+      "c1": 1.62,
+      "cx": 4.13,
+      "c2": 4.87,
+      "co25": 1.59,
+      "cu25": 2.25
+     },
+     "lh": 1.7398,
+     "la": 1.1463,
+     "p1": 0.5073,
+     "px": 0.2472,
+     "p2": 0.2455,
+     "o25": 0.5508,
+     "btts": 0.5678,
+     "marcador": "1-1",
+     "p_marcador": 0.1166
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Espanyol",
+     "visitante": "Barcelona",
+     "pendiente": false,
+     "córners": [
+      4.41,
+      5.89
+     ],
+     "tarjetas": [
+      2.46,
+      2.2
+     ],
+     "inicio": "2027-01-02T20:00:00Z",
+     "cuotas": {
+      "c1": 12.63,
+      "cx": 7.93,
+      "c2": 1.16,
+      "co25": 1.26,
+      "cu25": 3.67
+     },
+     "lh": 0.9056,
+     "la": 2.4093,
+     "p1": 0.1193,
+     "px": 0.1785,
+     "p2": 0.7022,
+     "o25": 0.6435,
+     "btts": 0.5459,
+     "marcador": "0-2",
+     "p_marcador": 0.1055
+    },
+    {
      "fecha": "2027-01-03",
      "local": "Real Madrid",
      "visitante": "Getafe",
@@ -3657,6 +5785,14 @@
       2.23,
       3.16
      ],
+     "inicio": "2027-01-03T15:15:00Z",
+     "cuotas": {
+      "c1": 1.08,
+      "cx": 11.25,
+      "c2": 20.44,
+      "co25": 1.3,
+      "cu25": 3.36
+     },
      "lh": 2.1875,
      "la": 0.497,
      "p1": 0.7612,
@@ -3666,144 +5802,6 @@
      "btts": 0.3512,
      "marcador": "2-0",
      "p_marcador": 0.1633
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Racing de Santander",
-     "visitante": "Athletic Club",
-     "pendiente": false,
-     "córners": [
-      4.82,
-      6.2
-     ],
-     "tarjetas": [
-      2.15,
-      2.35
-     ],
-     "lh": 1.4671,
-     "la": 2.0901,
-     "p1": 0.2653,
-     "px": 0.2192,
-     "p2": 0.5155,
-     "o25": 0.6896,
-     "btts": 0.6784,
-     "marcador": "1-1",
-     "p_marcador": 0.0916
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Real Sociedad",
-     "visitante": "Osasuna",
-     "pendiente": false,
-     "córners": [
-      6.54,
-      3.67
-     ],
-     "tarjetas": [
-      2.21,
-      2.58
-     ],
-     "lh": 1.7398,
-     "la": 1.1463,
-     "p1": 0.5073,
-     "px": 0.2472,
-     "p2": 0.2455,
-     "o25": 0.5508,
-     "btts": 0.5678,
-     "marcador": "1-1",
-     "p_marcador": 0.1166
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Málaga",
-     "visitante": "Elche",
-     "pendiente": false,
-     "córners": [
-      5.05,
-      4.19
-     ],
-     "tarjetas": [
-      2.2,
-      2.41
-     ],
-     "lh": 1.2057,
-     "la": 1.6762,
-     "p1": 0.2696,
-     "px": 0.2519,
-     "p2": 0.4784,
-     "o25": 0.5498,
-     "btts": 0.5749,
-     "marcador": "1-1",
-     "p_marcador": 0.1187
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Levante",
-     "visitante": "Valencia",
-     "pendiente": false,
-     "córners": [
-      5.09,
-      4.35
-     ],
-     "tarjetas": [
-      2.29,
-      2.37
-     ],
-     "lh": 1.5319,
-     "la": 1.2914,
-     "p1": 0.4238,
-     "px": 0.2608,
-     "p2": 0.3154,
-     "o25": 0.5361,
-     "btts": 0.574,
-     "marcador": "1-1",
-     "p_marcador": 0.1232
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Celta de Vigo",
-     "visitante": "Deportivo La Coruña",
-     "pendiente": false,
-     "córners": [
-      5.02,
-      4.13
-     ],
-     "tarjetas": [
-      2.13,
-      2.39
-     ],
-     "lh": 1.5495,
-     "la": 0.9441,
-     "p1": 0.5086,
-     "px": 0.2671,
-     "p2": 0.2243,
-     "o25": 0.4546,
-     "btts": 0.487,
-     "marcador": "1-1",
-     "p_marcador": 0.1266
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Espanyol",
-     "visitante": "Barcelona",
-     "pendiente": false,
-     "córners": [
-      4.41,
-      5.89
-     ],
-     "tarjetas": [
-      2.46,
-      2.2
-     ],
-     "lh": 0.9056,
-     "la": 2.4093,
-     "p1": 0.1193,
-     "px": 0.1785,
-     "p2": 0.7022,
-     "o25": 0.6435,
-     "btts": 0.5459,
-     "marcador": "0-2",
-     "p_marcador": 0.1055
     },
     {
      "fecha": "2027-01-03",
@@ -3818,6 +5816,14 @@
       2.27,
       2.8
      ],
+     "inicio": "2027-01-03T13:00:00Z",
+     "cuotas": {
+      "c1": 1.9,
+      "cx": 3.78,
+      "c2": 3.63,
+      "co25": 1.57,
+      "cu25": 2.29
+     },
      "lh": 2.0521,
      "la": 1.133,
      "p1": 0.5809,
@@ -3830,29 +5836,99 @@
     },
     {
      "fecha": "2027-01-03",
-     "local": "Rayo Vallecano",
-     "visitante": "Atlético de Madrid",
+     "local": "Celta de Vigo",
+     "visitante": "Deportivo La Coruña",
      "pendiente": false,
      "córners": [
-      5.25,
-      5.41
+      5.02,
+      4.13
      ],
      "tarjetas": [
-      2.25,
-      2.32
+      2.13,
+      2.39
      ],
-     "lh": 1.1488,
-     "la": 1.5063,
-     "p1": 0.2837,
-     "px": 0.2675,
-     "p2": 0.4488,
-     "o25": 0.4953,
-     "btts": 0.5374,
+     "inicio": "2027-01-03T20:00:00Z",
+     "cuotas": {
+      "c1": 1.9,
+      "cx": 3.44,
+      "c2": 3.96,
+      "co25": 2.0,
+      "cu25": 1.75
+     },
+     "lh": 1.5495,
+     "la": 0.9441,
+     "p1": 0.5086,
+     "px": 0.2671,
+     "p2": 0.2243,
+     "o25": 0.4546,
+     "btts": 0.487,
      "marcador": "1-1",
-     "p_marcador": 0.1275
+     "p_marcador": 0.1266
     },
     {
      "fecha": "2027-01-03",
+     "local": "Málaga",
+     "visitante": "Elche",
+     "pendiente": false,
+     "córners": [
+      5.05,
+      4.19
+     ],
+     "tarjetas": [
+      2.2,
+      2.41
+     ],
+     "inicio": "2027-01-03T17:30:00Z",
+     "cuotas": {
+      "c1": 2.48,
+      "cx": 3.48,
+      "c2": 2.64,
+      "co25": 1.69,
+      "cu25": 2.08
+     },
+     "lh": 1.2057,
+     "la": 1.6762,
+     "p1": 0.2696,
+     "px": 0.2519,
+     "p2": 0.4784,
+     "o25": 0.5498,
+     "btts": 0.5749,
+     "marcador": "1-1",
+     "p_marcador": 0.1187
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Racing de Santander",
+     "visitante": "Athletic Club",
+     "pendiente": false,
+     "córners": [
+      4.82,
+      6.2
+     ],
+     "tarjetas": [
+      2.15,
+      2.35
+     ],
+     "inicio": "2027-01-03T17:30:00Z",
+     "cuotas": {
+      "c1": 4.23,
+      "cx": 4.21,
+      "c2": 1.69,
+      "co25": 1.42,
+      "cu25": 2.69
+     },
+     "lh": 1.4671,
+     "la": 2.0901,
+     "p1": 0.2653,
+     "px": 0.2192,
+     "p2": 0.5155,
+     "o25": 0.6896,
+     "btts": 0.6784,
+     "marcador": "1-1",
+     "p_marcador": 0.0916
+    },
+    {
+     "fecha": "2027-01-04",
      "local": "Real Betis",
      "visitante": "Alavés",
      "pendiente": false,
@@ -3864,6 +5940,14 @@
       2.18,
       2.65
      ],
+     "inicio": "2027-01-04T20:00:00Z",
+     "cuotas": {
+      "c1": 1.67,
+      "cx": 4.02,
+      "c2": 4.59,
+      "co25": 1.6,
+      "cu25": 2.24
+     },
      "lh": 1.6628,
      "la": 1.1729,
      "p1": 0.4826,
@@ -3873,6 +5957,29 @@
      "btts": 0.5651,
      "marcador": "1-1",
      "p_marcador": 0.1199
+    },
+    {
+     "fecha": "2027-01-10",
+     "local": "Deportivo La Coruña",
+     "visitante": "Rayo Vallecano",
+     "pendiente": false,
+     "córners": [
+      6.17,
+      5.14
+     ],
+     "tarjetas": [
+      2.21,
+      2.63
+     ],
+     "lh": 1.196,
+     "la": 1.1909,
+     "p1": 0.3562,
+     "px": 0.29,
+     "p2": 0.3537,
+     "o25": 0.4269,
+     "btts": 0.4918,
+     "marcador": "1-1",
+     "p_marcador": 0.1372
     },
     {
      "fecha": "2027-01-10",
@@ -3968,49 +6075,49 @@
     },
     {
      "fecha": "2027-01-10",
-     "local": "Valencia",
-     "visitante": "Málaga",
+     "local": "Espanyol",
+     "visitante": "Real Betis",
      "pendiente": false,
      "córners": [
-      5.6,
-      4.33
+      5.25,
+      4.72
      ],
      "tarjetas": [
-      2.21,
-      2.47
+      2.44,
+      2.36
      ],
-     "lh": 1.884,
-     "la": 0.8486,
-     "p1": 0.6127,
-     "px": 0.2288,
-     "p2": 0.1585,
-     "o25": 0.5143,
-     "btts": 0.49,
-     "marcador": "1-0",
-     "p_marcador": 0.1176
+     "lh": 1.201,
+     "la": 1.4129,
+     "p1": 0.3139,
+     "px": 0.2732,
+     "p2": 0.4128,
+     "o25": 0.4851,
+     "btts": 0.5349,
+     "marcador": "1-1",
+     "p_marcador": 0.1302
     },
     {
      "fecha": "2027-01-10",
-     "local": "Alavés",
-     "visitante": "Real Sociedad",
+     "local": "Atlético de Madrid",
+     "visitante": "Racing de Santander",
      "pendiente": false,
      "córners": [
-      5.4,
-      4.89
+      8.11,
+      3.64
      ],
      "tarjetas": [
-      2.47,
-      2.56
+      2.22,
+      2.22
      ],
-     "lh": 1.6777,
-     "la": 1.2506,
-     "p1": 0.4688,
-     "px": 0.251,
-     "p2": 0.2802,
-     "o25": 0.5605,
-     "btts": 0.5857,
-     "marcador": "1-1",
-     "p_marcador": 0.1176
+     "lh": 3.3511,
+     "la": 0.9633,
+     "p1": 0.8211,
+     "px": 0.111,
+     "p2": 0.0679,
+     "o25": 0.8043,
+     "btts": 0.5988,
+     "marcador": "3-0",
+     "p_marcador": 0.0839
     },
     {
      "fecha": "2027-01-10",
@@ -4037,72 +6144,49 @@
     },
     {
      "fecha": "2027-01-10",
-     "local": "Espanyol",
-     "visitante": "Real Betis",
+     "local": "Alavés",
+     "visitante": "Real Sociedad",
      "pendiente": false,
      "córners": [
-      5.25,
-      4.72
+      5.4,
+      4.89
      ],
      "tarjetas": [
-      2.44,
-      2.36
+      2.47,
+      2.56
      ],
-     "lh": 1.201,
-     "la": 1.4129,
-     "p1": 0.3139,
-     "px": 0.2732,
-     "p2": 0.4128,
-     "o25": 0.4851,
-     "btts": 0.5349,
+     "lh": 1.6777,
+     "la": 1.2506,
+     "p1": 0.4688,
+     "px": 0.251,
+     "p2": 0.2802,
+     "o25": 0.5605,
+     "btts": 0.5857,
      "marcador": "1-1",
-     "p_marcador": 0.1302
+     "p_marcador": 0.1176
     },
     {
      "fecha": "2027-01-10",
-     "local": "Deportivo La Coruña",
-     "visitante": "Rayo Vallecano",
+     "local": "Valencia",
+     "visitante": "Málaga",
      "pendiente": false,
      "córners": [
-      6.17,
-      5.14
+      5.6,
+      4.33
      ],
      "tarjetas": [
       2.21,
-      2.63
+      2.47
      ],
-     "lh": 1.196,
-     "la": 1.1909,
-     "p1": 0.3562,
-     "px": 0.29,
-     "p2": 0.3537,
-     "o25": 0.4269,
-     "btts": 0.4918,
-     "marcador": "1-1",
-     "p_marcador": 0.1372
-    },
-    {
-     "fecha": "2027-01-10",
-     "local": "Atlético de Madrid",
-     "visitante": "Racing de Santander",
-     "pendiente": false,
-     "córners": [
-      8.11,
-      3.64
-     ],
-     "tarjetas": [
-      2.22,
-      2.22
-     ],
-     "lh": 3.3511,
-     "la": 0.9633,
-     "p1": 0.8211,
-     "px": 0.111,
-     "p2": 0.0679,
-     "o25": 0.8043,
-     "btts": 0.5988,
-     "marcador": "3-0",
-     "p_marcador": 0.0839
+     "lh": 1.884,
+     "la": 0.8486,
+     "p1": 0.6127,
+     "px": 0.2288,
+     "p2": 0.1585,
+     "o25": 0.5143,
+     "btts": 0.49,
+     "marcador": "1-0",
+     "p_marcador": 0.1176
     },
     {
      "fecha": "2027-01-17",
@@ -4341,40 +6425,40 @@
     "hasta": "2026-12-21",
     "mercados": {
      "1X2": {
-      "modelo": 0.5774307238930897,
+      "modelo": 0.5774307238953292,
       "base": 0.6429381867586834,
-      "logloss_modelo": 0.9741613776623651,
+      "logloss_modelo": 0.9741613776654702,
       "logloss_base": 1.0641563730647778,
-      "mejora": 0.10188765298860825,
-      "mercado": 0.5595248262719468
+      "mejora": 0.10188765298512492,
+      "mercado": 0.5595248262719467
      },
      "Más de 2.5": {
-      "modelo": 0.23784451837761506,
+      "modelo": 0.23784451837788728,
       "base": 0.24985690928102533,
-      "mejora": 0.04807708115007292
+      "mejora": 0.04807708114898346
      },
      "Ambos anotan": {
-      "modelo": 0.2465938389683806,
-      "base": 0.2452465912153177,
-      "mejora": -0.005493441300801205
+      "modelo": 0.24659383896781475,
+      "base": 0.24524659121531772,
+      "mejora": -0.0054934412984937175
      },
      "Córners más de 9.5": {
       "partidos": 383,
       "linea": 9.5,
-      "modelo": 0.23594371415737575,
+      "modelo": 0.23594371415737578,
       "base": 0.2511045191446859,
       "prob_media": 0.4977984758398097,
       "frecuencia_real": 0.5169712793733682,
-      "mejora": 0.06037647207207186
+      "mejora": 0.06037647207207175
      },
      "Tarjetas más de 4.5": {
       "partidos": 383,
       "linea": 4.5,
-      "modelo": 0.24737451635492624,
+      "modelo": 0.24737451635492622,
       "base": 0.2511644107951224,
-      "prob_media": 0.5008447309721411,
+      "prob_media": 0.5008447309721412,
       "frecuencia_real": 0.49869451697127937,
-      "mejora": 0.015089297198589313
+      "mejora": 0.015089297198589424
      }
     },
     "acierto_1x2": 0.5225464190981433,
@@ -6297,38 +8381,38 @@
     "hasta": "2026-12-20",
     "mercados": {
      "1X2": {
-      "modelo": 0.5862895451272877,
+      "modelo": 0.5862895451282888,
       "base": 0.6476210790167266,
-      "logloss_modelo": 0.9869652306181654,
+      "logloss_modelo": 0.9869652306194769,
       "logloss_base": 1.0711630565407437,
-      "mejora": 0.09470280674396458,
+      "mejora": 0.09470280674241882,
       "mercado": 0.5695797387683246
      },
      "Más de 2.5": {
-      "modelo": 0.2229708057330313,
+      "modelo": 0.22297080573288564,
       "base": 0.2221608433865371,
-      "mejora": -0.0036458375569135004
+      "mejora": -0.0036458375562578027
      },
      "Ambos anotan": {
-      "modelo": 0.23066813341013712,
+      "modelo": 0.2306681334099083,
       "base": 0.23115152996542399,
-      "mejora": 0.002091253972487994
+      "mejora": 0.002091253973477869
      },
      "Córners más de 9.5": {
       "partidos": 302,
       "linea": 9.5,
-      "modelo": 0.2424255559669783,
+      "modelo": 0.24242555596697835,
       "base": 0.24934222730082498,
       "prob_media": 0.503296589837954,
       "frecuencia_real": 0.5364238410596026,
-      "mejora": 0.027739670928269566
+      "mejora": 0.027739670928269344
      },
      "Tarjetas más de 4.5": {
       "partidos": 302,
       "linea": 4.5,
       "modelo": 0.21909634259627353,
       "base": 0.2183326835283922,
-      "prob_media": 0.36922060203830576,
+      "prob_media": 0.3692206020383058,
       "frecuencia_real": 0.31788079470198677,
       "mejora": -0.0034976855298993748
      }
@@ -6390,9 +8474,964 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "inicio": "2027-01-02T17:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Roma",
+      "prob": 0.6937,
+      "cuota": 1.43,
+      "ve": -0.008,
+      "prob_mercado": 0.6553
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Cagliari",
+      "visitante": "Genoa",
+      "inicio": "2027-01-02T11:30:00Z",
+      "mercado": "1X",
+      "etiqueta": "Cagliari o empate",
+      "prob": 0.6609,
+      "cuota": 1.4,
+      "ve": -0.0719,
+      "prob_mercado": 0.6684
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Bologna",
+      "visitante": "Juventus",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.6084,
+      "cuota": 1.69,
+      "ve": 0.0282,
+      "prob_mercado": 0.5529
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Fiorentina",
+      "visitante": "Lazio",
+      "inicio": "2027-01-02T14:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5374,
+      "cuota": 1.56,
+      "ve": -0.1617,
+      "prob_mercado": 0.601
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Como",
+      "visitante": "Lecce",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.4848,
+      "cuota": 1.46,
+      "ve": -0.2922,
+      "prob_mercado": 0.6413
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Udinese",
+      "visitante": "Atalanta",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5362,
+      "cuota": 1.62,
+      "ve": -0.1314,
+      "prob_mercado": 0.5792
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Monza",
+      "visitante": "Milan",
+      "inicio": "2027-01-02T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5707,
+      "cuota": 1.73,
+      "ve": -0.0127,
+      "prob_mercado": 0.5423
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2027-01-03",
+      "local": "Parma",
+      "visitante": "Napoli",
+      "inicio": "2027-01-03T17:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.6405,
+      "cuota": 2.21,
+      "ve": 0.4155,
+      "prob_mercado": 0.4245
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Como",
+      "visitante": "Lecce",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5152,
+      "cuota": 2.61,
+      "ve": 0.3447,
+      "prob_mercado": 0.3587
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Fiorentina",
+      "visitante": "Lazio",
+      "inicio": "2027-01-02T14:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.4626,
+      "cuota": 2.35,
+      "ve": 0.0871,
+      "prob_mercado": 0.399
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Torino",
+      "visitante": "Venezia",
+      "inicio": "2027-01-02T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Torino",
+      "prob": 0.4828,
+      "cuota": 2.25,
+      "ve": 0.0863,
+      "prob_mercado": 0.4178
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Bologna",
+      "visitante": "Juventus",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Bologna",
+      "prob": 0.2824,
+      "cuota": 3.82,
+      "ve": 0.0788,
+      "prob_mercado": 0.2455
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Udinese",
+      "visitante": "Atalanta",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Atalanta",
+      "prob": 0.523,
+      "cuota": 2.06,
+      "ve": 0.0774,
+      "prob_mercado": 0.4559
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Cagliari",
+      "visitante": "Genoa",
+      "inicio": "2027-01-02T11:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Cagliari",
+        "prob": 0.3649,
+        "cuota": 2.68,
+        "ve": -0.0221,
+        "prob_mercado": 0.3502
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.296,
+        "cuota": 2.95,
+        "ve": -0.1268,
+        "prob_mercado": 0.3182
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Genoa",
+        "prob": 0.3392,
+        "cuota": 2.83,
+        "ve": -0.0401,
+        "prob_mercado": 0.3316
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6609,
+        "cuota": 1.4,
+        "ve": -0.0719,
+        "prob_mercado": 0.6684
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Genoa o empate",
+        "prob": 0.6352,
+        "cuota": 1.44,
+        "ve": -0.0825,
+        "prob_mercado": 0.6498
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7041,
+        "cuota": 1.38,
+        "ve": -0.0308,
+        "prob_mercado": 0.6818
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3404,
+        "cuota": 2.48,
+        "ve": -0.1558,
+        "prob_mercado": 0.3784
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6596,
+        "cuota": 1.51,
+        "ve": -0.004,
+        "prob_mercado": 0.6216
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Monza",
+      "visitante": "Milan",
+      "inicio": "2027-01-02T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Monza",
+        "prob": 0.2312,
+        "cuota": 4.53,
+        "ve": 0.0473,
+        "prob_mercado": 0.2075
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2218,
+        "cuota": 3.77,
+        "ve": -0.1638,
+        "prob_mercado": 0.2493
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Milan",
+        "prob": 0.547,
+        "cuota": 1.73,
+        "ve": -0.0537,
+        "prob_mercado": 0.5432
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Monza o empate",
+        "prob": 0.453,
+        "cuota": 2.06,
+        "ve": -0.0679,
+        "prob_mercado": 0.4568
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Milan o empate",
+        "prob": 0.7688,
+        "cuota": 1.19,
+        "ve": -0.0883,
+        "prob_mercado": 0.7925
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7782,
+        "cuota": 1.25,
+        "ve": -0.0258,
+        "prob_mercado": 0.7507
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5707,
+        "cuota": 1.73,
+        "ve": -0.0127,
+        "prob_mercado": 0.5423
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4293,
+        "cuota": 2.05,
+        "ve": -0.1199,
+        "prob_mercado": 0.4577
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Fiorentina",
+      "visitante": "Lazio",
+      "inicio": "2027-01-02T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Fiorentina",
+        "prob": 0.2859,
+        "cuota": 3.51,
+        "ve": 0.0035,
+        "prob_mercado": 0.2681
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2394,
+        "cuota": 3.85,
+        "ve": -0.0783,
+        "prob_mercado": 0.2444
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Lazio",
+        "prob": 0.4747,
+        "cuota": 1.93,
+        "ve": -0.0838,
+        "prob_mercado": 0.4875
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Fiorentina o empate",
+        "prob": 0.5253,
+        "cuota": 1.84,
+        "ve": -0.0355,
+        "prob_mercado": 0.5125
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Lazio o empate",
+        "prob": 0.7141,
+        "cuota": 1.29,
+        "ve": -0.082,
+        "prob_mercado": 0.7319
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7606,
+        "cuota": 1.25,
+        "ve": -0.0528,
+        "prob_mercado": 0.7556
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5374,
+        "cuota": 1.56,
+        "ve": -0.1617,
+        "prob_mercado": 0.601
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4626,
+        "cuota": 2.35,
+        "ve": 0.0871,
+        "prob_mercado": 0.399
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Roma",
+      "visitante": "Frosinone",
+      "inicio": "2027-01-02T17:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Roma",
+        "prob": 0.6937,
+        "cuota": 1.43,
+        "ve": -0.008,
+        "prob_mercado": 0.6553
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1506,
+        "cuota": 5.31,
+        "ve": -0.2003,
+        "prob_mercado": 0.1765
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Frosinone",
+        "prob": 0.1558,
+        "cuota": 5.57,
+        "ve": -0.1322,
+        "prob_mercado": 0.1682
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Roma o empate",
+        "prob": 0.8443,
+        "cuota": 1.13,
+        "ve": -0.0488,
+        "prob_mercado": 0.8318
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Frosinone o empate",
+        "prob": 0.3064,
+        "cuota": 2.72,
+        "ve": -0.1671,
+        "prob_mercado": 0.3447
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8495,
+        "cuota": 1.14,
+        "ve": -0.0334,
+        "prob_mercado": 0.8235
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.8129,
+        "cuota": 1.2,
+        "ve": -0.0245,
+        "prob_mercado": 0.7818
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.1871,
+        "cuota": 4.3,
+        "ve": -0.1955,
+        "prob_mercado": 0.2182
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Torino",
+      "visitante": "Venezia",
+      "inicio": "2027-01-02T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Torino",
+        "prob": 0.4828,
+        "cuota": 2.25,
+        "ve": 0.0863,
+        "prob_mercado": 0.4178
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2589,
+        "cuota": 3.25,
+        "ve": -0.1586,
+        "prob_mercado": 0.2893
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Venezia",
+        "prob": 0.2583,
+        "cuota": 3.21,
+        "ve": -0.1709,
+        "prob_mercado": 0.2929
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Torino o empate",
+        "prob": 0.7417,
+        "cuota": 1.33,
+        "ve": -0.0139,
+        "prob_mercado": 0.7071
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Venezia o empate",
+        "prob": 0.5172,
+        "cuota": 1.61,
+        "ve": -0.1648,
+        "prob_mercado": 0.5822
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7411,
+        "cuota": 1.32,
+        "ve": -0.0197,
+        "prob_mercado": 0.7107
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4387,
+        "cuota": 1.97,
+        "ve": -0.1358,
+        "prob_mercado": 0.4747
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5613,
+        "cuota": 1.78,
+        "ve": -0.0009,
+        "prob_mercado": 0.5253
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Udinese",
+      "visitante": "Atalanta",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Udinese",
+        "prob": 0.2446,
+        "cuota": 3.29,
+        "ve": -0.1953,
+        "prob_mercado": 0.2854
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2324,
+        "cuota": 3.63,
+        "ve": -0.1564,
+        "prob_mercado": 0.2587
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Atalanta",
+        "prob": 0.523,
+        "cuota": 2.06,
+        "ve": 0.0774,
+        "prob_mercado": 0.4559
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Udinese o empate",
+        "prob": 0.477,
+        "cuota": 1.73,
+        "ve": -0.1768,
+        "prob_mercado": 0.5441
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Atalanta o empate",
+        "prob": 0.7554,
+        "cuota": 1.31,
+        "ve": -0.0073,
+        "prob_mercado": 0.7146
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7676,
+        "cuota": 1.27,
+        "ve": -0.0276,
+        "prob_mercado": 0.7413
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5362,
+        "cuota": 1.62,
+        "ve": -0.1314,
+        "prob_mercado": 0.5792
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4638,
+        "cuota": 2.23,
+        "ve": 0.0343,
+        "prob_mercado": 0.4208
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Parma",
+      "visitante": "Napoli",
+      "inicio": "2027-01-03T17:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Parma",
+        "prob": 0.1829,
+        "cuota": 7.22,
+        "ve": 0.3205,
+        "prob_mercado": 0.1299
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2639,
+        "cuota": 4.8,
+        "ve": 0.2667,
+        "prob_mercado": 0.1954
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Napoli",
+        "prob": 0.5532,
+        "cuota": 1.39,
+        "ve": -0.2311,
+        "prob_mercado": 0.6747
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Parma o empate",
+        "prob": 0.4468,
+        "cuota": 2.88,
+        "ve": 0.2882,
+        "prob_mercado": 0.3253
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Napoli o empate",
+        "prob": 0.8171,
+        "cuota": 1.08,
+        "ve": -0.1193,
+        "prob_mercado": 0.8701
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7361,
+        "cuota": 1.17,
+        "ve": -0.142,
+        "prob_mercado": 0.8046
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3595,
+        "cuota": 1.63,
+        "ve": -0.414,
+        "prob_mercado": 0.5755
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6405,
+        "cuota": 2.21,
+        "ve": 0.4155,
+        "prob_mercado": 0.4245
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Inter",
+      "visitante": "Sassuolo",
+      "inicio": "2027-01-03T11:30:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Inter",
+        "prob": 0.7814,
+        "cuota": 1.22,
+        "ve": -0.0467,
+        "prob_mercado": 0.7714
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1257,
+        "cuota": 6.79,
+        "ve": -0.1465,
+        "prob_mercado": 0.1386
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Sassuolo",
+        "prob": 0.0928,
+        "cuota": 10.45,
+        "ve": -0.0302,
+        "prob_mercado": 0.0901
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Inter o empate",
+        "prob": 0.9071,
+        "cuota": 1.03,
+        "ve": -0.0619,
+        "prob_mercado": 0.9099
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Sassuolo o empate",
+        "prob": 0.2185,
+        "cuota": 4.12,
+        "ve": -0.1007,
+        "prob_mercado": 0.2286
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8742,
+        "cuota": 1.09,
+        "ve": -0.045,
+        "prob_mercado": 0.8614
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.7689,
+        "cuota": 1.3,
+        "ve": -0.0004,
+        "prob_mercado": 0.7204
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.2311,
+        "cuota": 3.35,
+        "ve": -0.2258,
+        "prob_mercado": 0.2796
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Como",
+      "visitante": "Lecce",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Como",
+        "prob": 0.6784,
+        "cuota": 1.25,
+        "ve": -0.152,
+        "prob_mercado": 0.7521
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.1998,
+        "cuota": 6.1,
+        "ve": 0.2188,
+        "prob_mercado": 0.1541
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Lecce",
+        "prob": 0.1218,
+        "cuota": 10.03,
+        "ve": 0.2217,
+        "prob_mercado": 0.0937
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Como o empate",
+        "prob": 0.8782,
+        "cuota": 1.04,
+        "ve": -0.0889,
+        "prob_mercado": 0.9063
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Lecce o empate",
+        "prob": 0.3216,
+        "cuota": 3.79,
+        "ve": 0.2199,
+        "prob_mercado": 0.2479
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.8002,
+        "cuota": 1.11,
+        "ve": -0.1106,
+        "prob_mercado": 0.8459
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4848,
+        "cuota": 1.46,
+        "ve": -0.2922,
+        "prob_mercado": 0.6413
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5152,
+        "cuota": 2.61,
+        "ve": 0.3447,
+        "prob_mercado": 0.3587
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Bologna",
+      "visitante": "Juventus",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Bologna",
+        "prob": 0.2824,
+        "cuota": 3.82,
+        "ve": 0.0788,
+        "prob_mercado": 0.2455
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2759,
+        "cuota": 3.37,
+        "ve": -0.0702,
+        "prob_mercado": 0.2783
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Juventus",
+        "prob": 0.4417,
+        "cuota": 1.97,
+        "ve": -0.1299,
+        "prob_mercado": 0.4761
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Bologna o empate",
+        "prob": 0.5583,
+        "cuota": 1.79,
+        "ve": -0.0004,
+        "prob_mercado": 0.5239
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Juventus o empate",
+        "prob": 0.7176,
+        "cuota": 1.24,
+        "ve": -0.1079,
+        "prob_mercado": 0.7545
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7241,
+        "cuota": 1.3,
+        "ve": -0.0589,
+        "prob_mercado": 0.7217
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.3916,
+        "cuota": 2.09,
+        "ve": -0.1816,
+        "prob_mercado": 0.4471
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6084,
+        "cuota": 1.69,
+        "ve": 0.0282,
+        "prob_mercado": 0.5529
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.4585,
+      "cuota": 2.0,
+      "ve": -0.0822,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Roma",
+        "visitante": "Frosinone",
+        "inicio": "2027-01-02T17:00:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Roma",
+        "prob": 0.6937,
+        "cuota": 1.43,
+        "ve": -0.008,
+        "prob_mercado": 0.6553
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Cagliari",
+        "visitante": "Genoa",
+        "inicio": "2027-01-02T11:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6609,
+        "cuota": 1.4,
+        "ve": -0.0719,
+        "prob_mercado": 0.6684
+       }
+      ]
+     },
+     {
+      "prob": 0.2789,
+      "cuota": 3.38,
+      "ve": -0.0563,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Roma",
+        "visitante": "Frosinone",
+        "inicio": "2027-01-02T17:00:00Z",
+        "mercado": "1",
+        "etiqueta": "Gana Roma",
+        "prob": 0.6937,
+        "cuota": 1.43,
+        "ve": -0.008,
+        "prob_mercado": 0.6553
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Cagliari",
+        "visitante": "Genoa",
+        "inicio": "2027-01-02T11:30:00Z",
+        "mercado": "1X",
+        "etiqueta": "Cagliari o empate",
+        "prob": 0.6609,
+        "cuota": 1.4,
+        "ve": -0.0719,
+        "prob_mercado": 0.6684
+       },
+       {
+        "fecha": "2027-01-03",
+        "local": "Bologna",
+        "visitante": "Juventus",
+        "inicio": "2027-01-03T19:45:00Z",
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.6084,
+        "cuota": 1.69,
+        "ve": 0.0282,
+        "prob_mercado": 0.5529
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 285,
@@ -6406,9 +9445,9 @@
       "apuestas": 313,
       "aciertos": 0.3258785942492013,
       "cuota_media": 3.4571246006389775,
-      "roi": -0.020255591054313106,
-      "roi_min": -0.166400817855066,
-      "roi_max": 0.1258896357464398
+      "roi": -0.020255591054313116,
+      "roi_min": -0.16640081785506602,
+      "roi_max": 0.12588963574643977
      },
      "doble": {
       "apuestas": 37,
@@ -6886,40 +9925,40 @@
    },
    "restantes": [
     [
-     "Roma",
-     "Frosinone"
-    ],
-    [
      "Cagliari",
      "Genoa"
-    ],
-    [
-     "Udinese",
-     "Atalanta"
-    ],
-    [
-     "Como",
-     "Lecce"
-    ],
-    [
-     "Parma",
-     "Napoli"
-    ],
-    [
-     "Fiorentina",
-     "Lazio"
-    ],
-    [
-     "Torino",
-     "Venezia"
     ],
     [
      "Monza",
      "Milan"
     ],
     [
+     "Fiorentina",
+     "Lazio"
+    ],
+    [
+     "Roma",
+     "Frosinone"
+    ],
+    [
+     "Torino",
+     "Venezia"
+    ],
+    [
+     "Udinese",
+     "Atalanta"
+    ],
+    [
+     "Parma",
+     "Napoli"
+    ],
+    [
      "Inter",
      "Sassuolo"
+    ],
+    [
+     "Como",
+     "Lecce"
     ],
     [
      "Bologna",
@@ -6958,12 +9997,12 @@
      "Monza"
     ],
     [
-     "Frosinone",
-     "Bologna"
-    ],
-    [
      "Venezia",
      "Roma"
+    ],
+    [
+     "Frosinone",
+     "Bologna"
     ],
     [
      "Cagliari",
@@ -7034,16 +10073,16 @@
      "Genoa"
     ],
     [
-     "Parma",
-     "Inter"
+     "Milan",
+     "Torino"
     ],
     [
      "Lecce",
      "Udinese"
     ],
     [
-     "Milan",
-     "Torino"
+     "Parma",
+     "Inter"
     ],
     [
      "Monza",
@@ -7768,30 +10807,7 @@
    ],
    "proximos": [
     {
-     "fecha": "2027-01-03",
-     "local": "Roma",
-     "visitante": "Frosinone",
-     "pendiente": false,
-     "córners": [
-      6.38,
-      4.27
-     ],
-     "tarjetas": [
-      1.88,
-      2.11
-     ],
-     "lh": 2.9743,
-     "la": 1.4101,
-     "p1": 0.6937,
-     "px": 0.1506,
-     "p2": 0.1558,
-     "o25": 0.8129,
-     "btts": 0.716,
-     "marcador": "2-1",
-     "p_marcador": 0.0778
-    },
-    {
-     "fecha": "2027-01-03",
+     "fecha": "2027-01-02",
      "local": "Cagliari",
      "visitante": "Genoa",
      "pendiente": false,
@@ -7803,6 +10819,14 @@
       1.91,
       1.77
      ],
+     "inicio": "2027-01-02T11:30:00Z",
+     "cuotas": {
+      "c1": 2.68,
+      "cx": 2.95,
+      "c2": 2.83,
+      "co25": 2.48,
+      "cu25": 1.51
+     },
      "lh": 1.0563,
      "la": 1.0067,
      "p1": 0.3649,
@@ -7812,6 +10836,130 @@
      "btts": 0.4106,
      "marcador": "1-0",
      "p_marcador": 0.1376
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Monza",
+     "visitante": "Milan",
+     "pendiente": false,
+     "córners": [
+      4.23,
+      3.98
+     ],
+     "tarjetas": [
+      1.79,
+      1.9
+     ],
+     "inicio": "2027-01-02T19:45:00Z",
+     "cuotas": {
+      "c1": 4.53,
+      "cx": 3.77,
+      "c2": 1.73,
+      "co25": 1.73,
+      "cu25": 2.05
+     },
+     "lh": 1.1214,
+     "la": 1.8514,
+     "p1": 0.2312,
+     "px": 0.2218,
+     "p2": 0.547,
+     "o25": 0.5707,
+     "btts": 0.5657,
+     "marcador": "1-1",
+     "p_marcador": 0.1036
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Fiorentina",
+     "visitante": "Lazio",
+     "pendiente": false,
+     "córners": [
+      4.82,
+      4.1
+     ],
+     "tarjetas": [
+      2.34,
+      2.39
+     ],
+     "inicio": "2027-01-02T14:00:00Z",
+     "cuotas": {
+      "c1": 3.51,
+      "cx": 3.85,
+      "c2": 1.93,
+      "co25": 1.56,
+      "cu25": 2.35
+     },
+     "lh": 1.2038,
+     "la": 1.6251,
+     "p1": 0.2859,
+     "px": 0.2394,
+     "p2": 0.4747,
+     "o25": 0.5374,
+     "btts": 0.5593,
+     "marcador": "1-1",
+     "p_marcador": 0.1127
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Roma",
+     "visitante": "Frosinone",
+     "pendiente": false,
+     "córners": [
+      6.38,
+      4.27
+     ],
+     "tarjetas": [
+      1.88,
+      2.11
+     ],
+     "inicio": "2027-01-02T17:00:00Z",
+     "cuotas": {
+      "c1": 1.43,
+      "cx": 5.31,
+      "c2": 5.57,
+      "co25": 1.2,
+      "cu25": 4.3
+     },
+     "lh": 2.9743,
+     "la": 1.4101,
+     "p1": 0.6937,
+     "px": 0.1506,
+     "p2": 0.1558,
+     "o25": 0.8129,
+     "btts": 0.716,
+     "marcador": "2-1",
+     "p_marcador": 0.0778
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Torino",
+     "visitante": "Venezia",
+     "pendiente": false,
+     "córners": [
+      5.0,
+      4.09
+     ],
+     "tarjetas": [
+      1.67,
+      1.88
+     ],
+     "inicio": "2027-01-02T14:00:00Z",
+     "cuotas": {
+      "c1": 2.25,
+      "cx": 3.25,
+      "c2": 3.21,
+      "co25": 1.97,
+      "cu25": 1.78
+     },
+     "lh": 1.4512,
+     "la": 0.9812,
+     "p1": 0.4828,
+     "px": 0.2589,
+     "p2": 0.2583,
+     "o25": 0.4387,
+     "btts": 0.4756,
+     "marcador": "1-0",
+     "p_marcador": 0.1305
     },
     {
      "fecha": "2027-01-03",
@@ -7826,6 +10974,14 @@
       1.6,
       1.72
      ],
+     "inicio": "2027-01-03T14:00:00Z",
+     "cuotas": {
+      "c1": 3.29,
+      "cx": 3.63,
+      "c2": 2.06,
+      "co25": 1.62,
+      "cu25": 2.23
+     },
      "lh": 1.099,
      "la": 1.7249,
      "p1": 0.2446,
@@ -7835,29 +10991,6 @@
      "btts": 0.5452,
      "marcador": "1-1",
      "p_marcador": 0.1098
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Como",
-     "visitante": "Lecce",
-     "pendiente": false,
-     "córners": [
-      5.87,
-      3.52
-     ],
-     "tarjetas": [
-      1.62,
-      2.14
-     ],
-     "lh": 1.9437,
-     "la": 0.6692,
-     "p1": 0.6784,
-     "px": 0.1998,
-     "p2": 0.1218,
-     "o25": 0.4848,
-     "btts": 0.4157,
-     "marcador": "1-0",
-     "p_marcador": 0.1449
     },
     {
      "fecha": "2027-01-03",
@@ -7872,6 +11005,14 @@
       1.75,
       1.69
      ],
+     "inicio": "2027-01-03T17:00:00Z",
+     "cuotas": {
+      "c1": 7.22,
+      "cx": 4.8,
+      "c2": 1.39,
+      "co25": 1.63,
+      "cu25": 2.21
+     },
      "lh": 0.6941,
      "la": 1.4398,
      "p1": 0.1829,
@@ -7881,75 +11022,6 @@
      "btts": 0.379,
      "marcador": "0-1",
      "p_marcador": 0.1734
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Fiorentina",
-     "visitante": "Lazio",
-     "pendiente": false,
-     "córners": [
-      4.82,
-      4.1
-     ],
-     "tarjetas": [
-      2.34,
-      2.39
-     ],
-     "lh": 1.2038,
-     "la": 1.6251,
-     "p1": 0.2859,
-     "px": 0.2394,
-     "p2": 0.4747,
-     "o25": 0.5374,
-     "btts": 0.5593,
-     "marcador": "1-1",
-     "p_marcador": 0.1127
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Torino",
-     "visitante": "Venezia",
-     "pendiente": false,
-     "córners": [
-      5.0,
-      4.09
-     ],
-     "tarjetas": [
-      1.67,
-      1.88
-     ],
-     "lh": 1.4512,
-     "la": 0.9812,
-     "p1": 0.4828,
-     "px": 0.2589,
-     "p2": 0.2583,
-     "o25": 0.4387,
-     "btts": 0.4756,
-     "marcador": "1-0",
-     "p_marcador": 0.1305
-    },
-    {
-     "fecha": "2027-01-03",
-     "local": "Monza",
-     "visitante": "Milan",
-     "pendiente": false,
-     "córners": [
-      4.23,
-      3.98
-     ],
-     "tarjetas": [
-      1.79,
-      1.9
-     ],
-     "lh": 1.1214,
-     "la": 1.8514,
-     "p1": 0.2312,
-     "px": 0.2218,
-     "p2": 0.547,
-     "o25": 0.5707,
-     "btts": 0.5657,
-     "marcador": "1-1",
-     "p_marcador": 0.1036
     },
     {
      "fecha": "2027-01-03",
@@ -7964,6 +11036,14 @@
       1.73,
       1.98
      ],
+     "inicio": "2027-01-03T11:30:00Z",
+     "cuotas": {
+      "c1": 1.22,
+      "cx": 6.79,
+      "c2": 10.45,
+      "co25": 1.3,
+      "cu25": 3.35
+     },
      "lh": 3.0453,
      "la": 1.0037,
      "p1": 0.7814,
@@ -7973,6 +11053,37 @@
      "btts": 0.602,
      "marcador": "3-1",
      "p_marcador": 0.0824
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Como",
+     "visitante": "Lecce",
+     "pendiente": false,
+     "córners": [
+      5.87,
+      3.52
+     ],
+     "tarjetas": [
+      1.62,
+      2.14
+     ],
+     "inicio": "2027-01-03T14:00:00Z",
+     "cuotas": {
+      "c1": 1.25,
+      "cx": 6.1,
+      "c2": 10.03,
+      "co25": 1.46,
+      "cu25": 2.61
+     },
+     "lh": 1.9437,
+     "la": 0.6692,
+     "p1": 0.6784,
+     "px": 0.1998,
+     "p2": 0.1218,
+     "o25": 0.4848,
+     "btts": 0.4157,
+     "marcador": "1-0",
+     "p_marcador": 0.1449
     },
     {
      "fecha": "2027-01-03",
@@ -7987,6 +11098,14 @@
       1.83,
       1.95
      ],
+     "inicio": "2027-01-03T19:45:00Z",
+     "cuotas": {
+      "c1": 3.82,
+      "cx": 3.37,
+      "c2": 1.97,
+      "co25": 2.09,
+      "cu25": 1.69
+     },
      "lh": 0.9662,
      "la": 1.2872,
      "p1": 0.2824,
@@ -8183,29 +11302,6 @@
     },
     {
      "fecha": "2027-01-06",
-     "local": "Frosinone",
-     "visitante": "Bologna",
-     "pendiente": false,
-     "córners": [
-      5.75,
-      4.68
-     ],
-     "tarjetas": [
-      1.91,
-      2.11
-     ],
-     "lh": 2.1244,
-     "la": 2.0881,
-     "p1": 0.4078,
-     "px": 0.198,
-     "p2": 0.3942,
-     "o25": 0.7914,
-     "btts": 0.7697,
-     "marcador": "2-2",
-     "p_marcador": 0.0729
-    },
-    {
-     "fecha": "2027-01-06",
      "local": "Venezia",
      "visitante": "Roma",
      "pendiente": false,
@@ -8226,6 +11322,29 @@
      "btts": 0.4771,
      "marcador": "0-1",
      "p_marcador": 0.1267
+    },
+    {
+     "fecha": "2027-01-06",
+     "local": "Frosinone",
+     "visitante": "Bologna",
+     "pendiente": false,
+     "córners": [
+      5.75,
+      4.68
+     ],
+     "tarjetas": [
+      1.91,
+      2.11
+     ],
+     "lh": 2.1244,
+     "la": 2.0881,
+     "p1": 0.4078,
+     "px": 0.198,
+     "p2": 0.3942,
+     "o25": 0.7914,
+     "btts": 0.7697,
+     "marcador": "2-2",
+     "p_marcador": 0.0729
     },
     {
      "fecha": "2027-01-10",
@@ -8464,47 +11583,47 @@
     "hasta": "2026-12-20",
     "mercados": {
      "1X2": {
-      "modelo": 0.5670212797787986,
+      "modelo": 0.5670212797815347,
       "base": 0.6502635050604338,
-      "logloss_modelo": 0.9584618740251057,
+      "logloss_modelo": 0.9584618740303041,
       "logloss_base": 1.0727681421034223,
-      "mejora": 0.1280130664474226,
+      "mejora": 0.12801306644321486,
       "mercado": 0.5594445857211512
      },
      "Más de 2.5": {
-      "modelo": 0.25222392204076777,
+      "modelo": 0.2522239220434603,
       "base": 0.2510455901771282,
-      "mejora": -0.004693696721811413
+      "mejora": -0.004693696732536612
      },
      "Ambos anotan": {
-      "modelo": 0.24703909431889998,
+      "modelo": 0.24703909431679877,
       "base": 0.25100935107826694,
-      "mejora": 0.015817166740250244
+      "mejora": 0.015817166748621325
      },
      "Córners más de 9.5": {
       "partidos": 389,
       "linea": 9.5,
       "modelo": 0.24215347638497575,
       "base": 0.2473417226733582,
-      "prob_media": 0.4230042397918359,
+      "prob_media": 0.42300423979183577,
       "frecuencia_real": 0.43958868894601544,
       "mejora": 0.0209760255257625
      },
      "Tarjetas más de 4.5": {
       "partidos": 389,
       "linea": 4.5,
-      "modelo": 0.20636786289661277,
+      "modelo": 0.2063678628966127,
       "base": 0.2177856985583951,
-      "prob_media": 0.3535020201696399,
+      "prob_media": 0.3535020201696398,
       "frecuencia_real": 0.3161953727506427,
-      "mejora": 0.052426930406180294
+      "mejora": 0.052426930406180516
      }
     },
     "acierto_1x2": 0.5633074935400517,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 277,
-     "roi": -0.03664259927797836,
+     "roi": -0.03664259927797832,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
@@ -8552,9 +11671,892 @@
    },
    "arbitros": {},
    "selecciones": {
-    "seguras": [],
-    "valor": [],
-    "combinadas": [],
+    "seguras": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Brest",
+      "visitante": "Marseille",
+      "inicio": "2027-01-02T16:00:00Z",
+      "mercado": "X2",
+      "etiqueta": "Marseille o empate",
+      "prob": 0.6295,
+      "cuota": 1.44,
+      "ve": -0.093,
+      "prob_mercado": 0.6503
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Lens",
+      "visitante": "Paris Saint-Germain",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6003,
+      "cuota": 1.41,
+      "ve": -0.1536,
+      "prob_mercado": 0.6594
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Troyes",
+      "visitante": "Rennes",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6567,
+      "cuota": 1.57,
+      "ve": 0.031,
+      "prob_mercado": 0.5933
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Toulouse",
+      "visitante": "Angers",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Toulouse",
+      "prob": 0.5982,
+      "cuota": 1.46,
+      "ve": -0.1266,
+      "prob_mercado": 0.6388
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Monaco",
+      "visitante": "Nice",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5974,
+      "cuota": 1.62,
+      "ve": -0.0322,
+      "prob_mercado": 0.577
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Paris FC",
+      "visitante": "Le Havre",
+      "inicio": "2027-01-03T16:15:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.5548,
+      "cuota": 1.52,
+      "ve": -0.1567,
+      "prob_mercado": 0.6152
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Le Mans",
+      "visitante": "Lyon",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "1X",
+      "etiqueta": "Le Mans o empate",
+      "prob": 0.583,
+      "cuota": 1.79,
+      "ve": 0.0424,
+      "prob_mercado": 0.5229
+     }
+    ],
+    "valor": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Toulouse",
+      "visitante": "Angers",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "u25",
+      "etiqueta": "Menos de 2.5 goles",
+      "prob": 0.5417,
+      "cuota": 2.27,
+      "ve": 0.2297,
+      "prob_mercado": 0.4104
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Lens",
+      "visitante": "Paris Saint-Germain",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Lens",
+      "prob": 0.2557,
+      "cuota": 4.75,
+      "ve": 0.2146,
+      "prob_mercado": 0.1966
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Le Mans",
+      "visitante": "Lyon",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercado": "1",
+      "etiqueta": "Gana Le Mans",
+      "prob": 0.3281,
+      "cuota": 3.7,
+      "ve": 0.214,
+      "prob_mercado": 0.2527
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Paris FC",
+      "visitante": "Le Havre",
+      "inicio": "2027-01-03T16:15:00Z",
+      "mercado": "X2",
+      "etiqueta": "Le Havre o empate",
+      "prob": 0.3768,
+      "cuota": 3.18,
+      "ve": 0.1967,
+      "prob_mercado": 0.2952
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Lorient",
+      "visitante": "Auxerre",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercado": "2",
+      "etiqueta": "Gana Auxerre",
+      "prob": 0.2245,
+      "cuota": 5.03,
+      "ve": 0.1292,
+      "prob_mercado": 0.1868
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Brest",
+      "visitante": "Marseille",
+      "inicio": "2027-01-02T16:00:00Z",
+      "mercado": "o25",
+      "etiqueta": "Más de 2.5 goles",
+      "prob": 0.6408,
+      "cuota": 1.65,
+      "ve": 0.0573,
+      "prob_mercado": 0.5669
+     }
+    ],
+    "partidos": [
+     {
+      "fecha": "2027-01-02",
+      "local": "Brest",
+      "visitante": "Marseille",
+      "inicio": "2027-01-02T16:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Brest",
+        "prob": 0.3705,
+        "cuota": 2.68,
+        "ve": -0.0071,
+        "prob_mercado": 0.3497
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2322,
+        "cuota": 3.54,
+        "ve": -0.178,
+        "prob_mercado": 0.2647
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Marseille",
+        "prob": 0.3973,
+        "cuota": 2.43,
+        "ve": -0.0346,
+        "prob_mercado": 0.3856
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Brest o empate",
+        "prob": 0.6027,
+        "cuota": 1.53,
+        "ve": -0.0807,
+        "prob_mercado": 0.6144
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Marseille o empate",
+        "prob": 0.6295,
+        "cuota": 1.44,
+        "ve": -0.093,
+        "prob_mercado": 0.6503
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7678,
+        "cuota": 1.27,
+        "ve": -0.0215,
+        "prob_mercado": 0.7353
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6408,
+        "cuota": 1.65,
+        "ve": 0.0573,
+        "prob_mercado": 0.5669
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3592,
+        "cuota": 2.16,
+        "ve": -0.2241,
+        "prob_mercado": 0.4331
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Troyes",
+      "visitante": "Rennes",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Troyes",
+        "prob": 0.3056,
+        "cuota": 3.43,
+        "ve": 0.0482,
+        "prob_mercado": 0.2729
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2247,
+        "cuota": 3.75,
+        "ve": -0.1574,
+        "prob_mercado": 0.2496
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Rennes",
+        "prob": 0.4697,
+        "cuota": 1.96,
+        "ve": -0.0794,
+        "prob_mercado": 0.4775
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Troyes o empate",
+        "prob": 0.5303,
+        "cuota": 1.79,
+        "ve": -0.05,
+        "prob_mercado": 0.5225
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Rennes o empate",
+        "prob": 0.6944,
+        "cuota": 1.29,
+        "ve": -0.1062,
+        "prob_mercado": 0.7271
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7753,
+        "cuota": 1.25,
+        "ve": -0.033,
+        "prob_mercado": 0.7504
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6567,
+        "cuota": 1.57,
+        "ve": 0.031,
+        "prob_mercado": 0.5933
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3433,
+        "cuota": 2.29,
+        "ve": -0.2138,
+        "prob_mercado": 0.4067
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Lorient",
+      "visitante": "Auxerre",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lorient",
+        "prob": 0.5253,
+        "cuota": 1.69,
+        "ve": -0.1122,
+        "prob_mercado": 0.5559
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2502,
+        "cuota": 3.65,
+        "ve": -0.0868,
+        "prob_mercado": 0.2574
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Auxerre",
+        "prob": 0.2245,
+        "cuota": 5.03,
+        "ve": 0.1292,
+        "prob_mercado": 0.1868
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lorient o empate",
+        "prob": 0.7755,
+        "cuota": 1.16,
+        "ve": -0.1042,
+        "prob_mercado": 0.8132
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Auxerre o empate",
+        "prob": 0.4747,
+        "cuota": 2.12,
+        "ve": 0.0041,
+        "prob_mercado": 0.4441
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7498,
+        "cuota": 1.26,
+        "ve": -0.0515,
+        "prob_mercado": 0.7426
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4803,
+        "cuota": 2.01,
+        "ve": -0.0346,
+        "prob_mercado": 0.4654
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5197,
+        "cuota": 1.75,
+        "ve": -0.0905,
+        "prob_mercado": 0.5346
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Toulouse",
+      "visitante": "Angers",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Toulouse",
+        "prob": 0.5982,
+        "cuota": 1.46,
+        "ve": -0.1266,
+        "prob_mercado": 0.6388
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2366,
+        "cuota": 4.44,
+        "ve": 0.0505,
+        "prob_mercado": 0.2101
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Angers",
+        "prob": 0.1652,
+        "cuota": 6.17,
+        "ve": 0.0193,
+        "prob_mercado": 0.1512
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Toulouse o empate",
+        "prob": 0.8348,
+        "cuota": 1.1,
+        "ve": -0.0828,
+        "prob_mercado": 0.8488
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Angers o empate",
+        "prob": 0.4018,
+        "cuota": 2.58,
+        "ve": 0.0374,
+        "prob_mercado": 0.3612
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7634,
+        "cuota": 1.18,
+        "ve": -0.0987,
+        "prob_mercado": 0.7899
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4583,
+        "cuota": 1.58,
+        "ve": -0.2759,
+        "prob_mercado": 0.5896
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5417,
+        "cuota": 2.27,
+        "ve": 0.2297,
+        "prob_mercado": 0.4104
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-02",
+      "local": "Monaco",
+      "visitante": "Nice",
+      "inicio": "2027-01-02T20:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Monaco",
+        "prob": 0.5461,
+        "cuota": 1.92,
+        "ve": 0.0485,
+        "prob_mercado": 0.4869
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2239,
+        "cuota": 3.7,
+        "ve": -0.1716,
+        "prob_mercado": 0.2527
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Nice",
+        "prob": 0.23,
+        "cuota": 3.59,
+        "ve": -0.1743,
+        "prob_mercado": 0.2604
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Monaco o empate",
+        "prob": 0.77,
+        "cuota": 1.26,
+        "ve": -0.0267,
+        "prob_mercado": 0.7396
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Nice o empate",
+        "prob": 0.4539,
+        "cuota": 1.82,
+        "ve": -0.173,
+        "prob_mercado": 0.5131
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7761,
+        "cuota": 1.25,
+        "ve": -0.0291,
+        "prob_mercado": 0.7473
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5974,
+        "cuota": 1.62,
+        "ve": -0.0322,
+        "prob_mercado": 0.577
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4026,
+        "cuota": 2.21,
+        "ve": -0.1103,
+        "prob_mercado": 0.423
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Le Mans",
+      "visitante": "Lyon",
+      "inicio": "2027-01-03T14:00:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Le Mans",
+        "prob": 0.3281,
+        "cuota": 3.7,
+        "ve": 0.214,
+        "prob_mercado": 0.2527
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2549,
+        "cuota": 3.46,
+        "ve": -0.118,
+        "prob_mercado": 0.2702
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Lyon",
+        "prob": 0.417,
+        "cuota": 1.96,
+        "ve": -0.1827,
+        "prob_mercado": 0.4771
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Le Mans o empate",
+        "prob": 0.583,
+        "cuota": 1.79,
+        "ve": 0.0424,
+        "prob_mercado": 0.5229
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Lyon o empate",
+        "prob": 0.6719,
+        "cuota": 1.25,
+        "ve": -0.1593,
+        "prob_mercado": 0.7473
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7451,
+        "cuota": 1.28,
+        "ve": -0.0453,
+        "prob_mercado": 0.7298
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5258,
+        "cuota": 1.88,
+        "ve": -0.0115,
+        "prob_mercado": 0.496
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4742,
+        "cuota": 1.85,
+        "ve": -0.1227,
+        "prob_mercado": 0.504
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Lens",
+      "visitante": "Paris Saint-Germain",
+      "inicio": "2027-01-03T19:45:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lens",
+        "prob": 0.2557,
+        "cuota": 4.75,
+        "ve": 0.2146,
+        "prob_mercado": 0.1966
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.229,
+        "cuota": 4.4,
+        "ve": 0.0076,
+        "prob_mercado": 0.2123
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Paris Saint-Germain",
+        "prob": 0.5153,
+        "cuota": 1.58,
+        "ve": -0.1858,
+        "prob_mercado": 0.5911
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lens o empate",
+        "prob": 0.4847,
+        "cuota": 2.28,
+        "ve": 0.1071,
+        "prob_mercado": 0.4089
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Paris Saint-Germain o empate",
+        "prob": 0.7443,
+        "cuota": 1.16,
+        "ve": -0.1347,
+        "prob_mercado": 0.8034
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.771,
+        "cuota": 1.19,
+        "ve": -0.0859,
+        "prob_mercado": 0.7877
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6003,
+        "cuota": 1.41,
+        "ve": -0.1536,
+        "prob_mercado": 0.6594
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.3997,
+        "cuota": 2.73,
+        "ve": 0.0912,
+        "prob_mercado": 0.3406
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Lille",
+      "visitante": "Strasbourg",
+      "inicio": "2027-01-03T16:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Lille",
+        "prob": 0.4852,
+        "cuota": 1.91,
+        "ve": -0.0733,
+        "prob_mercado": 0.4891
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2554,
+        "cuota": 3.49,
+        "ve": -0.1087,
+        "prob_mercado": 0.2677
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Strasbourg",
+        "prob": 0.2594,
+        "cuota": 3.84,
+        "ve": -0.0039,
+        "prob_mercado": 0.2433
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Lille o empate",
+        "prob": 0.7406,
+        "cuota": 1.23,
+        "ve": -0.0858,
+        "prob_mercado": 0.7567
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Strasbourg o empate",
+        "prob": 0.5148,
+        "cuota": 1.83,
+        "ve": -0.0588,
+        "prob_mercado": 0.5109
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7446,
+        "cuota": 1.28,
+        "ve": -0.0502,
+        "prob_mercado": 0.7323
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.4892,
+        "cuota": 1.85,
+        "ve": -0.095,
+        "prob_mercado": 0.504
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.5108,
+        "cuota": 1.88,
+        "ve": -0.0397,
+        "prob_mercado": 0.496
+       }
+      ]
+     },
+     {
+      "fecha": "2027-01-03",
+      "local": "Paris FC",
+      "visitante": "Le Havre",
+      "inicio": "2027-01-03T16:15:00Z",
+      "mercados": [
+       {
+        "mercado": "1",
+        "etiqueta": "Gana Paris FC",
+        "prob": 0.6232,
+        "cuota": 1.33,
+        "ve": -0.1711,
+        "prob_mercado": 0.7048
+       },
+       {
+        "mercado": "X",
+        "etiqueta": "Empate",
+        "prob": 0.2122,
+        "cuota": 5.22,
+        "ve": 0.1077,
+        "prob_mercado": 0.1796
+       },
+       {
+        "mercado": "2",
+        "etiqueta": "Gana Le Havre",
+        "prob": 0.1646,
+        "cuota": 8.11,
+        "ve": 0.3349,
+        "prob_mercado": 0.1156
+       },
+       {
+        "mercado": "1X",
+        "etiqueta": "Paris FC o empate",
+        "prob": 0.8354,
+        "cuota": 1.06,
+        "ve": -0.1145,
+        "prob_mercado": 0.8844
+       },
+       {
+        "mercado": "X2",
+        "etiqueta": "Le Havre o empate",
+        "prob": 0.3768,
+        "cuota": 3.18,
+        "ve": 0.1967,
+        "prob_mercado": 0.2952
+       },
+       {
+        "mercado": "12",
+        "etiqueta": "No hay empate",
+        "prob": 0.7878,
+        "cuota": 1.14,
+        "ve": -0.0998,
+        "prob_mercado": 0.8204
+       },
+       {
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.5548,
+        "cuota": 1.52,
+        "ve": -0.1567,
+        "prob_mercado": 0.6152
+       },
+       {
+        "mercado": "u25",
+        "etiqueta": "Menos de 2.5 goles",
+        "prob": 0.4452,
+        "cuota": 2.43,
+        "ve": 0.0818,
+        "prob_mercado": 0.3848
+       }
+      ]
+     }
+    ],
+    "combinadas": [
+     {
+      "prob": 0.3779,
+      "cuota": 2.03,
+      "ve": -0.2327,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Brest",
+        "visitante": "Marseille",
+        "inicio": "2027-01-02T16:00:00Z",
+        "mercado": "X2",
+        "etiqueta": "Marseille o empate",
+        "prob": 0.6295,
+        "cuota": 1.44,
+        "ve": -0.093,
+        "prob_mercado": 0.6503
+       },
+       {
+        "fecha": "2027-01-03",
+        "local": "Lens",
+        "visitante": "Paris Saint-Germain",
+        "inicio": "2027-01-03T19:45:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6003,
+        "cuota": 1.41,
+        "ve": -0.1536,
+        "prob_mercado": 0.6594
+       }
+      ]
+     },
+     {
+      "prob": 0.2482,
+      "cuota": 3.19,
+      "ve": -0.2089,
+      "patas": [
+       {
+        "fecha": "2027-01-02",
+        "local": "Brest",
+        "visitante": "Marseille",
+        "inicio": "2027-01-02T16:00:00Z",
+        "mercado": "X2",
+        "etiqueta": "Marseille o empate",
+        "prob": 0.6295,
+        "cuota": 1.44,
+        "ve": -0.093,
+        "prob_mercado": 0.6503
+       },
+       {
+        "fecha": "2027-01-03",
+        "local": "Lens",
+        "visitante": "Paris Saint-Germain",
+        "inicio": "2027-01-03T19:45:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6003,
+        "cuota": 1.41,
+        "ve": -0.1536,
+        "prob_mercado": 0.6594
+       },
+       {
+        "fecha": "2027-01-02",
+        "local": "Troyes",
+        "visitante": "Rennes",
+        "inicio": "2027-01-02T20:00:00Z",
+        "mercado": "o25",
+        "etiqueta": "Más de 2.5 goles",
+        "prob": 0.6567,
+        "cuota": 1.57,
+        "ve": 0.031,
+        "prob_mercado": 0.5933
+       }
+      ]
+     }
+    ],
     "historial": {
      "seguras": {
       "apuestas": 223,
@@ -8568,9 +12570,9 @@
       "apuestas": 225,
       "aciertos": 0.3422222222222222,
       "cuota_media": 3.1249333333333333,
-      "roi": -0.06684444444444443,
-      "roi_min": -0.21956776903497507,
-      "roi_max": 0.08587888014608622
+      "roi": -0.06684444444444444,
+      "roi_min": -0.2195677690349751,
+      "roi_max": 0.0858788801460862
      },
      "doble": {
       "apuestas": 33,
@@ -9004,30 +13006,6 @@
    },
    "restantes": [
     [
-     "Le Mans",
-     "Lyon"
-    ],
-    [
-     "Lille",
-     "Strasbourg"
-    ],
-    [
-     "Lorient",
-     "Auxerre"
-    ],
-    [
-     "Paris FC",
-     "Le Havre"
-    ],
-    [
-     "Monaco",
-     "Nice"
-    ],
-    [
-     "Toulouse",
-     "Angers"
-    ],
-    [
      "Brest",
      "Marseille"
     ],
@@ -9036,8 +13014,32 @@
      "Rennes"
     ],
     [
+     "Lorient",
+     "Auxerre"
+    ],
+    [
+     "Toulouse",
+     "Angers"
+    ],
+    [
+     "Monaco",
+     "Nice"
+    ],
+    [
+     "Le Mans",
+     "Lyon"
+    ],
+    [
      "Lens",
      "Paris Saint-Germain"
+    ],
+    [
+     "Lille",
+     "Strasbourg"
+    ],
+    [
+     "Paris FC",
+     "Le Havre"
     ],
     [
      "Monaco",
@@ -9100,56 +13102,60 @@
      "Nice"
     ],
     [
-     "Lille",
-     "Paris FC"
+     "Strasbourg",
+     "Lyon"
     ],
     [
      "Lens",
      "Brest"
     ],
     [
-     "Strasbourg",
-     "Lyon"
-    ],
-    [
-     "Toulouse",
-     "Lens"
-    ],
-    [
-     "Monaco",
-     "Paris Saint-Germain"
-    ],
-    [
-     "Brest",
-     "Strasbourg"
-    ],
-    [
-     "Angers",
-     "Le Havre"
+     "Lille",
+     "Paris FC"
     ],
     [
      "Marseille",
      "Troyes"
     ],
     [
-     "Rennes",
-     "Lorient"
+     "Paris FC",
+     "Auxerre"
     ],
     [
      "Lyon",
      "Lille"
     ],
     [
-     "Paris FC",
-     "Auxerre"
+     "Rennes",
+     "Lorient"
     ],
     [
      "Le Mans",
      "Nice"
     ],
     [
+     "Angers",
+     "Le Havre"
+    ],
+    [
+     "Brest",
+     "Strasbourg"
+    ],
+    [
+     "Monaco",
+     "Paris Saint-Germain"
+    ],
+    [
+     "Toulouse",
+     "Lens"
+    ],
+    [
      "Rennes",
      "Lyon"
+    ],
+    [
+     "Nice",
+     "Brest"
     ],
     [
      "Auxerre",
@@ -9160,24 +13166,20 @@
      "Paris FC"
     ],
     [
-     "Nice",
-     "Brest"
-    ],
-    [
-     "Troyes",
-     "Lille"
-    ],
-    [
      "Lorient",
      "Le Mans"
+    ],
+    [
+     "Lens",
+     "Angers"
     ],
     [
      "Le Havre",
      "Toulouse"
     ],
     [
-     "Lens",
-     "Angers"
+     "Troyes",
+     "Lille"
     ],
     [
      "Paris Saint-Germain",
@@ -9727,144 +13729,6 @@
    "proximos": [
     {
      "fecha": "2027-01-02",
-     "local": "Le Mans",
-     "visitante": "Lyon",
-     "pendiente": false,
-     "córners": [
-      5.06,
-      4.75
-     ],
-     "tarjetas": [
-      2.08,
-      2.05
-     ],
-     "lh": 1.2922,
-     "la": 1.488,
-     "p1": 0.3281,
-     "px": 0.2549,
-     "p2": 0.417,
-     "o25": 0.5258,
-     "btts": 0.5628,
-     "marcador": "1-1",
-     "p_marcador": 0.1205
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Lille",
-     "visitante": "Strasbourg",
-     "pendiente": false,
-     "córners": [
-      5.18,
-      3.72
-     ],
-     "tarjetas": [
-      1.97,
-      2.08
-     ],
-     "lh": 1.56,
-     "la": 1.0707,
-     "p1": 0.4852,
-     "px": 0.2554,
-     "p2": 0.2594,
-     "o25": 0.4892,
-     "btts": 0.5204,
-     "marcador": "1-1",
-     "p_marcador": 0.1215
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Lorient",
-     "visitante": "Auxerre",
-     "pendiente": false,
-     "córners": [
-      5.11,
-      4.45
-     ],
-     "tarjetas": [
-      1.68,
-      2.25
-     ],
-     "lh": 1.6239,
-     "la": 0.9709,
-     "p1": 0.5253,
-     "px": 0.2502,
-     "p2": 0.2245,
-     "o25": 0.4803,
-     "btts": 0.5,
-     "marcador": "1-0",
-     "p_marcador": 0.12
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Paris FC",
-     "visitante": "Le Havre",
-     "pendiente": false,
-     "córners": [
-      5.18,
-      3.97
-     ],
-     "tarjetas": [
-      2.0,
-      1.9
-     ],
-     "lh": 1.9895,
-     "la": 0.9138,
-     "p1": 0.6232,
-     "px": 0.2122,
-     "p2": 0.1646,
-     "o25": 0.5548,
-     "btts": 0.5181,
-     "marcador": "2-0",
-     "p_marcador": 0.1085
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Monaco",
-     "visitante": "Nice",
-     "pendiente": false,
-     "córners": [
-      5.65,
-      4.14
-     ],
-     "tarjetas": [
-      1.81,
-      2.06
-     ],
-     "lh": 1.919,
-     "la": 1.1746,
-     "p1": 0.5461,
-     "px": 0.2239,
-     "p2": 0.23,
-     "o25": 0.5974,
-     "btts": 0.5907,
-     "marcador": "1-1",
-     "p_marcador": 0.1033
-    },
-    {
-     "fecha": "2027-01-02",
-     "local": "Toulouse",
-     "visitante": "Angers",
-     "pendiente": false,
-     "córners": [
-      5.46,
-      3.81
-     ],
-     "tarjetas": [
-      1.77,
-      1.93
-     ],
-     "lh": 1.727,
-     "la": 0.7813,
-     "p1": 0.5982,
-     "px": 0.2366,
-     "p2": 0.1652,
-     "o25": 0.4583,
-     "btts": 0.4469,
-     "marcador": "1-0",
-     "p_marcador": 0.1395
-    },
-    {
-     "fecha": "2027-01-02",
      "local": "Brest",
      "visitante": "Marseille",
      "pendiente": false,
@@ -9876,6 +13740,14 @@
       1.78,
       2.1
      ],
+     "inicio": "2027-01-02T16:00:00Z",
+     "cuotas": {
+      "c1": 2.68,
+      "cx": 3.54,
+      "c2": 2.43,
+      "co25": 1.65,
+      "cu25": 2.16
+     },
      "lh": 1.6187,
      "la": 1.6822,
      "p1": 0.3705,
@@ -9899,6 +13771,14 @@
       1.89,
       2.18
      ],
+     "inicio": "2027-01-02T20:00:00Z",
+     "cuotas": {
+      "c1": 3.43,
+      "cx": 3.75,
+      "c2": 1.96,
+      "co25": 1.57,
+      "cu25": 2.29
+     },
      "lh": 1.4928,
      "la": 1.8887,
      "p1": 0.3056,
@@ -9908,6 +13788,130 @@
      "btts": 0.659,
      "marcador": "1-1",
      "p_marcador": 0.0968
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Lorient",
+     "visitante": "Auxerre",
+     "pendiente": false,
+     "córners": [
+      5.11,
+      4.45
+     ],
+     "tarjetas": [
+      1.68,
+      2.25
+     ],
+     "inicio": "2027-01-02T20:00:00Z",
+     "cuotas": {
+      "c1": 1.69,
+      "cx": 3.65,
+      "c2": 5.03,
+      "co25": 2.01,
+      "cu25": 1.75
+     },
+     "lh": 1.6239,
+     "la": 0.9709,
+     "p1": 0.5253,
+     "px": 0.2502,
+     "p2": 0.2245,
+     "o25": 0.4803,
+     "btts": 0.5,
+     "marcador": "1-0",
+     "p_marcador": 0.12
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Toulouse",
+     "visitante": "Angers",
+     "pendiente": false,
+     "córners": [
+      5.46,
+      3.81
+     ],
+     "tarjetas": [
+      1.77,
+      1.93
+     ],
+     "inicio": "2027-01-02T20:00:00Z",
+     "cuotas": {
+      "c1": 1.46,
+      "cx": 4.44,
+      "c2": 6.17,
+      "co25": 1.58,
+      "cu25": 2.27
+     },
+     "lh": 1.727,
+     "la": 0.7813,
+     "p1": 0.5982,
+     "px": 0.2366,
+     "p2": 0.1652,
+     "o25": 0.4583,
+     "btts": 0.4469,
+     "marcador": "1-0",
+     "p_marcador": 0.1395
+    },
+    {
+     "fecha": "2027-01-02",
+     "local": "Monaco",
+     "visitante": "Nice",
+     "pendiente": false,
+     "córners": [
+      5.65,
+      4.14
+     ],
+     "tarjetas": [
+      1.81,
+      2.06
+     ],
+     "inicio": "2027-01-02T20:00:00Z",
+     "cuotas": {
+      "c1": 1.92,
+      "cx": 3.7,
+      "c2": 3.59,
+      "co25": 1.62,
+      "cu25": 2.21
+     },
+     "lh": 1.919,
+     "la": 1.1746,
+     "p1": 0.5461,
+     "px": 0.2239,
+     "p2": 0.23,
+     "o25": 0.5974,
+     "btts": 0.5907,
+     "marcador": "1-1",
+     "p_marcador": 0.1033
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Le Mans",
+     "visitante": "Lyon",
+     "pendiente": false,
+     "córners": [
+      5.06,
+      4.75
+     ],
+     "tarjetas": [
+      2.08,
+      2.05
+     ],
+     "inicio": "2027-01-03T14:00:00Z",
+     "cuotas": {
+      "c1": 3.7,
+      "cx": 3.46,
+      "c2": 1.96,
+      "co25": 1.88,
+      "cu25": 1.85
+     },
+     "lh": 1.2922,
+     "la": 1.488,
+     "p1": 0.3281,
+     "px": 0.2549,
+     "p2": 0.417,
+     "o25": 0.5258,
+     "btts": 0.5628,
+     "marcador": "1-1",
+     "p_marcador": 0.1205
     },
     {
      "fecha": "2027-01-03",
@@ -9922,6 +13926,14 @@
       1.77,
       1.66
      ],
+     "inicio": "2027-01-03T19:45:00Z",
+     "cuotas": {
+      "c1": 4.75,
+      "cx": 4.4,
+      "c2": 1.58,
+      "co25": 1.41,
+      "cu25": 2.73
+     },
      "lh": 1.2495,
      "la": 1.8574,
      "p1": 0.2557,
@@ -9931,6 +13943,68 @@
      "btts": 0.6031,
      "marcador": "1-1",
      "p_marcador": 0.1049
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Lille",
+     "visitante": "Strasbourg",
+     "pendiente": false,
+     "córners": [
+      5.18,
+      3.72
+     ],
+     "tarjetas": [
+      1.97,
+      2.08
+     ],
+     "inicio": "2027-01-03T16:15:00Z",
+     "cuotas": {
+      "c1": 1.91,
+      "cx": 3.49,
+      "c2": 3.84,
+      "co25": 1.85,
+      "cu25": 1.88
+     },
+     "lh": 1.56,
+     "la": 1.0707,
+     "p1": 0.4852,
+     "px": 0.2554,
+     "p2": 0.2594,
+     "o25": 0.4892,
+     "btts": 0.5204,
+     "marcador": "1-1",
+     "p_marcador": 0.1215
+    },
+    {
+     "fecha": "2027-01-03",
+     "local": "Paris FC",
+     "visitante": "Le Havre",
+     "pendiente": false,
+     "córners": [
+      5.18,
+      3.97
+     ],
+     "tarjetas": [
+      2.0,
+      1.9
+     ],
+     "inicio": "2027-01-03T16:15:00Z",
+     "cuotas": {
+      "c1": 1.33,
+      "cx": 5.22,
+      "c2": 8.11,
+      "co25": 1.52,
+      "cu25": 2.43
+     },
+     "lh": 1.9895,
+     "la": 0.9138,
+     "p1": 0.6232,
+     "px": 0.2122,
+     "p2": 0.1646,
+     "o25": 0.5548,
+     "btts": 0.5181,
+     "marcador": "2-0",
+     "p_marcador": 0.1085
     },
     {
      "fecha": "2027-01-16",
@@ -10279,26 +14353,26 @@
     },
     {
      "fecha": "2027-01-23",
-     "local": "Lille",
-     "visitante": "Paris FC",
+     "local": "Strasbourg",
+     "visitante": "Lyon",
      "pendiente": false,
      "córners": [
-      5.3,
-      3.84
+      4.96,
+      4.58
      ],
      "tarjetas": [
-      1.86,
-      2.24
+      1.93,
+      1.94
      ],
-     "lh": 1.237,
-     "la": 0.8943,
-     "p1": 0.44,
-     "px": 0.2938,
-     "p2": 0.2662,
-     "o25": 0.3588,
-     "btts": 0.4209,
-     "marcador": "1-0",
-     "p_marcador": 0.1455
+     "lh": 1.5044,
+     "la": 1.4026,
+     "p1": 0.398,
+     "px": 0.2494,
+     "p2": 0.3526,
+     "o25": 0.5557,
+     "btts": 0.5877,
+     "marcador": "1-1",
+     "p_marcador": 0.1165
     },
     {
      "fecha": "2027-01-23",
@@ -10325,95 +14399,95 @@
     },
     {
      "fecha": "2027-01-23",
-     "local": "Strasbourg",
-     "visitante": "Lyon",
+     "local": "Lille",
+     "visitante": "Paris FC",
      "pendiente": false,
      "córners": [
-      4.96,
-      4.58
+      5.3,
+      3.84
      ],
      "tarjetas": [
-      1.93,
-      1.94
+      1.86,
+      2.24
      ],
-     "lh": 1.5044,
-     "la": 1.4026,
-     "p1": 0.398,
-     "px": 0.2494,
-     "p2": 0.3526,
-     "o25": 0.5557,
-     "btts": 0.5877,
-     "marcador": "1-1",
-     "p_marcador": 0.1165
+     "lh": 1.237,
+     "la": 0.8943,
+     "p1": 0.44,
+     "px": 0.2938,
+     "p2": 0.2662,
+     "o25": 0.3588,
+     "btts": 0.4209,
+     "marcador": "1-0",
+     "p_marcador": 0.1455
     },
     {
      "fecha": "2027-01-30",
-     "local": "Toulouse",
-     "visitante": "Lens",
+     "local": "Marseille",
+     "visitante": "Troyes",
      "pendiente": false,
      "córners": [
-      4.57,
-      4.98
+      4.43,
+      4.18
      ],
      "tarjetas": [
-      1.89,
-      2.21
+      1.97,
+      2.0
      ],
-     "lh": 1.2813,
-     "la": 1.4659,
-     "p1": 0.3294,
-     "px": 0.2568,
-     "p2": 0.4137,
-     "o25": 0.5179,
-     "btts": 0.5568,
-     "marcador": "1-1",
-     "p_marcador": 0.1216
+     "lh": 2.4535,
+     "la": 0.9382,
+     "p1": 0.7054,
+     "px": 0.1705,
+     "p2": 0.1241,
+     "o25": 0.6586,
+     "btts": 0.5571,
+     "marcador": "2-0",
+     "p_marcador": 0.1013
     },
     {
      "fecha": "2027-01-30",
-     "local": "Monaco",
-     "visitante": "Paris Saint-Germain",
+     "local": "Paris FC",
+     "visitante": "Auxerre",
      "pendiente": false,
      "córners": [
-      4.15,
-      4.81
+      5.53,
+      4.06
      ],
      "tarjetas": [
-      1.68,
-      1.66
+      2.0,
+      2.03
      ],
-     "lh": 1.26,
-     "la": 2.0593,
-     "p1": 0.2291,
-     "px": 0.2136,
-     "p2": 0.5573,
-     "o25": 0.6444,
-     "btts": 0.6259,
-     "marcador": "1-2",
-     "p_marcador": 0.0967
+     "lh": 1.921,
+     "la": 0.9775,
+     "p1": 0.593,
+     "px": 0.2207,
+     "p2": 0.1863,
+     "o25": 0.5537,
+     "btts": 0.5335,
+     "marcador": "1-0",
+     "p_marcador": 0.1048
     },
     {
      "fecha": "2027-01-30",
-     "local": "Brest",
-     "visitante": "Strasbourg",
+     "local": "Lyon",
+     "visitante": "Lille",
      "pendiente": false,
      "córners": [
-      4.36,
-      4.37
+      5.36,
+      4.56
      ],
      "tarjetas": [
-      1.76,
-      2.04
+      1.78,
+      2.35
      ],
-     "lh": 1.738,
-     "la": 1.4709,
-     "p1": 0.4399,
-     "px": 0.2339,
-     "p2": 0.3262,
-     "o25": 0.6219,
-     "btts": 0.6359,
+     "lh": 1.3566,
+     "la": 1.1111,
+     "p1": 0.4226,
+     "px": 0.2722,
+     "p2": 0.3052,
+     "o25": 0.4479,
+     "btts": 0.4994,
      "marcador": "1-1",
-     "p_marcador": 0.1043
+     "p_marcador": 0.1291
     }
    ],
    "validacion": {
@@ -10422,47 +14496,47 @@
     "hasta": "2026-12-13",
     "mercados": {
      "1X2": {
-      "modelo": 0.5973053509311711,
-      "base": 0.6531688180540026,
-      "logloss_modelo": 0.9994154116936321,
-      "logloss_base": 1.078328380362876,
-      "mejora": 0.08552684325817406,
+      "modelo": 0.5973053509308888,
+      "base": 0.6531688180540027,
+      "logloss_modelo": 0.9994154116931413,
+      "logloss_base": 1.0783283803628763,
+      "mejora": 0.08552684325860649,
       "mercado": 0.5864968812215406
      },
      "Más de 2.5": {
-      "modelo": 0.2441967401883546,
+      "modelo": 0.2441967401885842,
       "base": 0.24951848958600145,
-      "mejora": 0.02132807635408762
+      "mejora": 0.02132807635316747
      },
      "Ambos anotan": {
-      "modelo": 0.24454620948612665,
+      "modelo": 0.2445462094862812,
       "base": 0.24938560749400165,
-      "mejora": 0.019405281870532143
+      "mejora": 0.019405281869912416
      },
      "Córners más de 9.5": {
       "partidos": 294,
       "linea": 9.5,
-      "modelo": 0.24976583409969158,
+      "modelo": 0.24976583409969152,
       "base": 0.25214606795327343,
-      "prob_media": 0.46172371555249603,
+      "prob_media": 0.46172371555249614,
       "frecuencia_real": 0.4931972789115646,
-      "mejora": 0.00943990074048251
+      "mejora": 0.009439900740482732
      },
      "Tarjetas más de 4.5": {
       "partidos": 294,
       "linea": 4.5,
-      "modelo": 0.21950778463556142,
-      "base": 0.22425059764042468,
+      "modelo": 0.21950778463556145,
+      "base": 0.22425059764042463,
       "prob_media": 0.3604927452113007,
       "frecuencia_real": 0.336734693877551,
-      "mejora": 0.021149611438129323
+      "mejora": 0.02114961143812899
      }
     },
     "acierto_1x2": 0.5344827586206896,
     "apuestas_simuladas": {
      "umbral_ve": 0.05,
      "apuestas": 200,
-     "roi": -0.1029,
+     "roi": -0.10290000000000003,
      "nota": "Apuesta plana de 1 unidad al resultado 1X2 con mayor VE si supera el umbral, a cuota de cierre."
     }
    },
